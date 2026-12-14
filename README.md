@@ -2,7 +2,7 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## v2.0 recursive vocabulary — release candidate
+## v2.0.0 recursive vocabulary
 
 Run `npm run lab` and choose **Recursive vocabulary laboratory** to create and resume curricula, inspect candidate history and module dependencies, and download independently executable learned modules.
 

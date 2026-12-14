@@ -1,12 +1,13 @@
 {
   "name": "aetherevo",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "test": "node test/foundation.mjs && node test/register.mjs && node test/expression.mjs && node test/compositional.mjs && node test/knowledge.mjs && node test/campaign.mjs && node test/adaptive.mjs && node test/catalog.mjs && node test/workstation.mjs"
+    "test": "node test/foundation.mjs && node test/register.mjs && node test/expression.mjs && node test/compositional.mjs && node test/knowledge.mjs && node test/campaign.mjs && node test/adaptive.mjs && node test/catalog.mjs && node test/workstation.mjs && node test/lab.mjs",
+    "lab": "node src/lab-cli.mjs"
   }
 }

@@ -2,7 +2,7 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## Foundation v0.8 (research)
+## Foundation v0.9 (research)
 
 The first domain is fixed-width ascending sorting networks (2–10 wires). A genome is a bounded sequence of compare-exchange operations; a candidate executes on finite numeric inputs. The evaluator exhaustively checks every binary input. The zero-one principle for comparator networks makes this an exact sorting correctness criterion, not a sampled fitness proxy. This does not establish optimal network size. The secondary objective is comparator count, not measured wall-clock speed.
 
@@ -21,6 +21,8 @@ Resumable research campaigns schedule all six discovery domains across bounded l
 Evidence-driven adaptive campaigns select strategies using recorded exact-solution outcomes. Rational stencil discovery adds counterexample-guided numerical synthesis and exact polynomial verification. See [adaptive contract](docs/ADAPTIVE.md).
 
 The offline scientific workstation consolidates campaign winners, revalidates their declared contracts, explores candidate genealogy, and exports standalone executable modules and Markdown reports. See [workstation contract](docs/WORKSTATION.md).
+
+The live research laboratory adds a loopback-only local HTTP API, campaign creation, start/resume, cooperative pause, restart recovery and process telemetry. Run `npm run lab`, then open the printed address. See [local lab contract](docs/LAB.md).
 
 ## Run
 

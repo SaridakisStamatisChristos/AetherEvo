@@ -27,3 +27,6 @@ jobs:
       - run: node src/benchmark-knowledge.mjs ci-knowledge-benchmark.json 3
       - run: node src/campaign-cli.mjs examples/campaign.json ci-campaign 2 2
       - run: node src/campaign-cli.mjs examples/campaign.json ci-campaign 3
+      - run: node src/stencil-cli.mjs quadrature ci-stencil.json
+      - run: node src/adaptive-cli.mjs ci-adaptive 6 1024 3 2
+      - run: node src/adaptive-cli.mjs ci-adaptive 6 1024 3

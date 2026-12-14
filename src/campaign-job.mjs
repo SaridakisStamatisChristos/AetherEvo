@@ -3,6 +3,7 @@ import {searchPrograms} from "./register.mjs";
 import {searchTrees} from "./expression.mjs";
 import {composeSearch} from "./compositional.mjs";
 import {synthesizeGraph} from "./graph.mjs";
+import {synthesizeStencil} from "./stencil.mjs";
 import {normalizeJob} from "./campaign-model.mjs";
 function executeJob(job){
   const normalized=normalizeJob({id:job.id,domain:job.domain,config:job.config});
@@ -17,6 +18,8 @@ function executeJob(job){
     result=searchTrees(c);summary={workUnits:result.history.length,failures:result.best.score.failures,cost:result.best.score.ops};
   }else if(job.domain==="composition"){
     result=composeSearch(c);summary={workUnits:result.stats.workUnits,failures:result.best.failures,cost:result.best.ops};
+  }else if(job.domain==="stencil"){
+    result=synthesizeStencil(c);summary={workUnits:result.stats.evaluations,failures:result.best.failures,cost:result.best.cost};
   }else{
     result=synthesizeGraph(c);summary={workUnits:result.stats.evaluations,failures:result.best.failures,cost:result.best.ops};
   }

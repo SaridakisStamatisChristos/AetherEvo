@@ -17,3 +17,7 @@ knowledge-benchmark.json
 ci-knowledge-benchmark.json
 campaign-output/
 ci-campaign/
+stencil-experiment.json
+ci-stencil.json
+adaptive-output/
+ci-adaptive/

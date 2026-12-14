@@ -2,7 +2,7 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## Foundation v0.4 (research)
+## Foundation v0.5 (research)
 
 The first domain is fixed-width ascending sorting networks (2–10 wires). A genome is a bounded sequence of compare-exchange operations; a candidate executes on finite numeric inputs. The evaluator exhaustively checks every binary input. The zero-one principle for comparator networks makes this an exact sorting correctness criterion, not a sampled fitness proxy. This does not establish optimal network size. The secondary objective is comparator count, not measured wall-clock speed.
 
@@ -14,6 +14,8 @@ Expression-tree synthesis adds bounded executable ASTs, semantic deduplication, 
 
 Compositional synthesis adds target-independent cost-layer enumeration, exact semantic fragment reuse, inverse root composition and Pareto-guided breeding. Failed probes count against the declared work-unit budget. See [compositional contract](docs/COMPOSITIONAL.md) and [evidence](evidence/compositional.json).
 
+Persistent knowledge libraries add checksummed export/import, source and destination semantic revalidation, cross-width transfer, and a graph-reachability transition synthesis domain. See [knowledge contract](docs/KNOWLEDGE.md) and [evidence](evidence/knowledge.json).
+
 ## Run
 
 Requires Node.js 22+; no dependencies, accounts or network access after obtaining the source.
@@ -24,6 +26,9 @@ node src/cli.mjs 4 1 512 experiment.json
 node src/register-cli.mjs affine 4 1 1024 register-experiment.json
 node src/expression-cli.mjs affine 4 1 1024 expression-experiment.json
 node src/compositional-cli.mjs average 4 1 2048 composition-experiment.json
+node src/knowledge-cli.mjs build library.json 3 1228
+node src/knowledge-cli.mjs transfer library.json average 5 2048 transfer-experiment.json
+node src/graph-cli.mjs graph-experiment.json
 ```
 
 The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.

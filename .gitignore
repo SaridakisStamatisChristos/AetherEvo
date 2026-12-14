@@ -7,3 +7,9 @@ expression-experiment.json
 ci-expression.json
 composition-experiment.json
 ci-composition.json
+library.json
+transfer-experiment.json
+graph-experiment.json
+ci-library.json
+ci-transfer.json
+ci-graph.json

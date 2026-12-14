@@ -29,6 +29,7 @@ node src/compositional-cli.mjs average 4 1 2048 composition-experiment.json
 node src/knowledge-cli.mjs build library.json 3 1228
 node src/knowledge-cli.mjs transfer library.json average 5 2048 transfer-experiment.json
 node src/graph-cli.mjs graph-experiment.json
+node src/benchmark-knowledge.mjs knowledge-benchmark.json 3
 ```
 
 The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.

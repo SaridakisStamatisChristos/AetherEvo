@@ -25,7 +25,7 @@ function validateNetwork(width, network) {
 
 function execute(width, network, input) {
   validateNetwork(width, network);
-  if (!Array.isArray(input) || input.length !== width || !input.every(Number.isFinite)) throw new TypeError("finite numeric input required");
+  if (!Array.isArray(input) || input.length !== width || !Array.from(input).every(Number.isFinite)) throw new TypeError("finite numeric input required");
   const out = input.slice();
   for (const [i,j] of network) if (out[i] > out[j]) [out[i],out[j]] = [out[j],out[i]];
   return out;

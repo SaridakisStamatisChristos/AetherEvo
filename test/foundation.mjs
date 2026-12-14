@@ -18,6 +18,7 @@ function qualification() {
   rejects(()=>evaluate(4,[[2,1]]),"reverse comparator");
   rejects(()=>evaluate(4,[[0,4]]),"out of range");
   rejects(()=>execute(3,[],[1,NaN,2]),"NaN");
+  rejects(()=>execute(3,[],Array(3)),"sparse input");
   rejects(()=>search({budget:0}),"budget");
   rejects(()=>search({strategy:"bad"}),"strategy");
   rejects(()=>search({population:5,budget:4}),"population");

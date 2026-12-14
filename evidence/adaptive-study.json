@@ -1,0 +1,868 @@
+{
+  "environment": "JavaScript execution environment; executed fetched production function bodies",
+  "result": {
+    "config": {
+      "rounds": 6,
+      "budget": 2048,
+      "bits": 4,
+      "seed": 0
+    },
+    "rounds": [
+      {
+        "planned": {
+          "round": 0,
+          "decisions": [
+            {
+              "task": "affine",
+              "arm": "expression-elitist",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            },
+            {
+              "task": "average",
+              "arm": "expression-elitist",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            },
+            {
+              "task": "xor",
+              "arm": "expression-elitist",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            }
+          ],
+          "plan": {
+            "schema": 1,
+            "name": "round-0",
+            "limits": {
+              "workUnits": 6144,
+              "caseSlots": 1572864
+            },
+            "jobs": [
+              {
+                "id": "affine",
+                "domain": "expression",
+                "config": {
+                  "task": "affine",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "elitist"
+                }
+              },
+              {
+                "id": "average",
+                "domain": "expression",
+                "config": {
+                  "task": "average",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "elitist"
+                }
+              },
+              {
+                "id": "xor",
+                "domain": "expression",
+                "config": {
+                  "task": "xor",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "elitist"
+                }
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "round": 0,
+          "observations": [
+            {
+              "task": "affine",
+              "arm": "expression-elitist",
+              "seed": 0,
+              "solved": false,
+              "failures": 192,
+              "cost": 1,
+              "workUnits": 2048
+            },
+            {
+              "task": "average",
+              "arm": "expression-elitist",
+              "seed": 0,
+              "solved": false,
+              "failures": 120,
+              "cost": 2,
+              "workUnits": 2048
+            },
+            {
+              "task": "xor",
+              "arm": "expression-elitist",
+              "seed": 0,
+              "solved": true,
+              "failures": 0,
+              "cost": 1,
+              "workUnits": 2048
+            }
+          ]
+        }
+      },
+      {
+        "planned": {
+          "round": 1,
+          "decisions": [
+            {
+              "task": "affine",
+              "arm": "expression-diverse",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            },
+            {
+              "task": "average",
+              "arm": "expression-diverse",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            },
+            {
+              "task": "xor",
+              "arm": "expression-diverse",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 1
+                },
+                "expression-diverse": {
+                  "trials": 0,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            }
+          ],
+          "plan": {
+            "schema": 1,
+            "name": "round-1",
+            "limits": {
+              "workUnits": 6144,
+              "caseSlots": 1572864
+            },
+            "jobs": [
+              {
+                "id": "affine",
+                "domain": "expression",
+                "config": {
+                  "task": "affine",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "diverse"
+                }
+              },
+              {
+                "id": "average",
+                "domain": "expression",
+                "config": {
+                  "task": "average",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "diverse"
+                }
+              },
+              {
+                "id": "xor",
+                "domain": "expression",
+                "config": {
+                  "task": "xor",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "diverse"
+                }
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "round": 1,
+          "observations": [
+            {
+              "task": "affine",
+              "arm": "expression-diverse",
+              "seed": 0,
+              "solved": true,
+              "failures": 0,
+              "cost": 5,
+              "workUnits": 2048
+            },
+            {
+              "task": "average",
+              "arm": "expression-diverse",
+              "seed": 0,
+              "solved": false,
+              "failures": 120,
+              "cost": 2,
+              "workUnits": 2048
+            },
+            {
+              "task": "xor",
+              "arm": "expression-diverse",
+              "seed": 0,
+              "solved": true,
+              "failures": 0,
+              "cost": 1,
+              "workUnits": 2048
+            }
+          ]
+        }
+      },
+      {
+        "planned": {
+          "round": 2,
+          "decisions": [
+            {
+              "task": "affine",
+              "arm": "composition-hybrid",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 1
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            },
+            {
+              "task": "average",
+              "arm": "composition-hybrid",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            },
+            {
+              "task": "xor",
+              "arm": "composition-hybrid",
+              "reason": "initial-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 1
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 1
+                },
+                "composition-hybrid": {
+                  "trials": 0,
+                  "wins": 0
+                }
+              },
+              "seed": 0
+            }
+          ],
+          "plan": {
+            "schema": 1,
+            "name": "round-2",
+            "limits": {
+              "workUnits": 6144,
+              "caseSlots": 1572864
+            },
+            "jobs": [
+              {
+                "id": "affine",
+                "domain": "composition",
+                "config": {
+                  "task": "affine",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "hybrid"
+                }
+              },
+              {
+                "id": "average",
+                "domain": "composition",
+                "config": {
+                  "task": "average",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "hybrid"
+                }
+              },
+              {
+                "id": "xor",
+                "domain": "composition",
+                "config": {
+                  "task": "xor",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 0,
+                  "strategy": "hybrid"
+                }
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "round": 2,
+          "observations": [
+            {
+              "task": "affine",
+              "arm": "composition-hybrid",
+              "seed": 0,
+              "solved": true,
+              "failures": 0,
+              "cost": 3,
+              "workUnits": 2048
+            },
+            {
+              "task": "average",
+              "arm": "composition-hybrid",
+              "seed": 0,
+              "solved": true,
+              "failures": 0,
+              "cost": 4,
+              "workUnits": 2048
+            },
+            {
+              "task": "xor",
+              "arm": "composition-hybrid",
+              "seed": 0,
+              "solved": true,
+              "failures": 0,
+              "cost": 1,
+              "workUnits": 2048
+            }
+          ]
+        }
+      },
+      {
+        "planned": {
+          "round": 3,
+          "decisions": [
+            {
+              "task": "affine",
+              "arm": "expression-diverse",
+              "reason": "optimistic-success-rate",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 1
+                },
+                "composition-hybrid": {
+                  "trials": 1,
+                  "wins": 1
+                }
+              },
+              "seed": 1
+            },
+            {
+              "task": "average",
+              "arm": "composition-hybrid",
+              "reason": "optimistic-success-rate",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 1,
+                  "wins": 1
+                }
+              },
+              "seed": 1
+            },
+            {
+              "task": "xor",
+              "arm": "expression-elitist",
+              "reason": "optimistic-success-rate",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 1
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 1
+                },
+                "composition-hybrid": {
+                  "trials": 1,
+                  "wins": 1
+                }
+              },
+              "seed": 1
+            }
+          ],
+          "plan": {
+            "schema": 1,
+            "name": "round-3",
+            "limits": {
+              "workUnits": 6144,
+              "caseSlots": 1572864
+            },
+            "jobs": [
+              {
+                "id": "affine",
+                "domain": "expression",
+                "config": {
+                  "task": "affine",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 1,
+                  "strategy": "diverse"
+                }
+              },
+              {
+                "id": "average",
+                "domain": "composition",
+                "config": {
+                  "task": "average",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 1,
+                  "strategy": "hybrid"
+                }
+              },
+              {
+                "id": "xor",
+                "domain": "expression",
+                "config": {
+                  "task": "xor",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 1,
+                  "strategy": "elitist"
+                }
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "round": 3,
+          "observations": [
+            {
+              "task": "affine",
+              "arm": "expression-diverse",
+              "seed": 1,
+              "solved": false,
+              "failures": 96,
+              "cost": 3,
+              "workUnits": 2048
+            },
+            {
+              "task": "average",
+              "arm": "composition-hybrid",
+              "seed": 1,
+              "solved": true,
+              "failures": 0,
+              "cost": 4,
+              "workUnits": 2048
+            },
+            {
+              "task": "xor",
+              "arm": "expression-elitist",
+              "seed": 1,
+              "solved": true,
+              "failures": 0,
+              "cost": 1,
+              "workUnits": 2048
+            }
+          ]
+        }
+      },
+      {
+        "planned": {
+          "round": 4,
+          "decisions": [
+            {
+              "task": "affine",
+              "arm": "composition-hybrid",
+              "reason": "optimistic-success-rate",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 2,
+                  "wins": 1
+                },
+                "composition-hybrid": {
+                  "trials": 1,
+                  "wins": 1
+                }
+              },
+              "seed": 1
+            },
+            {
+              "task": "average",
+              "arm": "composition-hybrid",
+              "reason": "optimistic-success-rate",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 2,
+                  "wins": 2
+                }
+              },
+              "seed": 2
+            },
+            {
+              "task": "xor",
+              "arm": "expression-diverse",
+              "reason": "optimistic-success-rate",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 2,
+                  "wins": 2
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 1
+                },
+                "composition-hybrid": {
+                  "trials": 1,
+                  "wins": 1
+                }
+              },
+              "seed": 1
+            }
+          ],
+          "plan": {
+            "schema": 1,
+            "name": "round-4",
+            "limits": {
+              "workUnits": 6144,
+              "caseSlots": 1572864
+            },
+            "jobs": [
+              {
+                "id": "affine",
+                "domain": "composition",
+                "config": {
+                  "task": "affine",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 1,
+                  "strategy": "hybrid"
+                }
+              },
+              {
+                "id": "average",
+                "domain": "composition",
+                "config": {
+                  "task": "average",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 2,
+                  "strategy": "hybrid"
+                }
+              },
+              {
+                "id": "xor",
+                "domain": "expression",
+                "config": {
+                  "task": "xor",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 1,
+                  "strategy": "diverse"
+                }
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "round": 4,
+          "observations": [
+            {
+              "task": "affine",
+              "arm": "composition-hybrid",
+              "seed": 1,
+              "solved": true,
+              "failures": 0,
+              "cost": 3,
+              "workUnits": 2048
+            },
+            {
+              "task": "average",
+              "arm": "composition-hybrid",
+              "seed": 2,
+              "solved": true,
+              "failures": 0,
+              "cost": 4,
+              "workUnits": 2048
+            },
+            {
+              "task": "xor",
+              "arm": "expression-diverse",
+              "seed": 1,
+              "solved": true,
+              "failures": 0,
+              "cost": 1,
+              "workUnits": 2048
+            }
+          ]
+        }
+      },
+      {
+        "planned": {
+          "round": 5,
+          "decisions": [
+            {
+              "task": "affine",
+              "arm": "expression-elitist",
+              "reason": "periodic-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 2,
+                  "wins": 1
+                },
+                "composition-hybrid": {
+                  "trials": 2,
+                  "wins": 2
+                }
+              },
+              "seed": 1
+            },
+            {
+              "task": "average",
+              "arm": "expression-elitist",
+              "reason": "periodic-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "expression-diverse": {
+                  "trials": 1,
+                  "wins": 0
+                },
+                "composition-hybrid": {
+                  "trials": 3,
+                  "wins": 3
+                }
+              },
+              "seed": 1
+            },
+            {
+              "task": "xor",
+              "arm": "composition-hybrid",
+              "reason": "periodic-exploration",
+              "counts": {
+                "expression-elitist": {
+                  "trials": 2,
+                  "wins": 2
+                },
+                "expression-diverse": {
+                  "trials": 2,
+                  "wins": 2
+                },
+                "composition-hybrid": {
+                  "trials": 1,
+                  "wins": 1
+                }
+              },
+              "seed": 1
+            }
+          ],
+          "plan": {
+            "schema": 1,
+            "name": "round-5",
+            "limits": {
+              "workUnits": 6144,
+              "caseSlots": 1572864
+            },
+            "jobs": [
+              {
+                "id": "affine",
+                "domain": "expression",
+                "config": {
+                  "task": "affine",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 1,
+                  "strategy": "elitist"
+                }
+              },
+              {
+                "id": "average",
+                "domain": "expression",
+                "config": {
+                  "task": "average",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 1,
+                  "strategy": "elitist"
+                }
+              },
+              {
+                "id": "xor",
+                "domain": "composition",
+                "config": {
+                  "task": "xor",
+                  "bits": 4,
+                  "budget": 2048,
+                  "seed": 1,
+                  "strategy": "hybrid"
+                }
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "round": 5,
+          "observations": [
+            {
+              "task": "affine",
+              "arm": "expression-elitist",
+              "seed": 1,
+              "solved": true,
+              "failures": 0,
+              "cost": 3,
+              "workUnits": 2048
+            },
+            {
+              "task": "average",
+              "arm": "expression-elitist",
+              "seed": 1,
+              "solved": false,
+              "failures": 120,
+              "cost": 2,
+              "workUnits": 2048
+            },
+            {
+              "task": "xor",
+              "arm": "composition-hybrid",
+              "seed": 1,
+              "solved": true,
+              "failures": 0,
+              "cost": 1,
+              "workUnits": 2048
+            }
+          ]
+        }
+      }
+    ],
+    "observations": 18,
+    "solved": 13,
+    "workUnits": 36864
+  }
+}

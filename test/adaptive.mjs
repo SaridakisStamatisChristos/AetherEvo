@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import {mkdtempSync,rmSync,readFileSync,writeFileSync} from "node:fs";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
-import {stencilCheck,synthesizeStencil,applyStencil,verifyPolynomials} from "../src/stencil.mjs";
+import {stencilContract,stencilCheck,synthesizeStencil,applyStencil,verifyPolynomials} from "../src/stencil.mjs";
 import {ARMS,chooseArm,adaptiveConfig,planRound,roundEvidence} from "../src/adaptive-model.mjs";
 import {runAdaptive} from "../src/adaptive.mjs";
-import {normalizeJob} from "../src/campaign-model.mjs";
+import {normalizeJob,normalizePlan,summarizeCampaign} from "../src/campaign-model.mjs";
 import {executeJob} from "../src/campaign-job.mjs";
 function pureTests(){
   let checks=0;const ok=(v,m)=>{checks++;if(!v)throw Error(m);};
@@ -49,6 +49,18 @@ function pureTests(){
   rejects(()=>roundEvidence({},{state:"pending"}),"incomplete");
   return {checks,results,syntheticPlannerDecisions:decisions};
 }
+function realStudy(){
+ const config=adaptiveConfig({rounds:6,budget:2048}),prior=[],rounds=[];
+ for(let i=0;i<config.rounds;i++){
+   const planned=planRound(config,prior);
+   const p=normalizePlan(planned.plan);
+   const records=p.jobs.map(executeJob),summary=summarizeCampaign(p,records),evidence=roundEvidence(planned,summary);
+   rounds.push({planned,evidence});prior.push(evidence);
+ }
+ return {config,rounds,observations:prior.flatMap(r=>r.observations).length,solved:prior.flatMap(r=>r.observations).filter(o=>o.solved).length,workUnits:prior.flatMap(r=>r.observations).reduce((s,o)=>s+o.workUnits,0)};
+}
+const study=realStudy();
+assert.deepEqual(study,JSON.parse(readFileSync(new URL('../evidence/adaptive-study.json',import.meta.url),'utf8')).result);
 const evidence=pureTests();
 assert.deepEqual(evidence,JSON.parse(readFileSync(new URL("../evidence/stencil.json",import.meta.url),"utf8")).result);
 const job=normalizeJob({id:"quadrature",domain:"stencil",config:{task:"quadrature",budget:4096}});

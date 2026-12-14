@@ -19,3 +19,4 @@ jobs:
       - run: npm test
       - run: node src/cli.mjs 4 1 512 ci-experiment.json
       - run: node src/register-cli.mjs affine 4 1 1024 ci-register.json
+      - run: node src/expression-cli.mjs average 4 1 1024 ci-expression.json

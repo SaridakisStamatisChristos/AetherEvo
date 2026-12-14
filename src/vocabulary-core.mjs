@@ -1,4 +1,4 @@
-const TYPES=Object.freeze(["u","bool","vec","mat","set","text","graph"]);
+const TYPES=Object.freeze(["u","bool","vec","mat","set","text","graph","seq","heap","tree","dict"]);
 const SIGNATURES=Object.freeze({
   "add": [
     [
@@ -454,6 +454,385 @@ const SIGNATURES=Object.freeze({
       "graph"
     ],
     "graph"
+  ],
+  "seq-empty": [
+    [
+      "seq"
+    ],
+    "bool"
+  ],
+  "seq-size": [
+    [
+      "seq"
+    ],
+    "u"
+  ],
+  "seq-push": [
+    [
+      "seq",
+      "u"
+    ],
+    "seq"
+  ],
+  "seq-pop": [
+    [
+      "seq"
+    ],
+    "seq"
+  ],
+  "seq-dequeue": [
+    [
+      "seq"
+    ],
+    "seq"
+  ],
+  "seq-front": [
+    [
+      "seq"
+    ],
+    "u"
+  ],
+  "seq-back": [
+    [
+      "seq"
+    ],
+    "u"
+  ],
+  "seq-get": [
+    [
+      "seq",
+      "u"
+    ],
+    "u"
+  ],
+  "seq-put": [
+    [
+      "seq",
+      "u",
+      "u"
+    ],
+    "seq"
+  ],
+  "seq-reverse": [
+    [
+      "seq"
+    ],
+    "seq"
+  ],
+  "seq-sum": [
+    [
+      "seq"
+    ],
+    "u"
+  ],
+  "seq-min": [
+    [
+      "seq"
+    ],
+    "u"
+  ],
+  "seq-max": [
+    [
+      "seq"
+    ],
+    "u"
+  ],
+  "seq-mean": [
+    [
+      "seq"
+    ],
+    "u"
+  ],
+  "seq-variance": [
+    [
+      "seq"
+    ],
+    "u"
+  ],
+  "seq-count": [
+    [
+      "seq",
+      "u"
+    ],
+    "u"
+  ],
+  "seq-scan": [
+    [
+      "seq"
+    ],
+    "seq"
+  ],
+  "heap-push": [
+    [
+      "heap",
+      "u"
+    ],
+    "heap"
+  ],
+  "heap-pop": [
+    [
+      "heap"
+    ],
+    "heap"
+  ],
+  "heap-min": [
+    [
+      "heap"
+    ],
+    "u"
+  ],
+  "heap-size": [
+    [
+      "heap"
+    ],
+    "u"
+  ],
+  "heap-empty": [
+    [
+      "heap"
+    ],
+    "bool"
+  ],
+  "tree-root": [
+    [
+      "tree"
+    ],
+    "u"
+  ],
+  "tree-left": [
+    [
+      "tree"
+    ],
+    "u"
+  ],
+  "tree-right": [
+    [
+      "tree"
+    ],
+    "u"
+  ],
+  "tree-size": [
+    [
+      "tree"
+    ],
+    "u"
+  ],
+  "tree-contains": [
+    [
+      "tree",
+      "u"
+    ],
+    "bool"
+  ],
+  "tree-set-root": [
+    [
+      "tree",
+      "u"
+    ],
+    "tree"
+  ],
+  "tree-set-left": [
+    [
+      "tree",
+      "u"
+    ],
+    "tree"
+  ],
+  "tree-set-right": [
+    [
+      "tree",
+      "u"
+    ],
+    "tree"
+  ],
+  "tree-inorder": [
+    [
+      "tree"
+    ],
+    "seq"
+  ],
+  "dict-get": [
+    [
+      "dict",
+      "u"
+    ],
+    "u"
+  ],
+  "dict-has": [
+    [
+      "dict",
+      "u"
+    ],
+    "bool"
+  ],
+  "dict-put": [
+    [
+      "dict",
+      "u",
+      "u"
+    ],
+    "dict"
+  ],
+  "dict-delete": [
+    [
+      "dict",
+      "u"
+    ],
+    "dict"
+  ],
+  "dict-size": [
+    [
+      "dict"
+    ],
+    "u"
+  ],
+  "sat-add": [
+    [
+      "u",
+      "u"
+    ],
+    "u"
+  ],
+  "sat-sub": [
+    [
+      "u",
+      "u"
+    ],
+    "u"
+  ],
+  "abs-diff": [
+    [
+      "u",
+      "u"
+    ],
+    "u"
+  ],
+  "clamp": [
+    [
+      "u",
+      "u",
+      "u"
+    ],
+    "u"
+  ],
+  "lerp": [
+    [
+      "u",
+      "u",
+      "u"
+    ],
+    "u"
+  ],
+  "vec-argmin": [
+    [
+      "vec"
+    ],
+    "u"
+  ],
+  "vec-argmax": [
+    [
+      "vec"
+    ],
+    "u"
+  ],
+  "vec-range": [
+    [
+      "vec"
+    ],
+    "u"
+  ],
+  "vec-mean": [
+    [
+      "vec"
+    ],
+    "u"
+  ],
+  "vec-variance": [
+    [
+      "vec"
+    ],
+    "u"
+  ],
+  "vec-scan": [
+    [
+      "vec"
+    ],
+    "vec"
+  ],
+  "mat-mul": [
+    [
+      "mat",
+      "mat"
+    ],
+    "mat"
+  ],
+  "minplus-mat-vec": [
+    [
+      "mat",
+      "vec"
+    ],
+    "vec"
+  ],
+  "text-find": [
+    [
+      "text",
+      "text"
+    ],
+    "u"
+  ],
+  "text-contains": [
+    [
+      "text",
+      "text"
+    ],
+    "bool"
+  ],
+  "text-slice": [
+    [
+      "text",
+      "u",
+      "u"
+    ],
+    "text"
+  ],
+  "graph-reach": [
+    [
+      "graph",
+      "set"
+    ],
+    "set"
+  ],
+  "if-seq": [
+    [
+      "bool",
+      "seq",
+      "seq"
+    ],
+    "seq"
+  ],
+  "if-heap": [
+    [
+      "bool",
+      "heap",
+      "heap"
+    ],
+    "heap"
+  ],
+  "if-tree": [
+    [
+      "bool",
+      "tree",
+      "tree"
+    ],
+    "tree"
+  ],
+  "if-dict": [
+    [
+      "bool",
+      "dict",
+      "dict"
+    ],
+    "dict"
   ]
 });
 function boundedInt(x,min,max,name){if(!Number.isSafeInteger(x)||x<min||x>max)throw RangeError(name);return x;}
@@ -466,11 +845,26 @@ function checkValue(t,v,bits){
   else if(t==="graph")boundedInt(v,0,15,t);
   else if(t==="bool"){if(typeof v!=="boolean")throw TypeError(t);}
   else if(t==="text"){if(typeof v!=="string"||!/^[01]{0,2}$/.test(v))throw TypeError(t);}
-  else{if(!Array.isArray(v)||v.length!==(t==="vec"?2:4))throw TypeError(t);for(const n of v)boundedInt(n,0,mask,t);}
+  else if(t==="seq"||t==="heap"){
+    if(!Array.isArray(v)||v.length>3)throw TypeError(t);
+    for(const n of v)boundedInt(n,0,mask,t);
+    if(t==="heap"&&v.slice(1).some(n=>n<v[0]))throw TypeError("heap invariant");
+  }else if(t==="tree"||t==="dict"){
+    if(!Array.isArray(v)||v.length!==(t==="tree"?3:2))throw TypeError(t);
+    for(const n of v)if(n!==null)boundedInt(n,0,mask,t);
+    if(t==="tree"&&v[0]===null&&(v[1]!==null||v[2]!==null))throw TypeError("tree invariant");
+  }else{if(!Array.isArray(v)||v.length!==(t==="vec"?2:4))throw TypeError(t);for(const n of v)boundedInt(n,0,mask,t);}
   return v;
 }
 
-function typeSize(t,bits){checkType(t);const n=1<<bits;return t==="u"||t==="set"?n:t==="bool"?2:t==="text"?7:t==="graph"?16:t==="vec"?n*n:n**4;}
+function typeSize(t,bits){
+  checkType(t);const n=1<<bits;
+  if(t==="seq")return 1+n+n*n+n**3;
+  if(t==="heap")return 1+n+n*(n+1)/2+n*(n+1)*(2*n+1)/6;
+  if(t==="tree")return 1+n*(n+1)**2;
+  if(t==="dict")return (n+1)**2;
+  return t==="u"||t==="set"?n:t==="bool"?2:t==="text"?7:t==="graph"?16:t==="vec"?n*n:n**4;
+}
 
 function finiteValues(t,bits){
   boundedInt(bits,2,4,"bits");const n=1<<bits,count=typeSize(t,bits);
@@ -478,6 +872,18 @@ function finiteValues(t,bits){
   if(t==="bool")return [false,true];
   if(t==="text")return ["","0","1","00","01","10","11"];
   if(t==="u"||t==="set"||t==="graph")return Array.from({length:count},(_,i)=>i);
+  if(t==="seq"||t==="heap"){
+    const out=[[]];for(let len=1;len<=3;len++)for(let code=0;code<n**len;code++){
+      let i=code;const v=Array.from({length:len},()=>{const x=i%n;i=Math.floor(i/n);return x;});
+      if(t==="seq"||v.slice(1).every(x=>x>=v[0]))out.push(v);
+    }return out;
+  }
+  if(t==="tree"||t==="dict"){
+    const vals=[null,...Array.from({length:n},(_,i)=>i)],out=[];
+    if(t==="tree"){out.push([null,null,null]);for(let a=0;a<n;a++)for(const b of vals)for(const c of vals)out.push([a,b,c]);}
+    else for(const a of vals)for(const b of vals)out.push([a,b]);
+    return out;
+  }
   return Array.from({length:count},(_,i)=>Array.from({length:t==="vec"?2:4},()=>{const v=i%n;i=Math.floor(i/n);return v;}));
 }
 
@@ -508,6 +914,50 @@ function primitive(op,a,bits){
     case "text-length":return x.length;case "text-cat":return (x+y).slice(0,2);case "text-reverse":return x.split("").reverse().join("");case "text-prefix":return x.startsWith(y);case "text-eq":return x===y;case "text-at":return y<x.length?Number(x[y]):0;
     case "graph-neighbors":{let r=0;for(let i=0;i<2;i++)if(y&(1<<i))r|=(x>>>(2*i))&3;return r;}
     case "graph-edge":return y<2&&z<2&&Boolean(x&(1<<(2*y+z)));
+    case "seq-empty":case "heap-empty":return x.length===0;
+    case "seq-size":case "heap-size":return x.length;
+    case "seq-push":return x.length===3?x:[...x,y];
+    case "seq-pop":return x.slice(0,-1);
+    case "seq-dequeue":return x.slice(1);
+    case "seq-front":case "heap-min":return x[0]??0;
+    case "seq-back":return x.at(-1)??0;
+    case "seq-get":return x[y]??0;
+    case "seq-put":return x.map((v,i)=>i===y?z:v);
+    case "seq-reverse":return x.slice().reverse();
+    case "seq-sum":return x.reduce((s,v)=>s+v,0)&m;
+    case "seq-min":return x.length?Math.min(...x):0;
+    case "seq-max":return x.length?Math.max(...x):0;
+    case "seq-mean":return x.length?Math.floor(x.reduce((s,v)=>s+v,0)/x.length):0;
+    case "seq-variance":{const n=x.length,s=x.reduce((a,v)=>a+v,0),q=x.reduce((a,v)=>a+v*v,0);return n?Math.floor((n*q-s*s)/(n*n))&m:0;}
+    case "seq-count":return x.filter(v=>v===y).length;
+    case "seq-scan":{let s=0;return x.map(v=>s=(s+v)&m);}
+    case "heap-push":{if(x.length===3)return x;const v=[...x,y],i=v.length-1;if(i&&v[i]<v[0])[v[i],v[0]]=[v[0],v[i]];return v;}
+    case "heap-pop":{if(!x.length)return [];const v=x.slice(),last=v.pop();if(!v.length)return v;v[0]=last;const i=v.length===2||v[1]<=v[2]?1:2;if(i<v.length&&v[i]<v[0])[v[i],v[0]]=[v[0],v[i]];return v;}
+    case "tree-root":return x[0]??0;case "tree-left":return x[1]??0;case "tree-right":return x[2]??0;
+    case "tree-size":return x.filter(v=>v!==null).length;
+    case "tree-contains":return x.includes(y);
+    case "tree-set-root":return [y,x[1],x[2]];
+    case "tree-set-left":return x[0]===null?x:[x[0],y,x[2]];
+    case "tree-set-right":return x[0]===null?x:[x[0],x[1],y];
+    case "tree-inorder":return [x[1],x[0],x[2]].filter(v=>v!==null);
+    case "dict-get":return y<2?x[y]??0:0;
+    case "dict-has":return y<2&&x[y]!==null;
+    case "dict-put":return x.map((v,i)=>i===y?z:v);
+    case "dict-delete":return x.map((v,i)=>i===y?null:v);
+    case "dict-size":return x.filter(v=>v!==null).length;
+    case "sat-add":return Math.min(m,x+y);case "sat-sub":return Math.max(0,x-y);case "abs-diff":return Math.abs(x-y);
+    case "clamp":return Math.max(Math.min(y,z),Math.min(Math.max(y,z),x));
+    case "lerp":return Math.floor((x*(m-z)+y*z)/m);
+    case "vec-argmin":return x[0]<=x[1]?0:1;case "vec-argmax":return x[0]>=x[1]?0:1;
+    case "vec-range":return Math.abs(x[0]-x[1]);case "vec-mean":return Math.floor((x[0]+x[1])/2);
+    case "vec-variance":return Math.floor((x[0]-x[1])**2/4)&m;
+    case "vec-scan":return [x[0],(x[0]+x[1])&m];
+    case "mat-mul":return [0,1,2,3].map(i=>{const row=(i>>1)*2,col=i&1;return (x[row]*y[col]+x[row+1]*y[col+2])&m;});
+    case "minplus-mat-vec":return [0,2].map(i=>Math.min(m,x[i]+y[0],x[i+1]+y[1]));
+    case "text-find":{const i=x.indexOf(y);return i<0?m:i;}
+    case "text-contains":return x.includes(y);
+    case "text-slice":return x.slice(y,y+z);
+    case "graph-reach":{let s=y&3;for(let i=0;i<2;i++)s|=primitive("graph-neighbors",[x,s],bits);return s;}
     default:if(op.startsWith("if-"))return x?y:z;throw TypeError("primitive");
   }
 }

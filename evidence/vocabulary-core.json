@@ -1,5 +1,6 @@
 {
-  "checks": 54504,
-  "types": 7,
-  "primitives": 66
+  "checks": 109033,
+  "types": 11,
+  "primitives": 123,
+  "structureChecks": 36501
 }

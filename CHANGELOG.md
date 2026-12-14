@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2.0.0-rc.1
-- Typed finite computational language (66 primitives, seven types), bounded lexical memory, repeat/map/fold control.
+- Typed finite computational language (123 primitives, eleven types), bounded lexical memory, repeat/map/fold control.
 - Semantic cost-layer search, exact truth-table specifications, automatic verified abstraction, recursively callable vocabulary, width transfer and persistent libraries.
 - Paired fixed/growing study with preserved negative results; SDK and standalone study CLI. Restartable custom truth-table curricula and immutable full-history stage checkpoints. Existing v1 engines and interfaces unchanged.
 

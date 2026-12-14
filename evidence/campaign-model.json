@@ -1,6 +1,6 @@
 {
   "environment": "JavaScript execution environment",
-  "pureAssertions": 18,
+  "pureAssertions": 27,
   "examplePlan": {
     "schema": 1,
     "engine": "aetherevo-campaign-v1",

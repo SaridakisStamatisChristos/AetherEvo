@@ -16,6 +16,7 @@ function pureTests(){
   rejects(()=>normalizePlan({...raw,limits:{workUnits:100,caseSlots:16639}}),"case cap");
   rejects(()=>normalizePlan({...raw,jobs:[raw.jobs[0],raw.jobs[0]]}),"duplicate");
   rejects(()=>normalizeJob({id:"../a",domain:"sorting"}),"path");
+  for(const id of ["manifest","con","prn","aux","nul","com1","com9","lpt1","lpt9"])rejects(()=>normalizeJob({id,domain:"sorting"}),"reserved filename");
   rejects(()=>normalizeJob({id:"a",domain:"sorting",config:{budget:0}}),"budget");
   rejects(()=>normalizeJob({id:"a",domain:"expression",config:{maxDepth:7}}),"depth");
   rejects(()=>normalizeJob({id:"a",domain:"register",config:{strategy:"bad"}}),"strategy");

@@ -8,7 +8,7 @@ function choice(x,allowed,name){if(!allowed.includes(x))throw new RangeError(nam
 
 function normalizeJob(raw){
   objectShape(raw,["id","domain","config"],"job");
-  if(typeof raw.id!=="string"||!/^[a-z][a-z0-9-]{0,47}$/.test(raw.id))throw new TypeError("job ID");
+  if(typeof raw.id!=="string"||!/^[a-z][a-z0-9-]{0,47}$/.test(raw.id)||/^(manifest|con|prn|aux|nul|com[1-9]|lpt[1-9])$/.test(raw.id))throw new TypeError("job ID");
   const domain=choice(raw.domain,["sorting","register","expression","composition","graph"],"domain"),c=raw.config??{};
   const budget=integer(c.budget??512,domain==="graph"?3:domain==="composition"?4:1,4096,"budget");
   let config,upper;

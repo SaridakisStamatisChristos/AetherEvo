@@ -10,4 +10,8 @@ Gates:
 - Public SDK root import and documentation.
 - Maintain existing archive schemas; preserve failed experiments; do not overwrite immutable records.
 
-Release status is determined by CI on the exact candidate commit, not by this checklist. Browser automation covers Chromium on Ubuntu, not every browser or operating system. SDK input is trusted local JavaScript; JSON archives are validated, not authenticated. Resource reservations are logical, not physical quotas. Runtime benchmarks are smoke measurements with mixed all-in results. No public tag or npm publication is implied by candidate preparation. Repository currently has no explicit license; distribution terms require owner selection before an open-source release.
+Release status is determined by CI on the exact candidate commit, not by this checklist. Browser automation covers Chromium on Ubuntu 24.04, not every browser or operating system. SDK input is trusted local JavaScript; JSON archives are validated, not authenticated. Resource reservations are logical, not physical quotas. Runtime benchmarks are smoke measurements with mixed all-in results. The project is MIT-licensed. The npm package remains private (not published to npm).
+
+## Qualified release candidate
+
+Commit `7f401185b87342da353ffee3f7b19072f6cb865b` passed all three jobs in [push run 49404945573](https://github.com/SaridakisStamatisChristos/AetherEvo/actions/runs/49404945573) and [PR run 49404956749](https://github.com/SaridakisStamatisChristos/AetherEvo/actions/runs/49404956749): Ubuntu, Windows, and Chromium on Ubuntu 24.04. The stable-version promotion changes license and release metadata/documentation only; the stable head is independently subject to the same CI gates.

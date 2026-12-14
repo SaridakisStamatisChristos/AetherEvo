@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0 — 2026-12-15
+- Adopt the MIT License and promote the qualified release candidate to version 1.0.0.
+- Preserve the full research history and existing archive schemas.
+- RC1 passed the Node 22 Ubuntu/Windows matrix and the real Chromium workflow on Ubuntu 24.04.
+
 ## 1.0.0-rc.1
 - Supported dependency-free Node SDK, release campaign, real-browser qualification.
 - Export revalidates serialized algorithm contracts and programs; catalog verifies winner provenance.

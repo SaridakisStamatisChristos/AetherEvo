@@ -2,7 +2,7 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## v1.0 release candidate
+## v1.0.0
 
 The first domain is fixed-width ascending sorting networks (2–10 wires). A genome is a bounded sequence of compare-exchange operations; a candidate executes on finite numeric inputs. The evaluator exhaustively checks every binary input. The zero-one principle for comparator networks makes this an exact sorting correctness criterion, not a sampled fitness proxy. This does not establish optimal network size. The secondary objective is comparator count, not measured wall-clock speed.
 
@@ -62,3 +62,7 @@ E. Persistent lineage storage, restartable campaigns, bounded parallel execution
 F. Scientific UI, SDK, visualization and cross-platform release qualification.
 
 The current foundation is a deliberately narrow experimental system, not a general algorithm inventor. No claim of novel algorithms or state-of-the-art performance is made. See docs/FOUNDATION.md and evidence/foundation.json.
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Stamatis-Christos Saridakis.

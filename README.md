@@ -2,7 +2,7 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## Foundation v0.7 (research)
+## Foundation v0.8 (research)
 
 The first domain is fixed-width ascending sorting networks (2–10 wires). A genome is a bounded sequence of compare-exchange operations; a candidate executes on finite numeric inputs. The evaluator exhaustively checks every binary input. The zero-one principle for comparator networks makes this an exact sorting correctness criterion, not a sampled fitness proxy. This does not establish optimal network size. The secondary objective is comparator count, not measured wall-clock speed.
 
@@ -16,9 +16,11 @@ Compositional synthesis adds target-independent cost-layer enumeration, exact se
 
 Persistent knowledge libraries add checksummed export/import, source and destination semantic revalidation, cross-width transfer, and a graph-reachability transition synthesis domain. See [knowledge contract](docs/KNOWLEDGE.md) and [evidence](evidence/knowledge.json).
 
-Resumable research campaigns schedule all five discovery domains across bounded local CPU workers, persist immutable per-job checkpoints and enforce declared work reservations. See [campaign contract](docs/CAMPAIGNS.md).
+Resumable research campaigns schedule all six discovery domains across bounded local CPU workers, persist immutable per-job checkpoints and enforce declared work reservations. See [campaign contract](docs/CAMPAIGNS.md).
 
 Evidence-driven adaptive campaigns select strategies using recorded exact-solution outcomes. Rational stencil discovery adds counterexample-guided numerical synthesis and exact polynomial verification. See [adaptive contract](docs/ADAPTIVE.md).
+
+The offline scientific workstation consolidates campaign winners, revalidates their declared contracts, explores candidate genealogy, and exports standalone executable modules and Markdown reports. See [workstation contract](docs/WORKSTATION.md).
 
 ## Run
 
@@ -38,9 +40,10 @@ node src/campaign-cli.mjs examples/campaign.json campaign-output 2 2
 node src/campaign-cli.mjs examples/campaign.json campaign-output 4
 node src/stencil-cli.mjs quadrature stencil-experiment.json
 node src/adaptive-cli.mjs adaptive-output 6 1024 3
+node src/workstation-cli.mjs campaign-output workstation-output
 ```
 
-The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.
+Open `workstation-output/index.html` in your browser. The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.
 
 ## Roadmap
 

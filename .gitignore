@@ -21,3 +21,5 @@ stencil-experiment.json
 ci-stencil.json
 adaptive-output/
 ci-adaptive/
+workstation-output/
+ci-workstation/

@@ -30,3 +30,4 @@ jobs:
       - run: node src/stencil-cli.mjs quadrature ci-stencil.json
       - run: node src/adaptive-cli.mjs ci-adaptive 6 1024 3 2
       - run: node src/adaptive-cli.mjs ci-adaptive 6 1024 3
+      - run: node src/workstation-cli.mjs ci-campaign ci-workstation

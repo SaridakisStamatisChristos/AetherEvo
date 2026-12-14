@@ -1,0 +1,68 @@
+{
+  "environment": "JavaScript execution environment; executed fetched production function bodies",
+  "result": {
+    "checks": 66454,
+    "qualified": 6,
+    "distinct": 7,
+    "runs": 8,
+    "results": [
+      {
+        "domain": "sorting",
+        "cases": 17,
+        "verification": {
+          "kind": "zero-one-principle",
+          "cases": 16,
+          "failures": 0
+        }
+      },
+      {
+        "domain": "register",
+        "cases": 256,
+        "verification": {
+          "kind": "exhaustive-input-pairs",
+          "cases": 256,
+          "failures": 0
+        }
+      },
+      {
+        "domain": "expression",
+        "cases": 256,
+        "verification": {
+          "kind": "exhaustive-input-pairs",
+          "cases": 256,
+          "failures": 0
+        }
+      },
+      {
+        "domain": "composition",
+        "cases": 256,
+        "verification": {
+          "kind": "exhaustive-input-pairs",
+          "cases": 256,
+          "failures": 0
+        }
+      },
+      {
+        "domain": "graph",
+        "cases": 65536,
+        "verification": {
+          "kind": "exhaustive-loopless-directed-graphs",
+          "cases": 66066,
+          "failures": 0,
+          "closureFailures": 0,
+          "trainingFailures": 0
+        }
+      },
+      {
+        "domain": "stencil",
+        "cases": 125,
+        "verification": {
+          "kind": "exact-moments-and-polynomials",
+          "cases": 625,
+          "failures": 0,
+          "momentFailures": 0
+        }
+      }
+    ]
+  }
+}

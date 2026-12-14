@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import {renderWorkstation} from "../src/workstation.mjs";
+const catalog={schema:1,name:"</script><script>alert(1)</script>",summary:{completed:0,pending:1,consumedWorkUnits:0},entries:[],runs:[]};
+const html=renderWorkstation(catalog);
+assert.ok(!html.includes(catalog.name));
+assert.ok(html.includes("\\u003c/script>"));
+const match=html.match(/<script type="application\/json" id="catalog">([^]*?)<\/script>/);
+assert.equal(JSON.parse(match[1]).name,catalog.name);
+const script=html.match(/<script>\(([^]*?)\)\(\);<\/script>/);
+assert.doesNotThrow(()=>new Function("return ("+script[1]+")"));
+assert.ok(html.includes("Download executable JavaScript"));
+console.log("workstation serialization and script syntax checks passed");

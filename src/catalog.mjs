@@ -1,0 +1,122 @@
+import {normalizeJob,summarizeCampaign} from "./campaign-model.mjs";
+import {evaluate} from "./core.mjs";
+import {evaluateProgram} from "./register.mjs";
+import {evaluateTree} from "./expression.mjs";
+import {graphVerify,graphTreeCost} from "./graph.mjs";
+import {stencilValidate,stencilContract,stencilCheck,verifyPolynomials} from "./stencil.mjs";
+
+function winnerSpec(record){
+  const job=normalizeJob({id:record.job.id,domain:record.job.domain,config:record.job.config});
+  if(JSON.stringify(job)!==JSON.stringify(record.job)||record.schema!==1)throw Error("noncanonical record");
+  const {domain,config}=job,b=record.result?.best;
+  if(!b||!record.summary||!Array.isArray(record.result.history))throw Error("missing result");
+  let program,contract,verification,cost,failures;
+  if(domain==="sorting"){
+    program=b.network;contract={width:config.width};
+    const s=evaluate(config.width,program);failures=s.failures;cost=s.comparators;
+    verification={kind:"zero-one-principle",cases:s.cases,failures};
+  }else if(domain==="register"){
+    program=b.genome;contract={bits:config.bits,task:config.task};
+    const s=evaluateProgram(config.task,config.bits,program);failures=s.failures;cost=s.instructions;
+    verification={kind:"exhaustive-input-pairs",cases:s.cases,failures};
+  }else if(domain==="expression"||domain==="composition"){
+    program=domain==="expression"?b.genome:b.tree;contract={bits:config.bits,task:config.task};
+    const s=evaluateTree(config.task,config.bits,program);failures=s.failures;cost=s.ops;
+    verification={kind:"exhaustive-input-pairs",cases:s.cases,failures};
+  }else if(domain==="graph"){
+    program=b.tree;contract={trainingVertices:config.n,maxVerifiedVertices:4};
+    const training=graphVerify(program,config.n);failures=training.transitionFailures;cost=graphTreeCost(program);
+    const holdout=[1,2,3,4].map(n=>graphVerify(program,n));
+    verification={kind:"exhaustive-loopless-directed-graphs",cases:holdout.reduce((s,x)=>s+x.cases,0),failures:holdout.reduce((s,x)=>s+x.transitionFailures,0),closureFailures:holdout.reduce((s,x)=>s+x.closureFailures,0),trainingFailures:failures};
+  }else{
+    program={weights:b.weights,denominator:b.denominator};contract={task:config.task,nodes:[-1,0,1],normalized:config.task==="quadrature"};
+    cost=stencilValidate(program);const {degrees}=stencilContract(config.task);
+    failures=degrees.filter(d=>!stencilCheck(config.task,program,d).pass).length;
+    const s=verifyPolynomials(config.task,program);
+    verification={kind:"exact-moments-and-polynomials",cases:s.cases,failures:s.failures,momentFailures:failures};
+  }
+  if(record.summary.failures!==failures||record.summary.cost!==cost||record.summary.solved!==(failures===0)||record.summary.workUnits!==record.result.history.length)throw Error("winner or summary mismatch");
+  const qualified=failures===0&&verification.failures===0&&(verification.closureFailures??0)===0;
+  return {domain,contract,program:JSON.parse(JSON.stringify(program)),cost,qualified,verification};
+}
+
+function lineage(record){
+  const history=record.result.history,rows=[];
+  for(let i=0;i<history.length;i++){
+    const c=history[i];
+    if(c?.id!==i)throw Error("history identity");
+    const parents=c.parents??[];
+    if(!Array.isArray(parents)||parents.some(p=>!Number.isSafeInteger(p)||p<0||p>=i))throw Error("invalid lineage");
+    const failures=c.score?.failures??c.failures??(c.solved===true?0:null);
+    if(failures!==null&&(!Number.isSafeInteger(failures)||failures<0))throw Error("invalid score");
+    rows.push({id:i,parents:parents.slice(),operation:c.operation??c.phase??(record.job.domain==="stencil"?"moment-check":"enumeration"),failures,cost:c.score?.comparators??c.score?.instructions??c.score?.ops??c.ops??c.cost??null,program:c.network??c.genome??c.tree??(c.weights?{weights:c.weights,denominator:c.denominator}:null)});
+  }
+  return rows;
+}
+
+function buildCatalog(plan,records){
+  const summary=summarizeCampaign(plan,records),entries=[],runs=[];
+  for(const job of plan.jobs){
+    const r=records.find(x=>x.job.id===job.id);
+    if(!r)continue;
+    const spec=winnerSpec(r),nodes=lineage(r);
+    const key=JSON.stringify({domain:spec.domain==="composition"?"expression":spec.domain,contract:spec.contract,program:spec.program});
+    let entry=entries.find(x=>x.key===key);
+    if(!entry){entry={id:"algorithm-"+String(entries.length+1).padStart(3,"0"),key,...spec,sources:[]};entries.push(entry);}
+    entry.sources.push({jobId:job.id,domain:job.domain,seed:job.config.seed??null,strategy:job.config.strategy??job.config.method??"enumeration"});
+    runs.push({jobId:job.id,entryId:entry.id,summary:r.summary,config:job.config,bestId:r.result.best.id??null,nodes});
+  }
+  return {schema:1,name:plan.name,summary,entries:entries.map(({key,...x})=>x),runs};
+}
+
+function exportRuntime(spec,...args){
+  // This is a standalone executable interpreter with no filesystem or network access.
+  const int=(x,lo,hi)=>{if(!Number.isSafeInteger(x)||x<lo||x>hi)throw new RangeError("integer input");};
+  const finiteVector=(x,n)=>{if(!Array.isArray(x)||x.length!==n||!Array.from(x).every(Number.isFinite))throw new TypeError("finite vector");};
+  const {domain,contract,program}=spec;
+  const bitop=(op,x,y,mask)=>{switch(op){case "add":return (x+y)&mask;case "sub":return (x-y)&mask;case "and":return x&y;case "or":return x|y;case "xor":return x^y;case "not":return (~x)&mask;case "shl1":return (x<<1)&mask;case "shr1":return x>>>1;default:throw new TypeError("opcode");}};
+  if(domain==="sorting"){
+    const input=args[0];finiteVector(input,contract.width);const out=input.slice();
+    for(const [i,j] of program)if(out[i]>out[j])[out[i],out[j]]=[out[j],out[i]];
+    return out;
+  }
+  if(domain==="register"||domain==="expression"||domain==="composition"){
+    const [a,b]=args,mask=(1<<contract.bits)-1;int(a,0,mask);int(b,0,mask);
+    if(domain==="register"){
+      const r=[a,b,0,0];for(const [op,d,s,t] of program)r[d]=bitop(op,r[s],r[t],mask);return r[2];
+    }
+    function run(t){const [op,x,y]=t;if(op==="a")return a;if(op==="b")return b;if(op==="zero")return 0;if(op==="one")return 1;return bitop(op,run(x),y?run(y):0,mask);}
+    return run(program);
+  }
+  if(domain==="graph"){
+    const [n,rows,source]=args;int(n,1,contract.maxVerifiedVertices);
+    const mask=(1<<n)-1;int(source,0,mask);if(!Array.isArray(rows)||rows.length!==n)throw new TypeError("adjacency");
+    for(let i=0;i<n;i++){int(rows[i],0,mask);if(rows[i]&(1<<i))throw new RangeError("self loop");}
+    function run(t,set){const [op,l,r]=t;if(op==="current")return set;if(op==="empty")return 0;if(op==="all")return mask;
+      const x=run(l,set);if(op==="neighbors"){let out=0;for(let i=0;i<n;i++)if(x&(1<<i))out|=rows[i];return out;}
+      const y=run(r,set);switch(op){case "union":return x|y;case "intersection":return x&y;case "difference":return x&~y;case "xor":return x^y;default:throw new TypeError("opcode");}}
+    let set=source;for(let i=0;i<=n;i++){const next=run(program,set);if((next&set)!==set)throw Error("non-extensive");if(next===set)return set;set=next;}throw Error("iteration bound");
+  }
+  if(domain==="stencil"){const samples=args[0];finiteVector(samples,3);return program.weights.reduce((s,w,i)=>s+w*samples[i],0)/program.denominator;}
+  throw new TypeError("domain");
+}
+
+function moduleSource(entry){
+  // Only accept a catalog entry with its original verification; callers cannot supply arbitrary code.
+  if(!entry.qualified)throw Error("algorithm is not qualified");
+  const spec={domain:entry.domain,contract:entry.contract,program:entry.program};
+  const safe=JSON.stringify(spec);
+  return "// AetherEvo standalone algorithm; use only the declared contract.\nconst spec="+safe+";\n"+exportRuntime.toString()+"\nexport const contract=Object.freeze(JSON.parse(JSON.stringify(spec.contract)));\nexport function execute(...args){return exportRuntime(spec,...args);}\n";
+}
+
+function reportMarkdown(catalog){
+  const lines=["# AetherEvo campaign: "+catalog.name,"","Completed jobs: "+catalog.summary.completed+"/"+(catalog.summary.completed+catalog.summary.pending),"","Qualified distinct algorithms: "+catalog.entries.filter(e=>e.qualified).length,"","| Algorithm | Domain | Cost | Revalidated cases | Failures | Qualified |","|---|---|---:|---:|---:|---|"];
+  for(const e of catalog.entries)lines.push("| "+[e.id,e.domain,e.cost,e.verification.cases,e.verification.failures,e.qualified?"yes":"no"].join(" | ")+" |");
+  for(const e of catalog.entries){
+    lines.push("","## "+e.id,"","Contract: `"+JSON.stringify(e.contract)+"`","","Sources: "+e.sources.map(s=>s.jobId).join(", "),"","Verification: `"+JSON.stringify(e.verification)+"`","","```json",JSON.stringify(e.program,null,2),"```");
+  }
+  lines.push("","Scope: qualification is limited to the declared domain. Operator counts are domain-specific, not timing or cross-domain complexity comparisons. No novelty claim. Unsolved runs are retained.","");
+  return lines.join("\n");
+}
+
+export {winnerSpec,lineage,buildCatalog,exportRuntime,moduleSource,reportMarkdown};

@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.0-rc.1
+- Wide word execution and exact symbolic equivalence with counterexamples and unknown outcomes.
+- Variable-length sequence transforms, fuel-bounded structural folds, repeated-subexpression extraction, equivalence-based pruning, generated objectives and proof-guided enumerative synthesis.
+- Native C, C++ and Rust source generation with compiler qualification and full experiment artifacts.
+
 ## 2.0.0-rc.2
 - Live vocabulary curriculum laboratory, worker-backed stage control, shared execution lease, restart recovery, candidate inspection, module dependency view, raw library/report downloads and standalone verified module exports.
 - Native API and real Chromium workflow qualification added, with exhaustive portable-module replay at all three widths and structured-data export tests.

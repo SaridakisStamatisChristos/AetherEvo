@@ -58,3 +58,19 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
+  native-invention:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: gcc --version && g++ --version && rustc --version
+      - run: npm run test:native
+      - run: npm run invention -- ci-invention
+      - uses: actions/upload-artifact@v4
+        with:
+          name: symbolic-invention-evidence
+          path: ci-invention/
+          if-no-files-found: error

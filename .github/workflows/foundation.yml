@@ -31,6 +31,22 @@ jobs:
       - run: node src/adaptive-cli.mjs ci-adaptive 6 1024 3 2
       - run: node src/adaptive-cli.mjs ci-adaptive 6 1024 3
       - run: node src/workstation-cli.mjs ci-campaign ci-workstation
+      - run: node src/curriculum-cli.mjs examples/vocabulary-curriculum.json ci-curriculum 2
+      - run: node src/curriculum-cli.mjs examples/vocabulary-curriculum.json ci-curriculum
+  vocabulary-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node src/vocabulary-cli.mjs ci-vocabulary
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vocabulary-full-study
+          path: ci-vocabulary/
+          if-no-files-found: error
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 10

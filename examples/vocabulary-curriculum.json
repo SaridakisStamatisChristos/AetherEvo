@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "recursive-curriculum",
+  "bits": 3,
+  "tasks": [
+    "gray",
+    "gray-next",
+    "gray-vector",
+    "gray-vector-sum"
+  ],
+  "options": {
+    "budget": 12000,
+    "maxSurface": 5,
+    "ops": [
+      "add",
+      "sub",
+      "xor",
+      "shr1",
+      "shl1",
+      "and",
+      "or",
+      "not",
+      "pair",
+      "first",
+      "second",
+      "sum",
+      "get"
+    ],
+    "controls": [
+      "map"
+    ]
+  }
+}

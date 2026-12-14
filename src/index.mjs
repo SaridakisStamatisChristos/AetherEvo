@@ -20,3 +20,4 @@ export {vocabularyInfo} from "./vocabulary-core.mjs";
 export {taskSpec,normalizeTask,emptyVocabulary,executeVocabulary,analyzeVocabulary,searchVocabulary,promoteDiscovery,transferVocabulary} from "./vocabulary.mjs";
 export {runVocabularyStudy} from "./vocabulary-study.mjs";
 export {saveVocabulary,loadVocabulary} from "./vocabulary-io.mjs";
+export {normalizeCurriculum,runVocabularyCurriculum} from "./vocabulary-curriculum.mjs";

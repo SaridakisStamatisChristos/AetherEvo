@@ -8,6 +8,8 @@ The new typed language supports 66 base primitives, seven finite types, lexical 
 
 ```sh
 npm run vocabulary -- vocabulary-output
+npm run curriculum -- examples/vocabulary-curriculum.json curriculum-output 2
+npm run curriculum -- examples/vocabulary-curriculum.json curriculum-output
 ```
 
 ## v1.0 foundation

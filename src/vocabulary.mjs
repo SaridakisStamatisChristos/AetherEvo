@@ -132,7 +132,7 @@ function searchVocabulary(rawTask,library=emptyVocabulary(rawTask.bits),options=
       for(const [type,values] of [["u",[0,1]],["bool",[false,true]],["set",[0]],["text",[""]]])for(const value of values)yield {tree:["const",type,value]};
       return;
     }
-    for(const op of [...baseOps,...moduleOps,...(ctx===root?mapOps:[])]){
+    for(const op of [...baseOps,...moduleOps,...(ctx===root&&controls.includes("map")?mapOps:[])]){
       // A lane context deliberately excludes vector-valued module calls and maps;
       // its scalar lambda grammar is otherwise identical for both baselines.
       if(ctx!==root&&(op.output==="vec"||op.inputs.includes("vec")))continue;

@@ -1,5 +1,8 @@
 import { execute, evaluate, referenceNetwork, rank, search } from '../src/core.mjs';
 
+import {readFileSync} from "node:fs";
+const historical=JSON.parse(readFileSync(new URL("../evidence/foundation.json",import.meta.url),"utf8")).results;
+
 function qualification() {
   let checks=0;
   const eq=(a,b,msg)=>{checks++;if(JSON.stringify(a)!==JSON.stringify(b))throw Error(msg);};
@@ -44,6 +47,7 @@ function qualification() {
     }
     results.push({seed,evolution:{failures:a.best.score.failures,comparators:a.best.score.comparators},random:{failures:b.best.score.failures,comparators:b.best.score.comparators}});
   }
+  eq(results,historical,"historical sorting experiment regression");
   return {checks,results};
 }
 

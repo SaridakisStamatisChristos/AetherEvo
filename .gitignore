@@ -1,3 +1,5 @@
 node_modules/
 experiment.json
 ci-experiment.json
+register-experiment.json
+ci-register.json

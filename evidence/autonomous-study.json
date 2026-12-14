@@ -1,0 +1,919 @@
+{
+  "schema": 1,
+  "config": {
+    "seed": 17,
+    "rounds": 8,
+    "budget": 4096,
+    "maxSurface": 3,
+    "maxExpanded": 24,
+    "proofBudget": 32,
+    "nodeLimit": 100000
+  },
+  "completed": 8,
+  "pending": 0,
+  "rows": [
+    {
+      "index": 0,
+      "objective": {
+        "id": "round-0",
+        "index": 0,
+        "family": 0,
+        "depth": 0,
+        "steps": [],
+        "target": [
+          "xor",
+          [
+            "arg",
+            0
+          ],
+          [
+            "shr1",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "cost": 2
+      },
+      "decision": "promote",
+      "dependencies": [],
+      "fixed": {
+        "candidates": 1853,
+        "evaluated": 1853,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 59296,
+        "expandedWork": 174688,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "growing": {
+        "candidates": 1853,
+        "evaluated": 1853,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 59296,
+        "expandedWork": 174688,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "fixedCost": 2,
+      "growingCost": 2
+    },
+    {
+      "index": 1,
+      "objective": {
+        "id": "round-1",
+        "index": 1,
+        "family": 1,
+        "depth": 0,
+        "steps": [],
+        "target": [
+          "and",
+          [
+            "not",
+            [
+              "arg",
+              0
+            ]
+          ],
+          [
+            "arg",
+            1
+          ]
+        ],
+        "cost": 2
+      },
+      "decision": "promote",
+      "dependencies": [],
+      "fixed": {
+        "candidates": 1262,
+        "evaluated": 1262,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 40384,
+        "expandedWork": 117952,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "growing": {
+        "candidates": 2098,
+        "evaluated": 1414,
+        "duplicates": 684,
+        "rejected": 0,
+        "sampleCases": 45248,
+        "expandedWork": 140608,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "fixedCost": 2,
+      "growingCost": 2
+    },
+    {
+      "index": 2,
+      "objective": {
+        "id": "round-2",
+        "index": 2,
+        "family": 0,
+        "depth": 1,
+        "steps": [
+          "shr1"
+        ],
+        "target": [
+          "shr1",
+          [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ]
+        ],
+        "cost": 3
+      },
+      "decision": "promote",
+      "dependencies": [
+        "m0"
+      ],
+      "fixed": {
+        "candidates": 4096,
+        "evaluated": 4096,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 131072,
+        "expandedWork": 391424,
+        "proofAttempts": 0,
+        "solved": false,
+        "stop": "candidate-budget"
+      },
+      "growing": {
+        "candidates": 689,
+        "evaluated": 145,
+        "duplicates": 544,
+        "rejected": 0,
+        "sampleCases": 4640,
+        "expandedWork": 13856,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "fixedCost": null,
+      "growingCost": 4
+    },
+    {
+      "index": 3,
+      "objective": {
+        "id": "round-3",
+        "index": 3,
+        "family": 1,
+        "depth": 1,
+        "steps": [
+          "shr1"
+        ],
+        "target": [
+          "shr1",
+          [
+            "and",
+            [
+              "not",
+              [
+                "arg",
+                0
+              ]
+            ],
+            [
+              "arg",
+              1
+            ]
+          ]
+        ],
+        "cost": 3
+      },
+      "decision": "promote",
+      "dependencies": [
+        "m1"
+      ],
+      "fixed": {
+        "candidates": 4096,
+        "evaluated": 4096,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 131072,
+        "expandedWork": 391424,
+        "proofAttempts": 0,
+        "solved": false,
+        "stop": "candidate-budget"
+      },
+      "growing": {
+        "candidates": 3166,
+        "evaluated": 1514,
+        "duplicates": 1652,
+        "rejected": 0,
+        "sampleCases": 48448,
+        "expandedWork": 227584,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "fixedCost": null,
+      "growingCost": 3
+    },
+    {
+      "index": 4,
+      "objective": {
+        "id": "round-4",
+        "index": 4,
+        "family": 0,
+        "depth": 2,
+        "steps": [
+          "shr1",
+          "or"
+        ],
+        "target": [
+          "or",
+          [
+            "shr1",
+            [
+              "xor",
+              [
+                "arg",
+                0
+              ],
+              [
+                "shr1",
+                [
+                  "arg",
+                  0
+                ]
+              ]
+            ]
+          ],
+          [
+            "const",
+            "1"
+          ]
+        ],
+        "cost": 4
+      },
+      "decision": "unsolved",
+      "dependencies": [],
+      "fixed": {
+        "candidates": 4096,
+        "evaluated": 4096,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 131072,
+        "expandedWork": 391424,
+        "proofAttempts": 0,
+        "solved": false,
+        "stop": "candidate-budget"
+      },
+      "growing": {
+        "candidates": 4096,
+        "evaluated": 2204,
+        "duplicates": 1892,
+        "rejected": 0,
+        "sampleCases": 70528,
+        "expandedWork": 405248,
+        "proofAttempts": 0,
+        "solved": false,
+        "stop": "candidate-budget"
+      },
+      "fixedCost": null,
+      "growingCost": null
+    },
+    {
+      "index": 5,
+      "objective": {
+        "id": "round-5",
+        "index": 5,
+        "family": 1,
+        "depth": 2,
+        "steps": [
+          "shr1",
+          "shl1"
+        ],
+        "target": [
+          "shl1",
+          [
+            "shr1",
+            [
+              "and",
+              [
+                "not",
+                [
+                  "arg",
+                  0
+                ]
+              ],
+              [
+                "arg",
+                1
+              ]
+            ]
+          ]
+        ],
+        "cost": 4
+      },
+      "decision": "promote",
+      "dependencies": [
+        "m1"
+      ],
+      "fixed": {
+        "candidates": 4096,
+        "evaluated": 4096,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 131072,
+        "expandedWork": 391424,
+        "proofAttempts": 0,
+        "solved": false,
+        "stop": "candidate-budget"
+      },
+      "growing": {
+        "candidates": 1234,
+        "evaluated": 282,
+        "duplicates": 952,
+        "rejected": 0,
+        "sampleCases": 9024,
+        "expandedWork": 39232,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "fixedCost": null,
+      "growingCost": 6
+    },
+    {
+      "index": 6,
+      "objective": {
+        "id": "round-6",
+        "index": 6,
+        "family": 0,
+        "depth": 3,
+        "steps": [
+          "shr1",
+          "or",
+          "shl1"
+        ],
+        "target": [
+          "shl1",
+          [
+            "or",
+            [
+              "shr1",
+              [
+                "xor",
+                [
+                  "arg",
+                  0
+                ],
+                [
+                  "shr1",
+                  [
+                    "arg",
+                    0
+                  ]
+                ]
+              ]
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ],
+        "cost": 5
+      },
+      "decision": "unsolved",
+      "dependencies": [],
+      "fixed": {
+        "candidates": 4096,
+        "evaluated": 4096,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 131072,
+        "expandedWork": 391424,
+        "proofAttempts": 0,
+        "solved": false,
+        "stop": "candidate-budget"
+      },
+      "growing": {
+        "candidates": 4096,
+        "evaluated": 1964,
+        "duplicates": 2132,
+        "rejected": 0,
+        "sampleCases": 62848,
+        "expandedWork": 404736,
+        "proofAttempts": 0,
+        "solved": false,
+        "stop": "candidate-budget"
+      },
+      "fixedCost": null,
+      "growingCost": null
+    },
+    {
+      "index": 7,
+      "objective": {
+        "id": "round-7",
+        "index": 7,
+        "family": 1,
+        "depth": 3,
+        "steps": [
+          "shr1",
+          "shl1",
+          "xor"
+        ],
+        "target": [
+          "xor",
+          [
+            "shl1",
+            [
+              "shr1",
+              [
+                "and",
+                [
+                  "not",
+                  [
+                    "arg",
+                    0
+                  ]
+                ],
+                [
+                  "arg",
+                  1
+                ]
+              ]
+            ]
+          ],
+          [
+            "arg",
+            1
+          ]
+        ],
+        "cost": 5
+      },
+      "decision": "promote",
+      "dependencies": [
+        "m1",
+        "m5"
+      ],
+      "fixed": {
+        "candidates": 2752,
+        "evaluated": 2752,
+        "duplicates": 0,
+        "rejected": 0,
+        "sampleCases": 88064,
+        "expandedWork": 260992,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "growing": {
+        "candidates": 2118,
+        "evaluated": 1038,
+        "duplicates": 1080,
+        "rejected": 0,
+        "sampleCases": 33216,
+        "expandedWork": 204864,
+        "proofAttempts": 1,
+        "solved": true,
+        "stop": "proved"
+      },
+      "fixedCost": 2,
+      "growingCost": 8
+    }
+  ],
+  "totals": {
+    "fixed": {
+      "solved": 3,
+      "candidates": 26347,
+      "expandedWork": 2510752,
+      "proofAttempts": 3
+    },
+    "growing": {
+      "solved": 6,
+      "candidates": 19350,
+      "expandedWork": 1610816,
+      "proofAttempts": 6
+    }
+  },
+  "library": [
+    {
+      "id": "m0",
+      "body": [
+        "xor",
+        [
+          "arg",
+          0
+        ],
+        [
+          "shr1",
+          [
+            "arg",
+            0
+          ]
+        ]
+      ],
+      "cost": 2,
+      "source": "round-0",
+      "dependencies": [],
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 24,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 48,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 96,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 192,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "body": [
+        "sub",
+        [
+          "arg",
+          1
+        ],
+        [
+          "and",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ]
+        ]
+      ],
+      "cost": 2,
+      "source": "round-1",
+      "dependencies": [],
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 66,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 130,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 258,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 514,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "body": [
+        "xor",
+        [
+          "shr1",
+          [
+            "arg",
+            0
+          ]
+        ],
+        [
+          "shr1",
+          [
+            "shr1",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ]
+      ],
+      "cost": 4,
+      "source": "round-2",
+      "dependencies": [
+        "m0"
+      ],
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 24,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 48,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 96,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 192,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "body": [
+        "shr1",
+        [
+          "sub",
+          [
+            "arg",
+            1
+          ],
+          [
+            "and",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ]
+        ]
+      ],
+      "cost": 3,
+      "source": "round-3",
+      "dependencies": [
+        "m1"
+      ],
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 66,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 130,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 258,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 514,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "body": [
+        "sub",
+        [
+          "sub",
+          [
+            "arg",
+            1
+          ],
+          [
+            "and",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "arg",
+              1
+            ]
+          ]
+        ],
+        [
+          "and",
+          [
+            "arg",
+            0
+          ],
+          [
+            "sub",
+            [
+              "arg",
+              1
+            ],
+            [
+              "and",
+              [
+                "const",
+                "1"
+              ],
+              [
+                "arg",
+                1
+              ]
+            ]
+          ]
+        ]
+      ],
+      "cost": 6,
+      "source": "round-5",
+      "dependencies": [
+        "m1"
+      ],
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 63,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 127,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 255,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 511,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "body": [
+        "sub",
+        [
+          "arg",
+          1
+        ],
+        [
+          "and",
+          [
+            "sub",
+            [
+              "sub",
+              [
+                "arg",
+                1
+              ],
+              [
+                "and",
+                [
+                  "const",
+                  "1"
+                ],
+                [
+                  "arg",
+                  1
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                "arg",
+                0
+              ],
+              [
+                "sub",
+                [
+                  "arg",
+                  1
+                ],
+                [
+                  "and",
+                  [
+                    "const",
+                    "1"
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "arg",
+            1
+          ]
+        ]
+      ],
+      "cost": 8,
+      "source": "round-7",
+      "dependencies": [
+        "m1",
+        "m5"
+      ],
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 63,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 127,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 255,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 511,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    }
+  ]
+}

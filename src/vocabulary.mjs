@@ -4,6 +4,8 @@ function taskSpec(name,bits){
   boundedInt(bits,2,4,"bits");const n=1<<bits,gray=x=>x^(x>>>1),next=x=>gray((x+1)%n);
   let inputs,output,oracle;
   switch(name){
+    case "repeat-inc3":inputs=["u"];output="u";oracle=([a])=>(a+3)%n;break;
+    case "fold-sum":inputs=["vec"];output="u";oracle=([v])=>(v[0]+v[1])%n;break;
     case "gray":inputs=["u"];output="u";oracle=([a])=>gray(a);break;
     case "gray-next":inputs=["u"];output="u";oracle=([a])=>next(a);break;
     case "gray-vector":inputs=["vec"];output="vec";oracle=([v])=>v.map(next);break;
@@ -46,7 +48,7 @@ function compileVocabulary(library){
   const bits=boundedInt(library.bits,2,4,"bits"),registry=new Map(),seen=new Set();
   for(let i=0;i<library.modules.length;i++){
     const m=library.modules[i];
-    if(!m||m.id!=="m"+i||!m.task||!m.source||!Number.isSafeInteger(m.source.candidateId)||m.source.candidateId<0)throw TypeError("module identity");
+    if(!m||m.id!=="m"+i||!m.task||!m.source||!(m.source.kind==="discovery"&&Number.isSafeInteger(m.source.candidateId)&&m.source.candidateId>=0&&Number.isSafeInteger(m.source.workUnits)&&m.source.workUnits>m.source.candidateId||m.source.kind==="transfer"&&/^m\d+$/.test(m.source.moduleId)&&Number.isSafeInteger(m.source.bits)&&m.source.bits>=2&&m.source.bits<=4))throw TypeError("module identity");
     const task=normalizeTask(m.task);if(task.bits!==bits)throw TypeError("module width");
     const compiled=compileTerm(m.body,task.inputs,bits,registry),score=scoreTerm(compiled,task);
     const depth=1+Math.max(0,...compiled.deps.map(id=>registry.get(id).depth));
@@ -72,15 +74,16 @@ function searchVocabulary(rawTask,library=emptyVocabulary(rawTask.bits),options=
   const task=normalizeTask(rawTask),bits=task.bits;
   if(library.bits!==bits)throw TypeError("library width");
   const registry=compileVocabulary(library);
-  const {budget=12000,maxSurface=5,maxCost=64,maxWork=100000000,ops=null}=options;
+  const {budget=12000,maxSurface=5,maxCost=64,maxWork=100000000,ops=null,controls=["map"]}=options;
   boundedInt(budget,1,50000,"candidate budget");boundedInt(maxSurface,0,8,"surface bound");boundedInt(maxCost,0,256,"expanded bound");boundedInt(maxWork,1,1000000000,"abstract work bound");
   const info=vocabularyInfo(),all=new Map(info.primitives.map(p=>[p.name,p])),selected=ops??info.primitives.map(p=>p.name);
   if(!Array.isArray(selected)||new Set(selected).size!==selected.length||selected.some(x=>!all.has(x)))throw TypeError("operator selection");
+  if(!Array.isArray(controls)||new Set(controls).size!==controls.length||controls.some(x=>!["map","fold","repeat","let"].includes(x)))throw TypeError("control selection");
   const baseOps=selected.map(x=>all.get(x)),moduleOps=[...registry].map(([id,m])=>({name:"call",id,inputs:m.inputs,output:m.output}));
   const mapOps=[...registry].filter(([,m])=>tableKey(m.inputs)==='["u"]'&&m.output==="u").map(([id])=>({name:"map-call",id,inputs:["vec"],output:"vec"}));
-  const hasVector=task.inputs.includes("vec");
+  const hasVector=task.inputs.includes("vec"),useLane=hasVector&&controls.includes("map")||controls.includes("let"),usePair=controls.includes("repeat")||hasVector&&controls.includes("fold");
   const mkContext=(name,types)=>({name,types,cases:inputCases(types,bits),levels:Array.from({length:maxSurface+1},()=>new Map()),seen:new Map()});
-  const root=mkContext("root",task.inputs),lane=hasVector?mkContext("lane",["u"]):null,contexts=lane?[lane,root]:[root];
+  const root=mkContext("root",task.inputs),lane=useLane?mkContext("lane",["u"]):null,pair=usePair?mkContext("pair",["u","u"]):null,contexts=[...(lane?[lane]:[]),...(pair?[pair]:[]),root];
   const history=[];let best=null,work=0,executed=0,duplicates=0,rejected=0,stop="surface-limit",solved=false,caseEvaluations=0;
   const rank=(a,b)=>a.failures-b.failures||a.cost-b.cost||a.surface-b.surface||a.id-b.id;
   const add=(ctx,k,tree,parents=[])=>{
@@ -132,7 +135,7 @@ function searchVocabulary(rawTask,library=emptyVocabulary(rawTask.bits),options=
     for(const op of [...baseOps,...moduleOps,...(ctx===root?mapOps:[])]){
       // A lane context deliberately excludes vector-valued module calls and maps;
       // its scalar lambda grammar is otherwise identical for both baselines.
-      if(ctx===lane&&(op.output==="vec"||op.inputs.includes("vec")))continue;
+      if(ctx!==root&&(op.output==="vec"||op.inputs.includes("vec")))continue;
       for(const p of partitions(k-1,op.inputs.length)){
         const lists=op.inputs.map((t,i)=>ctx.levels[p[i]].get(t)??[]);
         for(const args of product(lists)){
@@ -142,13 +145,25 @@ function searchVocabulary(rawTask,library=emptyVocabulary(rawTask.bits),options=
       }
     }
     // Both arms can build an ordinary map over a synthesized scalar lambda.
-    if(ctx===root&&lane)for(let i=0;i<k;i++){
+    if(ctx===root&&lane&&hasVector&&controls.includes("map"))for(let i=0;i<k;i++){
       const vs=ctx.levels[i].get("vec")??[],bs=lane.levels[k-1-i].get("u")??[];
       for(const v of vs)for(const b of bs)yield {tree:["map",v.tree,shiftArgs(b.tree,ctx.types.length)],parents:[v.id,b.id]};
     }
+    if(ctx===root&&pair&&controls.includes("repeat"))for(let i=0;i<k;i++){
+      const xs=ctx.levels[i].get("u")??[],bs=pair.levels[k-1-i].get("u")??[];
+      for(const x of xs)for(const b of bs)for(const count of [2,3])yield {tree:["repeat",count,x.tree,shiftArgs(b.tree,ctx.types.length)],parents:[x.id,b.id]};
+    }
+    if(ctx===root&&pair&&hasVector&&controls.includes("fold"))for(const p of partitions(k-1,3)){
+      const vs=ctx.levels[p[0]].get("vec")??[],xs=ctx.levels[p[1]].get("u")??[],bs=pair.levels[p[2]].get("u")??[];
+      for(const v of vs)for(const x of xs)for(const b of bs)yield {tree:["fold",v.tree,x.tree,shiftArgs(b.tree,ctx.types.length)],parents:[v.id,x.id,b.id]};
+    }
+    if(ctx===root&&lane&&controls.includes("let"))for(let i=0;i<k;i++){
+      const xs=ctx.levels[i].get("u")??[],bs=lane.levels[k-1-i].get("u")??[];
+      for(const x of xs)for(const b of bs)yield {tree:["let",x.tree,shiftArgs(b.tree,ctx.types.length)],parents:[x.id,b.id]};
+    }
   }
   outer:for(let k=0;k<=maxSurface;k++)for(const ctx of contexts)for(const {tree,parents} of generate(ctx,k))if(!add(ctx,k,tree,parents))break outer;
-  return {schema:1,domain:"typed-vocabulary-search-v2",task,config:{budget,maxSurface,maxCost,maxWork,ops:selected},libraryModules:library.modules.length,best,stats:{workUnits:history.length,evaluations:executed,caseEvaluations,expandedWork:work,duplicates,rejected,stop,solved},history};
+  return {schema:1,domain:"typed-vocabulary-search-v2",task,config:{budget,maxSurface,maxCost,maxWork,ops:selected,controls:controls.slice()},libraryModules:library.modules.length,best,stats:{workUnits:history.length,evaluations:executed,caseEvaluations,expandedWork:work,duplicates,rejected,stop,solved},history};
 }
 
 function promoteDiscovery(library,run){
@@ -161,7 +176,7 @@ function promoteDiscovery(library,run){
   if(duplicate)return {library:JSON.parse(JSON.stringify(library)),moduleId:duplicate[0],promoted:false};
   if(library.modules.length>=32)throw RangeError("module capacity");
   const depth=1+Math.max(0,...compiled.deps.map(id=>registry.get(id).depth)),id="m"+library.modules.length;
-  const module={id,task,body:JSON.parse(JSON.stringify(run.best.tree)),cost:compiled.cost,surface:compiled.surface,depth,dependencies:compiled.deps,source:{task:task.name,candidateId:run.best.id,workUnits:run.stats.workUnits}};
+  const module={id,task,body:JSON.parse(JSON.stringify(run.best.tree)),cost:compiled.cost,surface:compiled.surface,depth,dependencies:compiled.deps,source:{kind:"discovery",task:task.name,candidateId:run.best.id,workUnits:run.stats.workUnits}};
   const next={...library,modules:[...library.modules,module]};compileVocabulary(next);
   return {library:JSON.parse(JSON.stringify(next)),moduleId:id,promoted:true};
 }
@@ -186,9 +201,15 @@ function transferVocabulary(library,bits){
       const task=taskSpec(m.task.name,bits),body=rewrite(m.body),registry=compileVocabulary(next);
       const c=compileTerm(body,task.inputs,bits,registry),s=scoreTerm(c,task);
       if(s.failures)throw Error("destination counterexample "+tableKey(s.firstCounterexample));
-      const entry={id:0,context:"root",tree:body,failures:0,cost:c.cost,surface:c.surface};
-      const p=promoteDiscovery(next,{domain:"typed-vocabulary-search-v2",task,best:entry,history:[entry],stats:{workUnits:1}});
-      next=p.library;mapping.set(m.id,p.moduleId);decisions.push({source:m.id,destination:p.moduleId,accepted:true,cases:s.cases});
+      const key=tableKey([task.inputs,task.output,s.values]),duplicate=[...registry].find(([,v])=>v.key===key);
+      let id=duplicate?.[0];
+      if(!id){
+        id="m"+next.modules.length;
+        const depth=1+Math.max(0,...c.deps.map(d=>registry.get(d).depth));
+        const module={id,task,body,cost:c.cost,surface:c.surface,depth,dependencies:c.deps,source:{kind:"transfer",bits:library.bits,moduleId:m.id}};
+        const proposed={...next,modules:[...next.modules,module]};compileVocabulary(proposed);next=proposed;
+      }
+      mapping.set(m.id,id);decisions.push({source:m.id,destination:id,accepted:true,cases:s.cases});
     }catch(e){decisions.push({source:m.id,accepted:false,reason:String(e.message)});}
   }
   return {library:next,decisions};

@@ -2,7 +2,15 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## v1.0.0
+## v2.0 recursive vocabulary — release candidate
+
+The new typed language supports 66 base primitives, seven finite types, lexical bindings and bounded control flow. Verified discoveries become new callable modules with explicit dependency graphs and expanded costs, enabling recursive computational vocabulary growth and revalidated width transfer. The v1 research laboratory remains available unchanged. See [vocabulary contracts](docs/VOCABULARY.md) and [executed study](evidence/vocabulary-study.json).
+
+```sh
+npm run vocabulary -- vocabulary-output
+```
+
+## v1.0 foundation
 
 The first domain is fixed-width ascending sorting networks (2–10 wires). A genome is a bounded sequence of compare-exchange operations; a candidate executes on finite numeric inputs. The evaluator exhaustively checks every binary input. The zero-one principle for comparator networks makes this an exact sorting correctness criterion, not a sampled fitness proxy. This does not establish optimal network size. The secondary objective is comparator count, not measured wall-clock speed.
 

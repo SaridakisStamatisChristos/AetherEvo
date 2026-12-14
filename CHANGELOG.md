@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.0-rc.1
+- Typed finite computational language (66 primitives, seven types), bounded lexical memory, repeat/map/fold control.
+- Semantic cost-layer search, exact truth-table specifications, automatic verified abstraction, recursively callable vocabulary, width transfer and persistent libraries.
+- Paired fixed/growing study with preserved negative results; SDK and standalone study CLI. Existing v1 engines and interfaces unchanged.
+
 ## 1.0.0 — 2026-12-15
 - Adopt the MIT License and promote the qualified release candidate to version 1.0.0.
 - Preserve the full research history and existing archive schemas.

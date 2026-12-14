@@ -15,3 +15,8 @@ export {loadCatalog} from "./catalog-io.mjs";
 export {mergeCatalogs,moduleSource,reportMarkdown} from "./catalog.mjs";
 export {renderWorkstation} from "./workstation.mjs";
 export {startLab} from "./lab-server.mjs";
+// v2 typed language and recursive vocabulary SDK.
+export {vocabularyInfo} from "./vocabulary-core.mjs";
+export {taskSpec,normalizeTask,emptyVocabulary,executeVocabulary,analyzeVocabulary,searchVocabulary,promoteDiscovery,transferVocabulary} from "./vocabulary.mjs";
+export {runVocabularyStudy} from "./vocabulary-study.mjs";
+export {saveVocabulary,loadVocabulary} from "./vocabulary-io.mjs";

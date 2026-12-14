@@ -9,3 +9,7 @@ Persistent rounds are checksummed, immutable and chained to prior round identiti
 ## Executed study
 
 Three seeds (17,29,101), eight rounds each, 4096 candidate budget per arm per round. Fixed solved 10/24; growing solved 16/24. Total candidate attempts 69503 vs 59782. All learning stages included. No claim of novel algorithms, wall-clock speedup, or generalization to unrelated tasks. See evidence/autonomous-multiseed.json. The default CLI run persists full histories; the multi-seed study preserves summaries, not every candidate. Earlier v1–v3 engines, evidence and UI remain intact; v4 is SDK/CLI only.
+
+## Independent differential qualification
+
+The active libraries across the three seeds contain 13 modules. An independent 8-bit integer interpreter with per-bit arithmetic checks all 65536 input pairs per module against the original reference objective (851968 comparisons). Native compiler qualification extends the v3 fixtures with 52 learned-module/width combinations, 16 input pairs each against their original reference expression, adding 832 cases per language. This is supplementary execution evidence, not a proof of native compiler correctness.

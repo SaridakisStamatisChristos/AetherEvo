@@ -10,7 +10,8 @@ if(command==="run"){
  console.log(JSON.stringify(runAutonomousCycle(JSON.parse(bytes.toString("utf8")),dir,{maxRounds:Number(max)}),null,2));
 }else if(command==="export"){
  const [plan,dir,out]=args;if(args.length!==3)throw Error("export PLAN DIRECTORY NEW_OUTPUT");
- const summary=runAutonomousCycle(JSON.parse(readFileSync(plan,"utf8")),dir,{maxRounds:0});
+ const bytes=readFileSync(plan);if(bytes.length>4096)throw RangeError("plan size");
+ const summary=runAutonomousCycle(JSON.parse(bytes.toString("utf8")),dir,{maxRounds:0});
  mkdirSync(out);
  writeFileSync(join(out,"summary.json"),JSON.stringify(summary,null,2)+"\n",{flag:"wx"});
  for(const m of summary.library)for(const w of [8,16,32,64])for(const [lang,ext] of [["c","c"],["cpp","cpp"],["rust","rs"]])writeFileSync(join(out,m.id+"-"+w+"."+ext),nativeWordSource(m.body,w,lang),{flag:"wx"});

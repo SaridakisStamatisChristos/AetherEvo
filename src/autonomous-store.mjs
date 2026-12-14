@@ -19,6 +19,8 @@ function checkRun(run,library,objective,c){
  }
  for(const k of Object.keys(stats))if(stats[k]!==run.stats[k])throw Error("round accounting: "+k);
  if(stats.proofAttempts>c.proofBudget||run.stats.solved!==Boolean(run.best))throw Error("round proof budget");
+ const proved=run.history.filter(e=>e.proofs?.length===4&&e.proofs.every(p=>p.status==="proved"));
+ if(proved.length!==(run.best?1:0)||run.best&&!equal(proved[0],run.best))throw Error("round proof outcome");
  if(run.best){
   const b=run.best;if(!Number.isInteger(b.id)||!equal(run.history[b.id],b)||b.id!==run.history.length-1||b.status!=="evaluated")throw Error("round winner");
   const proof=proveWidths(b.body,objective.target,c);if(proof.length!==4||proof.some(p=>p.status!=="proved")||!equal(proof,b.proofs))throw Error("round winner proof");

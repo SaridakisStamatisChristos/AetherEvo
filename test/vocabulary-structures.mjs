@@ -1,0 +1,14 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {structureSearchStudy} from "../src/structure-study.mjs";
+import {enumerateVocabularyInputs,searchVocabulary,emptyVocabulary,normalizeCurriculum} from "aetherevo";
+const study=structureSearchStudy();
+assert.deepEqual(study,JSON.parse(readFileSync(new URL("../evidence/vocabulary-structures.json",import.meta.url),"utf8")));
+assert.equal(study.solved,11);assert.equal(study.excluded,4);
+assert.ok(study.rows.filter(x=>x.status==="solved").every(x=>x.qualified));
+assert.throws(()=>enumerateVocabularyInputs(["seq"],4),/cap/);
+assert.throws(()=>searchVocabulary({name:"x",bits:2,inputs:[],output:"u",table:[0]},emptyVocabulary(2),{constants:[["u",4]]}));
+const plan=normalizeCurriculum({schema:1,name:"constants",bits:2,tasks:[{name:"three",bits:2,inputs:[],output:"u",table:[3]}],options:{constants:[["u",3]],ops:[]}});
+assert.deepEqual(plan.options.constants,[["u",3]]);
+assert.equal(searchVocabulary(plan.tasks[0],emptyVocabulary(2),plan.options).stats.solved,true);
+console.log(JSON.stringify({solved:study.solved,excluded:study.excluded,constantQualification:true}));

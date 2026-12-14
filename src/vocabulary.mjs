@@ -70,15 +70,26 @@ function analyzeVocabulary(tree,inputTypes,bits,library=emptyVocabulary(bits)){
   return {type,cost,surface,nodes,dependencies:deps};
 }
 
+function normalizeConstants(raw,bits){
+  if(!Array.isArray(raw)||raw.length>32)throw TypeError("additional constants");
+  const values=Array.from(raw,c=>{
+    if(!Array.isArray(c)||c.length!==2)throw TypeError("typed constant");
+    const [type,value]=c;checkValue(type,value,bits);return [type,JSON.parse(JSON.stringify(value))];
+  });
+  if(new Set(values.map(v=>JSON.stringify(v))).size!==values.length)throw TypeError("duplicate constants");
+  return values;
+}
+
 function searchVocabulary(rawTask,library=emptyVocabulary(rawTask.bits),options={}){
   const task=normalizeTask(rawTask),bits=task.bits;
   if(library.bits!==bits)throw TypeError("library width");
   const registry=compileVocabulary(library);
-  const {budget=12000,maxSurface=5,maxCost=64,maxWork=100000000,ops=null,controls=["map"]}=options;
+  const {budget=12000,maxSurface=5,maxCost=64,maxWork=100000000,ops=null,controls=["map"],constants:rawConstants=[]}=options;
   boundedInt(budget,1,50000,"candidate budget");boundedInt(maxSurface,0,8,"surface bound");boundedInt(maxCost,0,256,"expanded bound");boundedInt(maxWork,1,1000000000,"abstract work bound");
   const info=vocabularyInfo(),all=new Map(info.primitives.map(p=>[p.name,p])),selected=ops??info.primitives.map(p=>p.name);
   if(!Array.isArray(selected)||new Set(selected).size!==selected.length||selected.some(x=>!all.has(x)))throw TypeError("operator selection");
   if(!Array.isArray(controls)||new Set(controls).size!==controls.length||controls.some(x=>!["map","fold","repeat","let"].includes(x)))throw TypeError("control selection");
+  const constants=normalizeConstants(rawConstants,bits);
   const baseOps=selected.map(x=>all.get(x)),moduleOps=[...registry].map(([id,m])=>({name:"call",id,inputs:m.inputs,output:m.output}));
   const mapOps=[...registry].filter(([,m])=>tableKey(m.inputs)==='["u"]'&&m.output==="u").map(([id])=>({name:"map-call",id,inputs:["vec"],output:"vec"}));
   const hasVector=task.inputs.includes("vec"),useLane=hasVector&&controls.includes("map")||controls.includes("let"),usePair=controls.includes("repeat")||hasVector&&controls.includes("fold");
@@ -130,6 +141,7 @@ function searchVocabulary(rawTask,library=emptyVocabulary(rawTask.bits),options=
     if(k===0){
       for(let i=0;i<ctx.types.length;i++)yield {tree:["arg",i]};
       for(const [type,values] of [["u",[0,1]],["bool",[false,true]],["set",[0]],["text",[""]]])for(const value of values)yield {tree:["const",type,value]};
+      for(const [type,value] of constants)yield {tree:["const",type,value]};
       return;
     }
     for(const op of [...baseOps,...moduleOps,...(ctx===root&&controls.includes("map")?mapOps:[])]){
@@ -163,7 +175,7 @@ function searchVocabulary(rawTask,library=emptyVocabulary(rawTask.bits),options=
     }
   }
   outer:for(let k=0;k<=maxSurface;k++)for(const ctx of contexts)for(const {tree,parents} of generate(ctx,k))if(!add(ctx,k,tree,parents))break outer;
-  return {schema:1,domain:"typed-vocabulary-search-v2",task,config:{budget,maxSurface,maxCost,maxWork,ops:selected,controls:controls.slice()},libraryModules:library.modules.length,best,stats:{workUnits:history.length,evaluations:executed,caseEvaluations,expandedWork:work,duplicates,rejected,stop,solved},history};
+  return {schema:1,domain:"typed-vocabulary-search-v2",task,config:{budget,maxSurface,maxCost,maxWork,ops:selected,controls:controls.slice(),...(constants.length?{constants}:{})},libraryModules:library.modules.length,best,stats:{workUnits:history.length,evaluations:executed,caseEvaluations,expandedWork:work,duplicates,rejected,stop,solved},history};
 }
 
 function promoteDiscovery(library,run){
@@ -215,4 +227,4 @@ function transferVocabulary(library,bits){
   return {library:next,decisions};
 }
 
-export {taskSpec,normalizeTask,emptyVocabulary,compileVocabulary,executeVocabulary,analyzeVocabulary,searchVocabulary,promoteDiscovery,transferVocabulary};
+export {taskSpec,normalizeTask,normalizeConstants,emptyVocabulary,compileVocabulary,executeVocabulary,analyzeVocabulary,searchVocabulary,promoteDiscovery,transferVocabulary};

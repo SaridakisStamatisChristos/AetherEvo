@@ -1,7 +1,7 @@
 import {existsSync} from "node:fs";
 import {join} from "node:path";
 import {boundedInt,vocabularyInfo,compileTerm,inputCases} from "./vocabulary-core.mjs";
-import {taskSpec,normalizeTask,emptyVocabulary,compileVocabulary,analyzeVocabulary,searchVocabulary,promoteDiscovery} from "./vocabulary.mjs";
+import {taskSpec,normalizeTask,normalizeConstants,emptyVocabulary,compileVocabulary,analyzeVocabulary,searchVocabulary,promoteDiscovery} from "./vocabulary.mjs";
 import {acquireCoordinator,digest,publish,readRecord} from "./campaign-store.mjs";
 
 function normalizeCurriculum(raw){
@@ -12,11 +12,12 @@ function normalizeCurriculum(raw){
   const tasks=Array.from(raw.tasks,t=>normalizeTask(typeof t==="string"?taskSpec(t,bits):t));
   if(tasks.some(t=>t.bits!==bits)||new Set(tasks.map(t=>t.name)).size!==tasks.length)throw TypeError("task width or duplicate");
   const o=raw.options??{};
-  if(!o||typeof o!=="object"||Array.isArray(o)||Object.keys(o).some(k=>!["budget","maxSurface","maxCost","maxWork","ops","controls"].includes(k)))throw TypeError("curriculum options");
+  if(!o||typeof o!=="object"||Array.isArray(o)||Object.keys(o).some(k=>!["budget","maxSurface","maxCost","maxWork","ops","controls","constants"].includes(k)))throw TypeError("curriculum options");
   const all=vocabularyInfo().primitives.map(p=>p.name),ops=o.ops??all,controls=o.controls??["map"];
   if(!Array.isArray(ops)||new Set(ops).size!==ops.length||ops.some(x=>!all.includes(x)))throw TypeError("operators");
   if(!Array.isArray(controls)||new Set(controls).size!==controls.length||controls.some(x=>!["map","fold","repeat","let"].includes(x)))throw TypeError("controls");
-  const options={budget:boundedInt(o.budget??12000,1,16000,"budget"),maxSurface:boundedInt(o.maxSurface??5,0,8,"surface"),maxCost:boundedInt(o.maxCost??64,0,256,"expanded cost"),maxWork:boundedInt(o.maxWork??100000000,1,1000000000,"abstract work"),ops:ops.slice(),controls:controls.slice()};
+  const constants=normalizeConstants(o.constants??[],bits);
+  const options={budget:boundedInt(o.budget??12000,1,16000,"budget"),maxSurface:boundedInt(o.maxSurface??5,0,8,"surface"),maxCost:boundedInt(o.maxCost??64,0,256,"expanded cost"),maxWork:boundedInt(o.maxWork??100000000,1,1000000000,"abstract work"),ops:ops.slice(),controls:controls.slice(),...(constants.length?{constants}:{})};
   const initialLibrary=JSON.parse(JSON.stringify(raw.initialLibrary??emptyVocabulary(bits)));
   if(initialLibrary.bits!==bits)throw TypeError("initial library width");
   compileVocabulary(initialLibrary);

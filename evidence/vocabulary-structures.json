@@ -1,0 +1,434 @@
+{
+  "rows": [
+    {
+      "bits": 2,
+      "task": "queue-second",
+      "status": "solved",
+      "cases": 85,
+      "workUnits": 10,
+      "best": {
+        "id": 9,
+        "context": "root",
+        "tree": [
+          "seq-front",
+          [
+            "seq-dequeue",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          8
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 2,
+      "task": "heap-second-minimum",
+      "status": "solved",
+      "cases": 45,
+      "workUnits": 11,
+      "best": {
+        "id": 10,
+        "context": "root",
+        "tree": [
+          "heap-min",
+          [
+            "heap-pop",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          7
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 2,
+      "task": "tree-inorder-sum",
+      "status": "solved",
+      "cases": 101,
+      "workUnits": 9,
+      "best": {
+        "id": 8,
+        "context": "root",
+        "tree": [
+          "seq-sum",
+          [
+            "tree-inorder",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          7
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 2,
+      "task": "dictionary-default-one",
+      "status": "solved",
+      "cases": 100,
+      "workUnits": 443,
+      "best": {
+        "id": 442,
+        "context": "root",
+        "tree": [
+          "if-u",
+          [
+            "dict-has",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ],
+          [
+            "dict-get",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ],
+          [
+            "const",
+            "u",
+            1
+          ]
+        ],
+        "parents": [
+          11,
+          8,
+          3
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 3,
+        "surface": 3,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 2,
+      "task": "matrix-row-sums",
+      "status": "solved",
+      "cases": 256,
+      "workUnits": 9,
+      "best": {
+        "id": 8,
+        "context": "root",
+        "tree": [
+          "mat-vec",
+          [
+            "arg",
+            0
+          ],
+          [
+            "const",
+            "vec",
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "parents": [
+          0,
+          7
+        ],
+        "status": "evaluated",
+        "type": "vec",
+        "cost": 1,
+        "surface": 1,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 3,
+      "task": "queue-second",
+      "status": "solved",
+      "cases": 585,
+      "workUnits": 10,
+      "best": {
+        "id": 9,
+        "context": "root",
+        "tree": [
+          "seq-front",
+          [
+            "seq-dequeue",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          8
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 3,
+      "task": "heap-second-minimum",
+      "status": "solved",
+      "cases": 249,
+      "workUnits": 11,
+      "best": {
+        "id": 10,
+        "context": "root",
+        "tree": [
+          "heap-min",
+          [
+            "heap-pop",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          7
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 3,
+      "task": "tree-inorder-sum",
+      "status": "solved",
+      "cases": 649,
+      "workUnits": 9,
+      "best": {
+        "id": 8,
+        "context": "root",
+        "tree": [
+          "seq-sum",
+          [
+            "tree-inorder",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          7
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 3,
+      "task": "dictionary-default-one",
+      "status": "solved",
+      "cases": 648,
+      "workUnits": 443,
+      "best": {
+        "id": 442,
+        "context": "root",
+        "tree": [
+          "if-u",
+          [
+            "dict-has",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ],
+          [
+            "dict-get",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ],
+          [
+            "const",
+            "u",
+            1
+          ]
+        ],
+        "parents": [
+          11,
+          8,
+          3
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 3,
+        "surface": 3,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 3,
+      "task": "matrix-row-sums",
+      "status": "solved",
+      "cases": 4096,
+      "workUnits": 9,
+      "best": {
+        "id": 8,
+        "context": "root",
+        "tree": [
+          "mat-vec",
+          [
+            "arg",
+            0
+          ],
+          [
+            "const",
+            "vec",
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "parents": [
+          0,
+          7
+        ],
+        "status": "evaluated",
+        "type": "vec",
+        "cost": 1,
+        "surface": 1,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 4,
+      "task": "queue-second",
+      "status": "input-cap"
+    },
+    {
+      "bits": 4,
+      "task": "heap-second-minimum",
+      "status": "solved",
+      "cases": 1649,
+      "workUnits": 11,
+      "best": {
+        "id": 10,
+        "context": "root",
+        "tree": [
+          "heap-min",
+          [
+            "heap-pop",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          7
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "qualified": true
+    },
+    {
+      "bits": 4,
+      "task": "tree-inorder-sum",
+      "status": "input-cap"
+    },
+    {
+      "bits": 4,
+      "task": "dictionary-default-one",
+      "status": "input-cap"
+    },
+    {
+      "bits": 4,
+      "task": "matrix-row-sums",
+      "status": "input-cap"
+    }
+  ],
+  "solved": 11,
+  "excluded": 4
+}

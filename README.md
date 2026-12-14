@@ -2,7 +2,7 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## v4.0 autonomous research cycle — release candidate
+## v4.0.0 autonomous research cycle
 
 Proof-gated macro vocabulary growth across progressively composed objectives, matched fixed-vocabulary baseline, immutable round checkpoints, multi-seed studies and native export. See [autonomous research contract](docs/AUTONOMOUS.md).
 
@@ -12,11 +12,11 @@ npm run autonomous -- run examples/autonomous-cycle.json cycle-output
 npm run autonomous -- export examples/autonomous-cycle.json cycle-output cycle-native
 ```
 
-## v3.0 symbolic invention — release candidate
+## v3.0.0 symbolic invention
 
 Wide unsigned words (8–64 bits), exact ROBDD equivalence for a bounded bitwise/additive fragment, structural sequence recursion, repeated-subprogram extraction, proof-gated vocabulary pruning, generated objectives and C/C++/Rust export. Run `npm run invention -- invention-output`. See [symbolic contracts](docs/SYMBOLIC.md).
 
-## v2.0 recursive vocabulary — release candidate
+## v2.0.0 recursive vocabulary
 
 Run `npm run lab` and choose **Recursive vocabulary laboratory** to create and resume curricula, inspect candidate history and module dependencies, and download independently executable learned modules.
 

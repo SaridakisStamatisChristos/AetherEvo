@@ -1,13 +1,22 @@
 # Changelog
 
+## 4.0.0
+- Promote qualified autonomous-cycle RC1 to stable; retain all prior engines and evidence. Publish only after post-merge CI.
+
 ## 4.0.0-rc.1
 - Autonomous seeded objective curriculum with progressive reference composition, paired fixed/growing proof-guided macro search, exact four-width promotion and equivalence pruning.
 - Immutable chained round checkpoints, recovery, native export, multi-seed evidence and negative-result preservation.
+
+## 3.0.0
+- Promote qualified symbolic invention RC1 to stable; retain all prior engines and evidence. Publish only after post-merge CI.
 
 ## 3.0.0-rc.1
 - Wide word execution and exact symbolic equivalence with counterexamples and unknown outcomes.
 - Variable-length sequence transforms, fuel-bounded structural folds, repeated-subexpression extraction, equivalence-based pruning, generated objectives and proof-guided enumerative synthesis.
 - Native C, C++ and Rust source generation with compiler qualification and full experiment artifacts.
+
+## 2.0.0
+- Promote qualified RC2 to stable; retain all previous engines and evidence. Publish only after post-merge CI.
 
 ## 2.0.0-rc.2
 - Live vocabulary curriculum laboratory, worker-backed stage control, shared execution lease, restart recovery, candidate inspection, module dependency view, raw library/report downloads and standalone verified module exports.

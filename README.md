@@ -43,7 +43,7 @@ node src/adaptive-cli.mjs adaptive-output 6 1024 3
 node src/workstation-cli.mjs campaign-output workstation-output
 ```
 
-Open `workstation-output/index.html` in your browser. The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.
+For a unified collection, pass multiple campaign directories followed by a new output directory. Open `workstation-output/index.html` in your browser. The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.
 
 ## Roadmap
 

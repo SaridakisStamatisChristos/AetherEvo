@@ -119,4 +119,32 @@ function reportMarkdown(catalog){
   return lines.join("\n");
 }
 
-export {winnerSpec,lineage,buildCatalog,exportRuntime,moduleSource,reportMarkdown};
+function mergeCatalogs(catalogs){
+  if(!Array.isArray(catalogs)||catalogs.length===0||catalogs.length>16)throw new RangeError("catalog count");
+  if(catalogs.length===1)return catalogs[0];
+  const ids=new Set(),entries=[],runs=[],campaigns=[];
+  const summary={completed:0,pending:0,solved:0,consumedWorkUnits:0};
+  for(let i=0;i<catalogs.length;i++){
+    const c=catalogs[i];
+    if(typeof c.campaignId!=="string"||!/^[a-f0-9]{64}$/.test(c.campaignId)||ids.has(c.campaignId))throw new Error("duplicate or invalid campaign identity");
+    ids.add(c.campaignId);
+    const prefix="c"+(i+1)+"-"+c.name+"/",mapping=new Map();
+    campaigns.push({id:c.campaignId,name:c.name,prefix,summary:c.summary});
+    for(const k of Object.keys(summary))summary[k]+=c.summary[k];
+    for(const e of c.entries){
+      const key=JSON.stringify({domain:e.domain==="composition"?"expression":e.domain,contract:e.contract,program:e.program});
+      let target=entries.find(x=>x.key===key);
+      if(!target){target={...e,key,id:"algorithm-"+String(entries.length+1).padStart(3,"0"),sources:[]};entries.push(target);}
+      if(target.qualified!==e.qualified||JSON.stringify(target.verification)!==JSON.stringify(e.verification))throw Error("conflicting verification");
+      target.sources.push(...e.sources.map(s=>({...s,jobId:prefix+s.jobId,campaignId:c.campaignId})));
+      mapping.set(e.id,target.id);
+    }
+    for(const r of c.runs){
+      if(!mapping.has(r.entryId))throw Error("orphaned experiment");
+      runs.push({...r,jobId:prefix+r.jobId,entryId:mapping.get(r.entryId),campaignId:c.campaignId});
+    }
+  }
+  return {schema:1,name:"research-collection",summary:{...summary,state:summary.pending?"pending":"complete"},campaigns,entries:entries.map(({key,...e})=>e),runs};
+}
+
+export {winnerSpec,lineage,buildCatalog,mergeCatalogs,exportRuntime,moduleSource,reportMarkdown};

@@ -7,7 +7,7 @@ import {executeJob} from "../src/campaign-job.mjs";
 import {oracle} from "../src/register.mjs";
 import {graphCases,graphClosure} from "../src/graph.mjs";
 import {applyStencil} from "../src/stencil.mjs";
-import {winnerSpec,lineage,buildCatalog,exportRuntime,moduleSource,reportMarkdown} from "../src/catalog.mjs";
+import {winnerSpec,lineage,buildCatalog,mergeCatalogs,exportRuntime,moduleSource,reportMarkdown} from "../src/catalog.mjs";
 import {loadCatalog} from "../src/catalog-io.mjs";
 import {runCampaign} from "../src/campaign.mjs";
 function pureStudy(){
@@ -64,6 +64,14 @@ try{
     {id:"affine",domain:"expression",config:{task:"affine",budget:1024,seed:1}}]};
   await runCampaign(raw,root,{workers:2});
   const catalog=loadCatalog(root);
+  const second=join(root,"second-campaign");
+  await runCampaign({...raw,name:"export-test-second"},second,{workers:2});
+  const combined=mergeCatalogs([catalog,loadCatalog(second)]);
+  assert.equal(combined.entries.length,catalog.entries.length);
+  assert.equal(combined.runs.length,catalog.runs.length*2);
+  assert.equal(combined.entries[0].sources.length,2);
+  assert.equal(new Set(combined.runs.map(r=>r.jobId)).size,combined.runs.length);
+  assert.throws(()=>mergeCatalogs([catalog,catalog]),/duplicate/);
   assert.equal(catalog.entries.filter(e=>e.qualified).length,5);
   for(const e of catalog.entries){
     const mod=await import("data:text/javascript;base64,"+Buffer.from(moduleSource(e)).toString("base64"));
@@ -71,5 +79,5 @@ try{
     assert.deepEqual(mod.execute(...args),exportRuntime(e,...args));
     assert.deepEqual(mod.contract,e.contract);
   }
-  console.log(JSON.stringify({checks:evidence.checks,qualified:evidence.qualified,standaloneModules:5}));
+  console.log(JSON.stringify({checks:evidence.checks,qualified:evidence.qualified,standaloneModules:5,mergedCampaigns:2}));
 }finally{rmSync(root,{recursive:true,force:true});}

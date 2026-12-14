@@ -1,0 +1,5 @@
+{
+  "environment": "JavaScript execution environment",
+  "pureAssertions": 24,
+  "nativeQualification": "pending cross-platform Node CI"
+}

@@ -1,0 +1,8138 @@
+{
+  "environment": "JavaScript execution environment; same function definitions as generated modules",
+  "checks": 361050,
+  "evaluations": 73728,
+  "caseEvaluations": 18874368,
+  "results": [
+    {
+      "task": "affine",
+      "seed": 0,
+      "random": {
+        "best": {
+          "id": 570,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 570,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 201,
+          "duplicates": 823,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 385,
+          "parents": [
+            349,
+            127
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 385,
+            "parents": [
+              349,
+              127
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 132,
+          "duplicates": 892,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 1002,
+          "parents": [
+            889
+          ],
+          "operation": "mutation",
+          "genome": [
+            "or",
+            [
+              "a"
+            ],
+            [
+              "add",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 189,
+            "bitErrors": 356,
+            "ops": 3,
+            "nodes": 7,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 4,
+              "actual": 1
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 1002,
+            "parents": [
+              889
+            ],
+            "operation": "mutation",
+            "genome": [
+              "or",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "xor",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 189,
+              "bitErrors": 356,
+              "ops": 3,
+              "nodes": 7,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 4,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 26,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 196,
+              "bitErrors": 272,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 324,
+          "duplicates": 700,
+          "immigrants": 272
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 1,
+      "random": {
+        "best": {
+          "id": 513,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "or",
+            [
+              "shl1",
+              [
+                "a"
+              ]
+            ],
+            [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 176,
+            "bitErrors": 304,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 4,
+              "actual": 2
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 513,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "or",
+              [
+                "shl1",
+                [
+                  "a"
+                ]
+              ],
+              [
+                "xor",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 176,
+              "bitErrors": 304,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 4,
+                "actual": 2
+              }
+            }
+          },
+          {
+            "id": 804,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "sub",
+              [
+                "sub",
+                [
+                  "b"
+                ],
+                [
+                  "zero"
+                ]
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 2,
+              "nodes": 5,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 26,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 196,
+              "bitErrors": 272,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 199,
+          "duplicates": 825,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 728,
+          "parents": [
+            571
+          ],
+          "operation": "mutation",
+          "genome": [
+            "add",
+            [
+              "add",
+              [
+                "shl1",
+                [
+                  "a"
+                ]
+              ],
+              [
+                "a"
+              ]
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 728,
+            "parents": [
+              571
+            ],
+            "operation": "mutation",
+            "genome": [
+              "add",
+              [
+                "add",
+                [
+                  "shl1",
+                  [
+                    "a"
+                  ]
+                ],
+                [
+                  "a"
+                ]
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 701,
+            "parents": [
+              669
+            ],
+            "operation": "mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 192,
+          "duplicates": 832,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 618,
+          "parents": [
+            477
+          ],
+          "operation": "mutation+mutation",
+          "genome": [
+            "xor",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "shl1",
+                [
+                  "a"
+                ]
+              ]
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 148,
+            "bitErrors": 272,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 4,
+              "actual": 2
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 618,
+            "parents": [
+              477
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "xor",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "shl1",
+                  [
+                    "a"
+                  ]
+                ]
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 148,
+              "bitErrors": 272,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 4,
+                "actual": 2
+              }
+            }
+          },
+          {
+            "id": 398,
+            "parents": [
+              41
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 301,
+          "duplicates": 723,
+          "immigrants": 233
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 2,
+      "random": {
+        "best": {
+          "id": 129,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 129,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 195,
+          "duplicates": 829,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 791,
+          "parents": [
+            787
+          ],
+          "operation": "mutation",
+          "genome": [
+            "add",
+            [
+              "shl1",
+              [
+                "a"
+              ]
+            ],
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 791,
+            "parents": [
+              787
+            ],
+            "operation": "mutation",
+            "genome": [
+              "add",
+              [
+                "shl1",
+                [
+                  "a"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 314,
+            "parents": [
+              260
+            ],
+            "operation": "mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 270,
+          "duplicates": 754,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 103,
+          "parents": [
+            24,
+            10
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 103,
+            "parents": [
+              24,
+              10
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 249,
+          "duplicates": 775,
+          "immigrants": 314
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 3,
+      "random": {
+        "best": {
+          "id": 942,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "not",
+                [
+                  "zero"
+                ]
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 942,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "and",
+                [
+                  "a"
+                ],
+                [
+                  "not",
+                  [
+                    "zero"
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 392,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 196,
+              "bitErrors": 272,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 188,
+          "duplicates": 836,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 361,
+          "parents": [
+            213
+          ],
+          "operation": "mutation",
+          "genome": [
+            "add",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "a"
+              ]
+            ],
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 3,
+            "nodes": 7,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 361,
+            "parents": [
+              213
+            ],
+            "operation": "mutation",
+            "genome": [
+              "add",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "a"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 3,
+              "nodes": 7,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 252,
+            "parents": [
+              226
+            ],
+            "operation": "mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 261,
+          "duplicates": 763,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 452,
+          "parents": [
+            211
+          ],
+          "operation": "mutation+mutation",
+          "genome": [
+            "add",
+            [
+              "a"
+            ],
+            [
+              "xor",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 148,
+            "bitErrors": 208,
+            "ops": 3,
+            "nodes": 7,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 1
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 452,
+            "parents": [
+              211
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "xor",
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 148,
+              "bitErrors": 208,
+              "ops": 3,
+              "nodes": 7,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 387,
+            "parents": [
+              323,
+              99
+            ],
+            "operation": "crossover+mutation+mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 196,
+              "bitErrors": 272,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 361,
+          "duplicates": 663,
+          "immigrants": 247
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 4,
+      "random": {
+        "best": {
+          "id": 430,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 430,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 1,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "one"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 197,
+          "duplicates": 827,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 730,
+          "parents": [
+            424,
+            452
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "add",
+            [
+              "add",
+              [
+                "shl1",
+                [
+                  "a"
+                ]
+              ],
+              [
+                "a"
+              ]
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 730,
+            "parents": [
+              424,
+              452
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "add",
+              [
+                "add",
+                [
+                  "shl1",
+                  [
+                    "a"
+                  ]
+                ],
+                [
+                  "a"
+                ]
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 159,
+            "parents": [
+              7
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 196,
+              "bitErrors": 272,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 1,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "one"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 169,
+          "duplicates": 855,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 868,
+          "parents": [
+            627
+          ],
+          "operation": "mutation+mutation",
+          "genome": [
+            "add",
+            [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 3,
+            "nodes": 7,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 868,
+            "parents": [
+              627
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "add",
+              [
+                "sub",
+                [
+                  "b"
+                ],
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 3,
+              "nodes": 7,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 418,
+            "parents": [
+              288
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 196,
+              "bitErrors": 272,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 1,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "one"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 307,
+          "duplicates": 717,
+          "immigrants": 188
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 5,
+      "random": {
+        "best": {
+          "id": 130,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 130,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 189,
+          "duplicates": 835,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 217,
+          "parents": [
+            210,
+            9
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 217,
+            "parents": [
+              210,
+              9
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 132,
+          "duplicates": 892,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 260,
+          "parents": [
+            99
+          ],
+          "operation": "mutation+mutation",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 260,
+            "parents": [
+              99
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 268,
+          "duplicates": 756,
+          "immigrants": 287
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 6,
+      "random": {
+        "best": {
+          "id": 326,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 326,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 206,
+          "duplicates": 818,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 361,
+          "parents": [
+            258,
+            360
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 361,
+            "parents": [
+              258,
+              360
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 123,
+          "duplicates": 901,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 914,
+          "parents": [
+            604
+          ],
+          "operation": "mutation",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "or",
+              [
+                "add",
+                [
+                  "xor",
+                  [
+                    "a"
+                  ],
+                  [
+                    "zero"
+                  ]
+                ],
+                [
+                  "a"
+                ]
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 160,
+            "bitErrors": 264,
+            "ops": 4,
+            "nodes": 9,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 13
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 914,
+            "parents": [
+              604
+            ],
+            "operation": "mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "or",
+                [
+                  "add",
+                  [
+                    "xor",
+                    [
+                      "a"
+                    ],
+                    [
+                      "zero"
+                    ]
+                  ],
+                  [
+                    "a"
+                  ]
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 160,
+              "bitErrors": 264,
+              "ops": 4,
+              "nodes": 9,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 13
+              }
+            }
+          },
+          {
+            "id": 775,
+            "parents": [
+              717,
+              746
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 271,
+          "duplicates": 753,
+          "immigrants": 179
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 7,
+      "random": {
+        "best": {
+          "id": 1012,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "add",
+              [
+                "shr1",
+                [
+                  "and",
+                  [
+                    "zero"
+                  ],
+                  [
+                    "zero"
+                  ]
+                ]
+              ],
+              [
+                "shl1",
+                [
+                  "or",
+                  [
+                    "one"
+                  ],
+                  [
+                    "a"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "xor",
+              [
+                "xor",
+                [
+                  "and",
+                  [
+                    "zero"
+                  ],
+                  [
+                    "one"
+                  ]
+                ],
+                [
+                  "xor",
+                  [
+                    "b"
+                  ],
+                  [
+                    "a"
+                  ]
+                ]
+              ],
+              [
+                "shl1",
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 188,
+            "bitErrors": 272,
+            "ops": 11,
+            "nodes": 20,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 0,
+              "expected": 0,
+              "actual": 2
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 1012,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "add",
+                [
+                  "shr1",
+                  [
+                    "and",
+                    [
+                      "zero"
+                    ],
+                    [
+                      "zero"
+                    ]
+                  ]
+                ],
+                [
+                  "shl1",
+                  [
+                    "or",
+                    [
+                      "one"
+                    ],
+                    [
+                      "a"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "xor",
+                [
+                  "xor",
+                  [
+                    "and",
+                    [
+                      "zero"
+                    ],
+                    [
+                      "one"
+                    ]
+                  ],
+                  [
+                    "xor",
+                    [
+                      "b"
+                    ],
+                    [
+                      "a"
+                    ]
+                  ]
+                ],
+                [
+                  "shl1",
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 188,
+              "bitErrors": 272,
+              "ops": 11,
+              "nodes": 20,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 0,
+                "expected": 0,
+                "actual": 2
+              }
+            }
+          },
+          {
+            "id": 716,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "or",
+              [
+                "sub",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ],
+              [
+                "and",
+                [
+                  "zero"
+                ],
+                [
+                  "one"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 3,
+              "nodes": 7,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 212,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 196,
+              "bitErrors": 272,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 219,
+          "duplicates": 805,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 778,
+          "parents": [
+            591
+          ],
+          "operation": "mutation",
+          "genome": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 192,
+            "bitErrors": 256,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 778,
+            "parents": [
+              591
+            ],
+            "operation": "mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 155,
+          "duplicates": 869,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 149,
+          "parents": [
+            67
+          ],
+          "operation": "mutation",
+          "genome": [
+            "sub",
+            [
+              "xor",
+              [
+                "shl1",
+                [
+                  "b"
+                ]
+              ],
+              [
+                "or",
+                [
+                  "a"
+                ],
+                [
+                  "zero"
+                ]
+              ]
+            ],
+            [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 112,
+            "bitErrors": 144,
+            "ops": 6,
+            "nodes": 12,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 2,
+              "b": 1,
+              "expected": 7,
+              "actual": 3
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 149,
+            "parents": [
+              67
+            ],
+            "operation": "mutation",
+            "genome": [
+              "sub",
+              [
+                "xor",
+                [
+                  "shl1",
+                  [
+                    "b"
+                  ]
+                ],
+                [
+                  "or",
+                  [
+                    "a"
+                  ],
+                  [
+                    "zero"
+                  ]
+                ]
+              ],
+              [
+                "sub",
+                [
+                  "b"
+                ],
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "a"
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 112,
+              "bitErrors": 144,
+              "ops": 6,
+              "nodes": 12,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 2,
+                "b": 1,
+                "expected": 7,
+                "actual": 3
+              }
+            }
+          },
+          {
+            "id": 803,
+            "parents": [
+              566
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "and",
+              [
+                "or",
+                [
+                  "a"
+                ],
+                [
+                  "add",
+                  [
+                    "b"
+                  ],
+                  [
+                    "zero"
+                  ]
+                ]
+              ],
+              [
+                "sub",
+                [
+                  "b"
+                ],
+                [
+                  "add",
+                  [
+                    "zero"
+                  ],
+                  [
+                    "a"
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 181,
+              "bitErrors": 260,
+              "ops": 5,
+              "nodes": 11,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 579,
+            "parents": [
+              367
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "add",
+              [
+                "xor",
+                [
+                  "b"
+                ],
+                [
+                  "sub",
+                  [
+                    "b"
+                  ],
+                  [
+                    "a"
+                  ]
+                ]
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 188,
+              "bitErrors": 272,
+              "ops": 3,
+              "nodes": 7,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 606,
+            "parents": [
+              478
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 192,
+              "bitErrors": 256,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 3,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 395,
+          "duplicates": 629,
+          "immigrants": 310
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 0,
+      "random": {
+        "best": {
+          "id": 949,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "shl1",
+              [
+                "shr1",
+                [
+                  "shl1",
+                  [
+                    "zero"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "or",
+                [
+                  "xor",
+                  [
+                    "b"
+                  ],
+                  [
+                    "a"
+                  ]
+                ],
+                [
+                  "shr1",
+                  [
+                    "one"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 175,
+            "bitErrors": 392,
+            "ops": 8,
+            "nodes": 12,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 949,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "shl1",
+                [
+                  "shr1",
+                  [
+                    "shl1",
+                    [
+                      "zero"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "or",
+                  [
+                    "xor",
+                    [
+                      "b"
+                    ],
+                    [
+                      "a"
+                    ]
+                  ],
+                  [
+                    "shr1",
+                    [
+                      "one"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 392,
+              "ops": 8,
+              "nodes": 12,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 986,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "shl1",
+                  [
+                    "a"
+                  ]
+                ],
+                [
+                  "xor",
+                  [
+                    "b"
+                  ],
+                  [
+                    "a"
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 201,
+              "bitErrors": 312,
+              "ops": 4,
+              "nodes": 7,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 20,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 201,
+          "duplicates": 823,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 45,
+          "parents": [
+            38
+          ],
+          "operation": "mutation",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 45,
+            "parents": [
+              38
+            ],
+            "operation": "mutation",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 20,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 124,
+          "duplicates": 900,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 323,
+          "parents": [
+            272
+          ],
+          "operation": "mutation",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 323,
+            "parents": [
+              272
+            ],
+            "operation": "mutation",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 20,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 335,
+          "duplicates": 689,
+          "immigrants": 260
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 1,
+      "random": {
+        "best": {
+          "id": 56,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "shr1",
+            [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 175,
+            "bitErrors": 392,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 56,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 392,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 74,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 2,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 199,
+          "duplicates": 825,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 282,
+          "parents": [
+            270
+          ],
+          "operation": "mutation",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 282,
+            "parents": [
+              270
+            ],
+            "operation": "mutation",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 2,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 173,
+          "duplicates": 851,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 796,
+          "parents": [
+            511
+          ],
+          "operation": "mutation+mutation",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 796,
+            "parents": [
+              511
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 2,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 257,
+          "duplicates": 767,
+          "immigrants": 204
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 2,
+      "random": {
+        "best": {
+          "id": 495,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "shr1",
+            [
+              "xor",
+              [
+                "xor",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ],
+              [
+                "zero"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 175,
+            "bitErrors": 392,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 495,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "xor",
+                  [
+                    "b"
+                  ],
+                  [
+                    "a"
+                  ]
+                ],
+                [
+                  "zero"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 392,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 59,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 195,
+          "duplicates": 829,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 354,
+          "parents": [
+            307
+          ],
+          "operation": "mutation",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 354,
+            "parents": [
+              307
+            ],
+            "operation": "mutation",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 139,
+          "duplicates": 885,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 112,
+          "parents": [
+            0,
+            41
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 112,
+            "parents": [
+              0,
+              41
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 81,
+            "parents": [],
+            "operation": "immigrant",
+            "genome": [
+              "and",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 273,
+          "duplicates": 751,
+          "immigrants": 301
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 3,
+      "random": {
+        "best": {
+          "id": 543,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "or",
+            [
+              "sub",
+              [
+                "not",
+                [
+                  "zero"
+                ]
+              ],
+              [
+                "sub",
+                [
+                  "one"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 175,
+            "bitErrors": 288,
+            "ops": 6,
+            "nodes": 11,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 0,
+              "expected": 0,
+              "actual": 14
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 543,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "or",
+              [
+                "sub",
+                [
+                  "not",
+                  [
+                    "zero"
+                  ]
+                ],
+                [
+                  "sub",
+                  [
+                    "one"
+                  ],
+                  [
+                    "a"
+                  ]
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 288,
+              "ops": 6,
+              "nodes": 11,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 0,
+                "expected": 0,
+                "actual": 14
+              }
+            }
+          },
+          {
+            "id": 338,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 188,
+          "duplicates": 836,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 277,
+          "parents": [
+            263,
+            214
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 277,
+            "parents": [
+              263,
+              214
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 155,
+          "duplicates": 869,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 804,
+          "parents": [
+            770
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "or",
+              [
+                "shr1",
+                [
+                  "b"
+                ]
+              ],
+              [
+                "or",
+                [
+                  "a"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 166,
+            "bitErrors": 296,
+            "ops": 5,
+            "nodes": 9,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 0,
+              "actual": 1
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 804,
+            "parents": [
+              770
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "or",
+                [
+                  "shr1",
+                  [
+                    "b"
+                  ]
+                ],
+                [
+                  "or",
+                  [
+                    "a"
+                  ],
+                  [
+                    "a"
+                  ]
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 166,
+              "bitErrors": 296,
+              "ops": 5,
+              "nodes": 9,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 905,
+            "parents": [
+              695,
+              583
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "or",
+              [
+                "shr1",
+                [
+                  "b"
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 448,
+              "ops": 3,
+              "nodes": 5,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 509,
+            "parents": [
+              368
+            ],
+            "operation": "mutation",
+            "genome": [
+              "and",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 285,
+          "duplicates": 739,
+          "immigrants": 164
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 4,
+      "random": {
+        "best": {
+          "id": 798,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "shr1",
+            [
+              "or",
+              [
+                "add",
+                [
+                  "one"
+                ],
+                [
+                  "a"
+                ]
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 174,
+            "bitErrors": 420,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 0,
+              "actual": 1
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 798,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "shr1",
+              [
+                "or",
+                [
+                  "add",
+                  [
+                    "one"
+                  ],
+                  [
+                    "a"
+                  ]
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 174,
+              "bitErrors": 420,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          },
+          {
+            "id": 565,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 392,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 68,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 8,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 197,
+          "duplicates": 827,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 599,
+          "parents": [
+            415
+          ],
+          "operation": "mutation",
+          "genome": [
+            "add",
+            [
+              "shr1",
+              [
+                "b"
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 64,
+            "bitErrors": 120,
+            "ops": 3,
+            "nodes": 5,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 599,
+            "parents": [
+              415
+            ],
+            "operation": "mutation",
+            "genome": [
+              "add",
+              [
+                "shr1",
+                [
+                  "b"
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 64,
+              "bitErrors": 120,
+              "ops": 3,
+              "nodes": 5,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 206,
+            "parents": [
+              197
+            ],
+            "operation": "mutation",
+            "genome": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 392,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 8,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 188,
+          "duplicates": 836,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 266,
+          "parents": [],
+          "operation": "immigrant",
+          "genome": [
+            "shr1",
+            [
+              "or",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 175,
+            "bitErrors": 448,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 266,
+            "parents": [],
+            "operation": "immigrant",
+            "genome": [
+              "shr1",
+              [
+                "or",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 448,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 117,
+            "parents": [
+              97
+            ],
+            "operation": "mutation",
+            "genome": [
+              "and",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 8,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 267,
+          "duplicates": 757,
+          "immigrants": 270
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 5,
+      "random": {
+        "best": {
+          "id": 165,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "shr1",
+            [
+              "or",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 175,
+            "bitErrors": 448,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 165,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "shr1",
+              [
+                "or",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 448,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 189,
+          "duplicates": 835,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 496,
+          "parents": [
+            447
+          ],
+          "operation": "mutation",
+          "genome": [
+            "add",
+            [
+              "b"
+            ],
+            [
+              "shr1",
+              [
+                "sub",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 3,
+            "nodes": 6,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 0,
+              "actual": 8
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 496,
+            "parents": [
+              447
+            ],
+            "operation": "mutation",
+            "genome": [
+              "add",
+              [
+                "b"
+              ],
+              [
+                "shr1",
+                [
+                  "sub",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 3,
+              "nodes": 6,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 8
+              }
+            }
+          },
+          {
+            "id": 421,
+            "parents": [
+              58
+            ],
+            "operation": "mutation",
+            "genome": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 392,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 850,
+            "parents": [
+              747,
+              747
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 178,
+          "duplicates": 846,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 897,
+          "parents": [
+            803
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "shr1",
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 4,
+            "nodes": 8,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 897,
+            "parents": [
+              803
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "xor",
+                [
+                  "b"
+                ],
+                [
+                  "shr1",
+                  [
+                    "add",
+                    [
+                      "a"
+                    ],
+                    [
+                      "b"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 4,
+              "nodes": 8,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 970,
+            "parents": [
+              891
+            ],
+            "operation": "mutation",
+            "genome": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 392,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 350,
+            "parents": [
+              24
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "and",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 339,
+          "duplicates": 685,
+          "immigrants": 187
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 6,
+      "random": {
+        "best": {
+          "id": 164,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "shr1",
+            [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 175,
+            "bitErrors": 392,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 164,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 392,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 33,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 4,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 206,
+          "duplicates": 818,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 379,
+          "parents": [
+            13,
+            352
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "add",
+            [
+              "shr1",
+              [
+                "a"
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 64,
+            "bitErrors": 120,
+            "ops": 3,
+            "nodes": 5,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 379,
+            "parents": [
+              13,
+              352
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "add",
+              [
+                "shr1",
+                [
+                  "a"
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 64,
+              "bitErrors": 120,
+              "ops": 3,
+              "nodes": 5,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 148,
+            "parents": [
+              16
+            ],
+            "operation": "mutation",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 4,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 193,
+          "duplicates": 831,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 673,
+          "parents": [
+            500
+          ],
+          "operation": "mutation+mutation",
+          "genome": [
+            "add",
+            [
+              "shr1",
+              [
+                "a"
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 64,
+            "bitErrors": 120,
+            "ops": 3,
+            "nodes": 5,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 673,
+            "parents": [
+              500
+            ],
+            "operation": "mutation+mutation",
+            "genome": [
+              "add",
+              [
+                "shr1",
+                [
+                  "a"
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 64,
+              "bitErrors": 120,
+              "ops": 3,
+              "nodes": 5,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 150,
+            "parents": [
+              11,
+              78
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 4,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 361,
+          "duplicates": 663,
+          "immigrants": 195
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 7,
+      "random": {
+        "best": {
+          "id": 18,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "shr1",
+            [
+              "or",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 175,
+            "bitErrors": 448,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 18,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "shr1",
+              [
+                "or",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 175,
+              "bitErrors": 448,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 30,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 219,
+          "duplicates": 805,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 331,
+          "parents": [
+            328
+          ],
+          "operation": "mutation",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 331,
+            "parents": [
+              328
+            ],
+            "operation": "mutation",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 30,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 186,
+          "duplicates": 838,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 367,
+          "parents": [],
+          "operation": "immigrant",
+          "genome": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "score": {
+            "failures": 120,
+            "bitErrors": 120,
+            "ops": 2,
+            "nodes": 4,
+            "cases": 256,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            }
+          }
+        },
+        "front": [
+          {
+            "id": 367,
+            "parents": [],
+            "operation": "immigrant",
+            "genome": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "score": {
+              "failures": 120,
+              "bitErrors": 120,
+              "ops": 2,
+              "nodes": 4,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 15,
+                "expected": 8,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 30,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 224,
+              "bitErrors": 440,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 225,
+              "bitErrors": 448,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 2,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 251,
+          "duplicates": 773,
+          "immigrants": 291
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 0,
+      "random": {
+        "best": {
+          "id": 26,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 26,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 201,
+          "duplicates": 823,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 26,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 26,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 132,
+          "duplicates": 892,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 26,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 26,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 368,
+          "duplicates": 656,
+          "immigrants": 328
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 1,
+      "random": {
+        "best": {
+          "id": 26,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 26,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 199,
+          "duplicates": 825,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 26,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 26,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 112,
+          "duplicates": 912,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 26,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 26,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 263,
+          "duplicates": 761,
+          "immigrants": 345
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 2,
+      "random": {
+        "best": {
+          "id": 217,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 217,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 195,
+          "duplicates": 829,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 113,
+          "parents": [
+            20
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 113,
+            "parents": [
+              20
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 146,
+          "duplicates": 878,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 65,
+          "parents": [],
+          "operation": "immigrant",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 65,
+            "parents": [],
+            "operation": "immigrant",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 285,
+          "duplicates": 739,
+          "immigrants": 309
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 3,
+      "random": {
+        "best": {
+          "id": 392,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 392,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 188,
+          "duplicates": 836,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 249,
+          "parents": [
+            116
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 249,
+            "parents": [
+              116
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 160,
+          "duplicates": 864,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 142,
+          "parents": [
+            126
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 142,
+            "parents": [
+              126
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 301,
+          "duplicates": 723,
+          "immigrants": 276
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 4,
+      "random": {
+        "best": {
+          "id": 219,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 219,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 1,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "one"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 197,
+          "duplicates": 827,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 135,
+          "parents": [
+            127
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 135,
+            "parents": [
+              127
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 1,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "one"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 119,
+          "duplicates": 905,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 107,
+          "parents": [
+            41,
+            55
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 107,
+            "parents": [
+              41,
+              55
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 1,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "one"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 0,
+                "expected": 0,
+                "actual": 1
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 270,
+          "duplicates": 754,
+          "immigrants": 309
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 5,
+      "random": {
+        "best": {
+          "id": 227,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            [
+              "zero"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 2,
+            "nodes": 5,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 227,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ],
+              [
+                "zero"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 2,
+              "nodes": 5,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 130,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 148,
+              "bitErrors": 272,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 1,
+                "actual": 15
+              }
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 189,
+          "duplicates": 835,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 365,
+          "parents": [
+            152
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 365,
+            "parents": [
+              152
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 124,
+          "duplicates": 900,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 306,
+          "parents": [
+            296,
+            236
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 306,
+            "parents": [
+              296,
+              236
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 3,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "b"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 1,
+                "b": 0,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 264,
+          "duplicates": 760,
+          "immigrants": 232
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 6,
+      "random": {
+        "best": {
+          "id": 194,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 194,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 206,
+          "duplicates": 818,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 177,
+          "parents": [
+            20,
+            170
+          ],
+          "operation": "crossover+mutation",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 177,
+            "parents": [
+              20,
+              170
+            ],
+            "operation": "crossover+mutation",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 114,
+          "duplicates": 910,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 282,
+          "parents": [
+            129
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 282,
+            "parents": [
+              129
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "zero"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 264,
+          "duplicates": 760,
+          "immigrants": 229
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 7,
+      "random": {
+        "best": {
+          "id": 212,
+          "parents": [],
+          "operation": "random",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 212,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 219,
+          "duplicates": 805,
+          "immigrants": 0
+        }
+      },
+      "elitist": {
+        "best": {
+          "id": 559,
+          "parents": [
+            530
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 559,
+            "parents": [
+              530
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 207,
+          "duplicates": 817,
+          "immigrants": 0
+        }
+      },
+      "diverse": {
+        "best": {
+          "id": 274,
+          "parents": [
+            230
+          ],
+          "operation": "mutation",
+          "genome": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "score": {
+            "failures": 0,
+            "bitErrors": 0,
+            "ops": 1,
+            "nodes": 3,
+            "cases": 256,
+            "firstCounterexample": null
+          }
+        },
+        "front": [
+          {
+            "id": 274,
+            "parents": [
+              230
+            ],
+            "operation": "mutation",
+            "genome": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "score": {
+              "failures": 0,
+              "bitErrors": 0,
+              "ops": 1,
+              "nodes": 3,
+              "cases": 256,
+              "firstCounterexample": null
+            }
+          },
+          {
+            "id": 0,
+            "parents": [],
+            "operation": "random",
+            "genome": [
+              "a"
+            ],
+            "score": {
+              "failures": 240,
+              "bitErrors": 512,
+              "ops": 0,
+              "nodes": 1,
+              "cases": 256,
+              "firstCounterexample": {
+                "a": 0,
+                "b": 1,
+                "expected": 1,
+                "actual": 0
+              }
+            }
+          }
+        ],
+        "stats": {
+          "uniqueSemantics": 365,
+          "duplicates": 659,
+          "immigrants": 255
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "task": "affine",
+      "random": {
+        "solved": 0,
+        "bestFailures": 176,
+        "bestOps": null,
+        "meanUnique": 199.25
+      },
+      "elitist": {
+        "solved": 4,
+        "bestFailures": 0,
+        "bestOps": 3,
+        "meanUnique": 179.25
+      },
+      "diverse": {
+        "solved": 0,
+        "bestFailures": 112,
+        "bestOps": null,
+        "meanUnique": 309.5
+      }
+    },
+    {
+      "task": "average",
+      "random": {
+        "solved": 0,
+        "bestFailures": 174,
+        "bestOps": null,
+        "meanUnique": 199.25
+      },
+      "elitist": {
+        "solved": 0,
+        "bestFailures": 64,
+        "bestOps": null,
+        "meanUnique": 167
+      },
+      "diverse": {
+        "solved": 0,
+        "bestFailures": 64,
+        "bestOps": null,
+        "meanUnique": 296
+      }
+    },
+    {
+      "task": "xor",
+      "random": {
+        "solved": 8,
+        "bestFailures": 0,
+        "bestOps": 1,
+        "meanUnique": 199.25
+      },
+      "elitist": {
+        "solved": 8,
+        "bestFailures": 0,
+        "bestOps": 1,
+        "meanUnique": 139.25
+      },
+      "diverse": {
+        "solved": 8,
+        "bestFailures": 0,
+        "bestOps": 1,
+        "meanUnique": 297.5
+      }
+    }
+  ]
+}

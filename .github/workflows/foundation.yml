@@ -1,0 +1,44 @@
+name: foundation
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: node src/cli.mjs 4 1 512 ci-experiment.json
+      - run: node src/register-cli.mjs affine 4 1 1024 ci-register.json
+      - run: node src/expression-cli.mjs average 4 1 1024 ci-expression.json
+      - run: node src/compositional-cli.mjs average 4 1 2048 ci-composition.json
+      - run: node src/knowledge-cli.mjs build ci-library.json 3 1228
+      - run: node src/knowledge-cli.mjs transfer ci-library.json average 5 2048 ci-transfer.json
+      - run: node src/graph-cli.mjs ci-graph.json
+      - run: node src/benchmark-knowledge.mjs ci-knowledge-benchmark.json 3
+      - run: node src/campaign-cli.mjs examples/campaign.json ci-campaign 2 2
+      - run: node src/campaign-cli.mjs examples/campaign.json ci-campaign 3
+      - run: node src/stencil-cli.mjs quadrature ci-stencil.json
+      - run: node src/adaptive-cli.mjs ci-adaptive 6 1024 3 2
+      - run: node src/adaptive-cli.mjs ci-adaptive 6 1024 3
+      - run: node src/workstation-cli.mjs ci-campaign ci-workstation
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser

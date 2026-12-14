@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "release-qualification",
+  "limits": {
+    "workUnits": 12000,
+    "caseSlots": 3000000
+  },
+  "jobs": [
+    {
+      "id": "sorting",
+      "domain": "sorting",
+      "config": {
+        "width": 4,
+        "budget": 512,
+        "seed": 1
+      }
+    },
+    {
+      "id": "register",
+      "domain": "register",
+      "config": {
+        "task": "xor",
+        "budget": 1024,
+        "seed": 1
+      }
+    },
+    {
+      "id": "expression",
+      "domain": "expression",
+      "config": {
+        "task": "affine",
+        "budget": 1024,
+        "seed": 1
+      }
+    },
+    {
+      "id": "composition",
+      "domain": "composition",
+      "config": {
+        "task": "average",
+        "budget": 2048
+      }
+    },
+    {
+      "id": "graph",
+      "domain": "graph",
+      "config": {
+        "budget": 128
+      }
+    },
+    {
+      "id": "quadrature",
+      "domain": "stencil",
+      "config": {
+        "task": "quadrature",
+        "budget": 4096
+      }
+    },
+    {
+      "id": "feedback",
+      "domain": "feedback",
+      "config": {
+        "budget": 1024
+      }
+    },
+    {
+      "id": "negative-control",
+      "domain": "sorting",
+      "config": {
+        "width": 10,
+        "budget": 1,
+        "maxLength": 1
+      }
+    }
+  ]
+}

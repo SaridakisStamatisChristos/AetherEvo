@@ -1,0 +1,228 @@
+{
+  "environment": "JavaScript execution environment",
+  "result": {
+    "checks": 28629,
+    "results": [
+      {
+        "task": "quadrature",
+        "method": "cegis",
+        "best": {
+          "weights": [
+            1,
+            4,
+            1
+          ],
+          "denominator": 6,
+          "cost": 12,
+          "failures": 0
+        },
+        "stats": {
+          "evaluations": 3105,
+          "checks": 3315,
+          "finalChecks": 0,
+          "bankSize": 3945,
+          "firstSolvedAt": 3105,
+          "active": [
+            0,
+            1,
+            2
+          ],
+          "exhausted": false
+        },
+        "verification": {
+          "cases": 625,
+          "failures": 0
+        }
+      },
+      {
+        "task": "quadrature",
+        "method": "fixed",
+        "best": {
+          "weights": [
+            1,
+            4,
+            1
+          ],
+          "denominator": 6,
+          "cost": 12,
+          "failures": 0
+        },
+        "stats": {
+          "evaluations": 3105,
+          "checks": 3315,
+          "finalChecks": 0,
+          "bankSize": 3945,
+          "firstSolvedAt": 3105,
+          "active": [
+            0
+          ],
+          "exhausted": false
+        },
+        "verification": {
+          "cases": 625,
+          "failures": 0
+        }
+      },
+      {
+        "task": "quadrature",
+        "method": "full",
+        "best": {
+          "weights": [
+            1,
+            4,
+            1
+          ],
+          "denominator": 6,
+          "cost": 12,
+          "failures": 0
+        },
+        "stats": {
+          "evaluations": 3105,
+          "checks": 12420,
+          "finalChecks": 0,
+          "bankSize": 3945,
+          "firstSolvedAt": 3105,
+          "active": [
+            0
+          ],
+          "exhausted": false
+        },
+        "verification": {
+          "cases": 625,
+          "failures": 0
+        }
+      },
+      {
+        "task": "derivative",
+        "method": "cegis",
+        "best": {
+          "weights": [
+            -1,
+            0,
+            1
+          ],
+          "denominator": 2,
+          "cost": 4,
+          "failures": 0
+        },
+        "stats": {
+          "evaluations": 72,
+          "checks": 83,
+          "finalChecks": 0,
+          "bankSize": 3945,
+          "firstSolvedAt": 72,
+          "active": [
+            0,
+            1,
+            2
+          ],
+          "exhausted": false
+        },
+        "verification": {
+          "cases": 125,
+          "failures": 0
+        }
+      },
+      {
+        "task": "derivative",
+        "method": "fixed",
+        "best": {
+          "weights": [
+            -1,
+            0,
+            1
+          ],
+          "denominator": 2,
+          "cost": 4,
+          "failures": 0
+        },
+        "stats": {
+          "evaluations": 72,
+          "checks": 83,
+          "finalChecks": 0,
+          "bankSize": 3945,
+          "firstSolvedAt": 72,
+          "active": [
+            0
+          ],
+          "exhausted": false
+        },
+        "verification": {
+          "cases": 125,
+          "failures": 0
+        }
+      },
+      {
+        "task": "derivative",
+        "method": "full",
+        "best": {
+          "weights": [
+            -1,
+            0,
+            1
+          ],
+          "denominator": 2,
+          "cost": 4,
+          "failures": 0
+        },
+        "stats": {
+          "evaluations": 72,
+          "checks": 216,
+          "finalChecks": 0,
+          "bankSize": 3945,
+          "firstSolvedAt": 72,
+          "active": [
+            0
+          ],
+          "exhausted": false
+        },
+        "verification": {
+          "cases": 125,
+          "failures": 0
+        }
+      }
+    ],
+    "syntheticPlannerDecisions": [
+      [
+        "expression-elitist",
+        "expression-elitist",
+        "expression-elitist"
+      ],
+      [
+        "expression-diverse",
+        "expression-diverse",
+        "expression-diverse"
+      ],
+      [
+        "composition-hybrid",
+        "composition-hybrid",
+        "composition-hybrid"
+      ],
+      [
+        "composition-hybrid",
+        "composition-hybrid",
+        "composition-hybrid"
+      ],
+      [
+        "composition-hybrid",
+        "composition-hybrid",
+        "composition-hybrid"
+      ],
+      [
+        "expression-elitist",
+        "expression-elitist",
+        "expression-elitist"
+      ],
+      [
+        "composition-hybrid",
+        "composition-hybrid",
+        "composition-hybrid"
+      ],
+      [
+        "composition-hybrid",
+        "composition-hybrid",
+        "composition-hybrid"
+      ]
+    ]
+  }
+}

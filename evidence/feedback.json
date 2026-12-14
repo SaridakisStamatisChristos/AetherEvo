@@ -1,0 +1,41 @@
+{
+  "environment": "JavaScript execution environment",
+  "result": {
+    "checks": 3015,
+    "best": {
+      "id": 853,
+      "policy": {
+        "thresholds": [
+          0,
+          1
+        ],
+        "actions": [
+          -1,
+          0,
+          1
+        ]
+      },
+      "score": {
+        "failures": 0,
+        "cases": 16,
+        "cost": 4,
+        "steps": 20,
+        "firstCounterexample": null
+      },
+      "parents": [],
+      "operation": "enumeration"
+    },
+    "stats": {
+      "evaluations": 854,
+      "bankSize": 972,
+      "firstSolvedAt": 854
+    },
+    "verification": {
+      "kind": "exhaustive-bounded-feedback",
+      "cases": 1495,
+      "failures": 0,
+      "firstCounterexample": null,
+      "maxStates": 16
+    }
+  }
+}

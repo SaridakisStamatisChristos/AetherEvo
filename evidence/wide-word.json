@@ -1,0 +1,185 @@
+{
+  "checks": 4121,
+  "proofs": [
+    {
+      "name": "add-xor-carry",
+      "status": "proved",
+      "width": 8,
+      "arity": 2,
+      "nodes": 356,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "de-morgan",
+      "status": "proved",
+      "width": 8,
+      "arity": 2,
+      "nodes": 50,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "cancel",
+      "status": "proved",
+      "width": 8,
+      "arity": 2,
+      "nodes": 626,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "xor-self",
+      "status": "proved",
+      "width": 8,
+      "arity": 2,
+      "nodes": 10,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "bad-add",
+      "status": "refuted",
+      "width": 8,
+      "arity": 2,
+      "nodes": 329,
+      "input": [
+        "64",
+        "64"
+      ],
+      "actual": "128",
+      "expected": "0"
+    },
+    {
+      "name": "add-xor-carry",
+      "status": "proved",
+      "width": 16,
+      "arity": 2,
+      "nodes": 1476,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "de-morgan",
+      "status": "proved",
+      "width": 16,
+      "arity": 2,
+      "nodes": 98,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "cancel",
+      "status": "proved",
+      "width": 16,
+      "arity": 2,
+      "nodes": 2590,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "xor-self",
+      "status": "proved",
+      "width": 16,
+      "arity": 2,
+      "nodes": 18,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "bad-add",
+      "status": "refuted",
+      "width": 16,
+      "arity": 2,
+      "nodes": 1357,
+      "input": [
+        "16384",
+        "16384"
+      ],
+      "actual": "32768",
+      "expected": "0"
+    },
+    {
+      "name": "add-xor-carry",
+      "status": "proved",
+      "width": 32,
+      "arity": 2,
+      "nodes": 6020,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "de-morgan",
+      "status": "proved",
+      "width": 32,
+      "arity": 2,
+      "nodes": 194,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "cancel",
+      "status": "proved",
+      "width": 32,
+      "arity": 2,
+      "nodes": 10550,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "xor-self",
+      "status": "proved",
+      "width": 32,
+      "arity": 2,
+      "nodes": 34,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "bad-add",
+      "status": "refuted",
+      "width": 32,
+      "arity": 2,
+      "nodes": 5525,
+      "input": [
+        "1073741824",
+        "1073741824"
+      ],
+      "actual": "2147483648",
+      "expected": "0"
+    },
+    {
+      "name": "add-xor-carry",
+      "status": "proved",
+      "width": 64,
+      "arity": 2,
+      "nodes": 24324,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "de-morgan",
+      "status": "proved",
+      "width": 64,
+      "arity": 2,
+      "nodes": 386,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "cancel",
+      "status": "proved",
+      "width": 64,
+      "arity": 2,
+      "nodes": 42598,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "xor-self",
+      "status": "proved",
+      "width": 64,
+      "arity": 2,
+      "nodes": 66,
+      "method": "robdd-bitblast-v1"
+    },
+    {
+      "name": "bad-add",
+      "status": "refuted",
+      "width": 64,
+      "arity": 2,
+      "nodes": 22309,
+      "input": [
+        "4611686018427387904",
+        "4611686018427387904"
+      ],
+      "actual": "9223372036854775808",
+      "expected": "0"
+    }
+  ]
+}

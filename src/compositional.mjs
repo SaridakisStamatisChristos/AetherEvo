@@ -56,7 +56,7 @@ function composeSearch({task="affine",bits=4,seed=1,budget=2048,maxOps=4,strateg
   assertInt(seed,0,0xffffffff,"seed");assertInt(budget,4,10000,"budget");assertInt(maxOps,1,6,"maxOps");
   if(!["random","enumeration","hybrid"].includes(strategy))throw new RangeError("strategy");
   const space=makeSpace(bits),goal=space.target(task),rng=seeded(seed),history=[],archive=new Map(),levels=Array.from({length:maxOps+1},()=>[]);
-  let best=null,front=[],evaluations=0,probes=0,probeHits=0,duplicates=0,firstSolvedAt=null,enumUnits=0,exhausted=false;
+  let best=null,front=[],evaluations=0,probes=0,probeHits=0,duplicates=0,firstSolvedAt=null,enumUnits=0,exhausted=false,paretoUnits=0,paretoParents=0;
   const assess=(signature,tree,ops,phase,parents,op,probe=null)=>{
     let failures=0,firstCounterexample=null;
     for(let i=0;i<space.cases;i++)if(signature.charCodeAt(i)!==goal.charCodeAt(i)){
@@ -93,10 +93,11 @@ function composeSearch({task="affine",bits=4,seed=1,budget=2048,maxOps=4,strateg
     if(strategy==="hybrid"){
       // Snapshot the canonical library. Inverse lookup probes and their successful candidates share one work unit.
       const library=[...archive.values()].sort((a,b)=>a.ops-b.ops||a.id-b.id);
+      const probeLimit=Math.max(history.length,Math.floor(budget*0.8));
       for(const left of library){
-        if(history.length>=budget||left.ops>=maxOps)break;
+        if(history.length>=probeLimit||left.ops>=maxOps)break;
         for(const op of inverseOps){
-          if(history.length>=budget)break;
+          if(history.length>=probeLimit)break;
           probes++;
           const right=archive.get(space.required(op,left.signature,goal));
           const probe={left:left.id,operator:op,matched:right?.id??null};
@@ -108,10 +109,12 @@ function composeSearch({task="affine",bits=4,seed=1,budget=2048,maxOps=4,strateg
         }
       }
       while(history.length<budget){
+        paretoUnits++;
         const entries=[...archive.values()],eligible=entries.filter(x=>x.ops<maxOps);
         const pool=front.filter(x=>x.ops<maxOps);
         let x;
         if(pool.length&&rng()<0.5){
+          paretoParents++;
           const c=pool[pick(rng,pool.length)];x={...c,signature:evaluateSyntax(space,c.tree)};
         }else x=eligible[pick(rng,eligible.length)];
         const partners=entries.filter(y=>x.ops+y.ops+1<=maxOps);
@@ -120,7 +123,7 @@ function composeSearch({task="affine",bits=4,seed=1,budget=2048,maxOps=4,strateg
       }
     }
   }
-  return {schema:1,domain:"compositional-v1",config:{task,bits,seed,budget,maxOps,strategy},best,front,stats:{workUnits:history.length,evaluations,probes,probeHits,duplicates,uniqueSemantics:archive.size,enumUnits,completedEnumeration:exhausted,firstSolvedAt},library:[...archive.values()].map(({signature,...entry})=>entry),history};
+  return {schema:1,domain:"compositional-v1",config:{task,bits,seed,budget,maxOps,strategy},best,front,stats:{workUnits:history.length,evaluations,probes,probeHits,duplicates,uniqueSemantics:archive.size,enumUnits,paretoUnits,paretoParents,completedEnumeration:exhausted,firstSolvedAt},library:[...archive.values()].map(({signature,...entry})=>entry),history};
 }
 
 export {makeSpace,evaluateSyntax,composeSearch,rankCandidate,dominatesCandidate};

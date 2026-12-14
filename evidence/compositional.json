@@ -1,9 +1,9 @@
 {
-  "environment": "JavaScript execution environment; same function definitions as generated modules",
-  "checks": 408770,
+  "environment": "JavaScript execution environment; executed exact fetched and patched module function bodies",
+  "checks": 438156,
   "workUnits": 73728,
-  "evaluations": 64116,
-  "probes": 9840,
+  "evaluations": 69016,
+  "probes": 4920,
   "results": [
     {
       "task": "affine",
@@ -85,6 +85,8 @@
           "duplicates": 1583,
           "uniqueSemantics": 465,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -172,6 +174,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -302,12 +306,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1246,
-          "probes": 820,
+          "evaluations": 1656,
+          "probes": 410,
           "probeHits": 18,
-          "duplicates": 584,
-          "uniqueSemantics": 662,
+          "duplicates": 755,
+          "uniqueSemantics": 901,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 202,
           "completedEnumeration": false,
           "firstSolvedAt": 1229
         }
@@ -435,6 +441,8 @@
           "duplicates": 1603,
           "uniqueSemantics": 445,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -522,6 +530,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -652,12 +662,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1246,
-          "probes": 820,
+          "evaluations": 1656,
+          "probes": 410,
           "probeHits": 18,
-          "duplicates": 584,
-          "uniqueSemantics": 662,
+          "duplicates": 757,
+          "uniqueSemantics": 899,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 215,
           "completedEnumeration": false,
           "firstSolvedAt": 1229
         }
@@ -797,6 +809,8 @@
           "duplicates": 1611,
           "uniqueSemantics": 437,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -884,6 +898,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -1014,12 +1030,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1246,
-          "probes": 820,
+          "evaluations": 1656,
+          "probes": 410,
           "probeHits": 18,
-          "duplicates": 584,
-          "uniqueSemantics": 662,
+          "duplicates": 773,
+          "uniqueSemantics": 883,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 196,
           "completedEnumeration": false,
           "firstSolvedAt": 1229
         }
@@ -1105,6 +1123,8 @@
           "duplicates": 1599,
           "uniqueSemantics": 449,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -1192,6 +1212,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -1322,12 +1344,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1246,
-          "probes": 820,
+          "evaluations": 1656,
+          "probes": 410,
           "probeHits": 18,
-          "duplicates": 584,
-          "uniqueSemantics": 662,
+          "duplicates": 766,
+          "uniqueSemantics": 890,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 197,
           "completedEnumeration": false,
           "firstSolvedAt": 1229
         }
@@ -1443,6 +1467,8 @@
           "duplicates": 1583,
           "uniqueSemantics": 465,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -1561,6 +1587,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -1726,12 +1754,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1230,
-          "probes": 820,
+          "evaluations": 1640,
+          "probes": 410,
           "probeHits": 2,
-          "duplicates": 568,
-          "uniqueSemantics": 662,
+          "duplicates": 727,
+          "uniqueSemantics": 913,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 202,
           "completedEnumeration": false,
           "firstSolvedAt": 1274
         }
@@ -1886,6 +1916,8 @@
           "duplicates": 1603,
           "uniqueSemantics": 445,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -2004,6 +2036,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -2169,12 +2203,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1230,
-          "probes": 820,
+          "evaluations": 1640,
+          "probes": 410,
           "probeHits": 2,
-          "duplicates": 568,
-          "uniqueSemantics": 662,
+          "duplicates": 723,
+          "uniqueSemantics": 917,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 215,
           "completedEnumeration": false,
           "firstSolvedAt": 1274
         }
@@ -2290,6 +2326,8 @@
           "duplicates": 1611,
           "uniqueSemantics": 437,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -2408,6 +2446,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -2573,12 +2613,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1230,
-          "probes": 820,
+          "evaluations": 1640,
+          "probes": 410,
           "probeHits": 2,
-          "duplicates": 568,
-          "uniqueSemantics": 662,
+          "duplicates": 735,
+          "uniqueSemantics": 905,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 196,
           "completedEnumeration": false,
           "firstSolvedAt": 1274
         }
@@ -2694,6 +2736,8 @@
           "duplicates": 1599,
           "uniqueSemantics": 449,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -2812,6 +2856,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": null
         }
@@ -2977,12 +3023,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1230,
-          "probes": 820,
+          "evaluations": 1640,
+          "probes": 410,
           "probeHits": 2,
-          "duplicates": 568,
-          "uniqueSemantics": 662,
+          "duplicates": 727,
+          "uniqueSemantics": 913,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 197,
           "completedEnumeration": false,
           "firstSolvedAt": 1274
         }
@@ -3058,6 +3106,8 @@
           "duplicates": 1583,
           "uniqueSemantics": 465,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": 157
         }
@@ -3135,6 +3185,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": 26
         }
@@ -3206,12 +3258,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1265,
-          "probes": 820,
-          "probeHits": 37,
-          "duplicates": 604,
-          "uniqueSemantics": 661,
+          "evaluations": 1670,
+          "probes": 410,
+          "probeHits": 32,
+          "duplicates": 741,
+          "uniqueSemantics": 929,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 202,
           "completedEnumeration": false,
           "firstSolvedAt": 26
         }
@@ -3287,6 +3341,8 @@
           "duplicates": 1603,
           "uniqueSemantics": 445,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": 23
         }
@@ -3364,6 +3420,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": 26
         }
@@ -3435,12 +3493,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1265,
-          "probes": 820,
-          "probeHits": 37,
-          "duplicates": 604,
-          "uniqueSemantics": 661,
+          "evaluations": 1670,
+          "probes": 410,
+          "probeHits": 32,
+          "duplicates": 748,
+          "uniqueSemantics": 922,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 215,
           "completedEnumeration": false,
           "firstSolvedAt": 26
         }
@@ -3516,6 +3576,8 @@
           "duplicates": 1611,
           "uniqueSemantics": 437,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": 160
         }
@@ -3593,6 +3655,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": 26
         }
@@ -3664,12 +3728,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1265,
-          "probes": 820,
-          "probeHits": 37,
-          "duplicates": 604,
-          "uniqueSemantics": 661,
+          "evaluations": 1670,
+          "probes": 410,
+          "probeHits": 32,
+          "duplicates": 759,
+          "uniqueSemantics": 911,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 196,
           "completedEnumeration": false,
           "firstSolvedAt": 26
         }
@@ -3745,6 +3811,8 @@
           "duplicates": 1599,
           "uniqueSemantics": 449,
           "enumUnits": 0,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": 321
         }
@@ -3822,6 +3890,8 @@
           "duplicates": 753,
           "uniqueSemantics": 1295,
           "enumUnits": 2048,
+          "paretoUnits": 0,
+          "paretoParents": 0,
           "completedEnumeration": false,
           "firstSolvedAt": 26
         }
@@ -3893,12 +3963,14 @@
         ],
         "stats": {
           "workUnits": 2048,
-          "evaluations": 1265,
-          "probes": 820,
-          "probeHits": 37,
-          "duplicates": 604,
-          "uniqueSemantics": 661,
+          "evaluations": 1670,
+          "probes": 410,
+          "probeHits": 32,
+          "duplicates": 772,
+          "uniqueSemantics": 898,
           "enumUnits": 1228,
+          "paretoUnits": 410,
+          "paretoParents": 197,
           "completedEnumeration": false,
           "firstSolvedAt": 26
         }
@@ -3918,7 +3990,8 @@
           null,
           null
         ],
-        "meanUnique": 449
+        "meanUnique": 449,
+        "paretoUnits": 0
       },
       "enumeration": {
         "solved": 0,
@@ -3930,7 +4003,8 @@
           null,
           null
         ],
-        "meanUnique": 1295
+        "meanUnique": 1295,
+        "paretoUnits": 0
       },
       "hybrid": {
         "solved": 4,
@@ -3942,7 +4016,8 @@
           1229,
           1229
         ],
-        "meanUnique": 662
+        "meanUnique": 893.25,
+        "paretoUnits": 1640
       }
     },
     {
@@ -3957,7 +4032,8 @@
           null,
           null
         ],
-        "meanUnique": 449
+        "meanUnique": 449,
+        "paretoUnits": 0
       },
       "enumeration": {
         "solved": 0,
@@ -3969,7 +4045,8 @@
           null,
           null
         ],
-        "meanUnique": 1295
+        "meanUnique": 1295,
+        "paretoUnits": 0
       },
       "hybrid": {
         "solved": 4,
@@ -3981,7 +4058,8 @@
           1274,
           1274
         ],
-        "meanUnique": 662
+        "meanUnique": 912,
+        "paretoUnits": 1640
       }
     },
     {
@@ -3996,7 +4074,8 @@
           160,
           321
         ],
-        "meanUnique": 449
+        "meanUnique": 449,
+        "paretoUnits": 0
       },
       "enumeration": {
         "solved": 4,
@@ -4008,7 +4087,8 @@
           26,
           26
         ],
-        "meanUnique": 1295
+        "meanUnique": 1295,
+        "paretoUnits": 0
       },
       "hybrid": {
         "solved": 4,
@@ -4020,7 +4100,8 @@
           26,
           26
         ],
-        "meanUnique": 661
+        "meanUnique": 915,
+        "paretoUnits": 1640
       }
     }
   ]

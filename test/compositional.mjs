@@ -43,7 +43,8 @@ function qualification(){
     eq(runs[1].history.slice(0,runs[2].stats.enumUnits),runs[2].history.slice(0,runs[2].stats.enumUnits),"shared enumeration prefix");
     for(const run of runs){
       workUnits+=run.stats.workUnits;evaluations+=run.stats.evaluations;probes+=run.stats.probes;
-      eq(run.stats.workUnits,2048,"budget");eq(run.stats.evaluations+run.stats.probes-run.stats.probeHits,2048,"accounting");
+      eq(run.stats.workUnits,2048,"budget");
+      if(run.config.strategy==="hybrid"){ok(run.stats.paretoUnits>=Math.ceil(2048*0.2),"reserved composition");ok(run.stats.paretoParents>0,"Pareto selection exercised");eq(run.stats.enumUnits+run.stats.probes+run.stats.paretoUnits,2048,"phase accounting");}eq(run.stats.evaluations+run.stats.probes-run.stats.probeHits,2048,"accounting");
       eq(run.stats.uniqueSemantics+run.stats.duplicates,run.stats.evaluations,"semantic count");
       const candidates=run.history.filter(c=>c.tree);
       eq(run.best,candidates.slice().sort(rankCandidate)[0],"global best");

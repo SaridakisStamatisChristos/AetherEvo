@@ -1,0 +1,4027 @@
+{
+  "environment": "JavaScript execution environment; same function definitions as generated modules",
+  "checks": 408770,
+  "workUnits": 73728,
+  "evaluations": 64116,
+  "probes": 9840,
+  "results": [
+    {
+      "task": "affine",
+      "seed": 0,
+      "random": {
+        "best": {
+          "id": 28,
+          "phase": "random",
+          "op": "sub",
+          "parents": [],
+          "tree": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "ops": 1,
+          "failures": 192,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 0,
+            "expected": 3,
+            "actual": 15
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 28,
+            "phase": "random",
+            "op": "sub",
+            "parents": [],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 1,
+            "phase": "random",
+            "op": "b",
+            "parents": [],
+            "tree": [
+              "b"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1583,
+          "uniqueSemantics": 465,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 36,
+          "phase": "enumeration",
+          "op": "sub",
+          "parents": [
+            1,
+            0
+          ],
+          "tree": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "ops": 1,
+          "failures": 192,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 0,
+            "expected": 3,
+            "actual": 15
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 36,
+            "phase": "enumeration",
+            "op": "sub",
+            "parents": [
+              1,
+              0
+            ],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 1228,
+          "phase": "inverse",
+          "op": "add",
+          "parents": [
+            0,
+            204
+          ],
+          "tree": [
+            "add",
+            [
+              "a"
+            ],
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 3,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": {
+            "left": 0,
+            "operator": "add",
+            "matched": 204
+          }
+        },
+        "front": [
+          {
+            "id": 1228,
+            "phase": "inverse",
+            "op": "add",
+            "parents": [
+              0,
+              204
+            ],
+            "tree": [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 3,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": {
+              "left": 0,
+              "operator": "add",
+              "matched": 204
+            }
+          },
+          {
+            "id": 36,
+            "phase": "enumeration",
+            "op": "sub",
+            "parents": [
+              1,
+              0
+            ],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1246,
+          "probes": 820,
+          "probeHits": 18,
+          "duplicates": 584,
+          "uniqueSemantics": 662,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 1229
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 1,
+      "random": {
+        "best": {
+          "id": 1144,
+          "phase": "random",
+          "op": "xor",
+          "parents": [],
+          "tree": [
+            "xor",
+            [
+              "shl1",
+              [
+                "a"
+              ]
+            ],
+            [
+              "add",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ]
+          ],
+          "ops": 3,
+          "failures": 112,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 1,
+            "expected": 4,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 1144,
+            "phase": "random",
+            "op": "xor",
+            "parents": [],
+            "tree": [
+              "xor",
+              [
+                "shl1",
+                [
+                  "a"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "b"
+                ],
+                [
+                  "a"
+                ]
+              ]
+            ],
+            "ops": 3,
+            "failures": 112,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 4,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 340,
+            "phase": "random",
+            "op": "sub",
+            "parents": [],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 2,
+            "phase": "random",
+            "op": "b",
+            "parents": [],
+            "tree": [
+              "b"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1603,
+          "uniqueSemantics": 445,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 36,
+          "phase": "enumeration",
+          "op": "sub",
+          "parents": [
+            1,
+            0
+          ],
+          "tree": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "ops": 1,
+          "failures": 192,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 0,
+            "expected": 3,
+            "actual": 15
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 36,
+            "phase": "enumeration",
+            "op": "sub",
+            "parents": [
+              1,
+              0
+            ],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 1228,
+          "phase": "inverse",
+          "op": "add",
+          "parents": [
+            0,
+            204
+          ],
+          "tree": [
+            "add",
+            [
+              "a"
+            ],
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 3,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": {
+            "left": 0,
+            "operator": "add",
+            "matched": 204
+          }
+        },
+        "front": [
+          {
+            "id": 1228,
+            "phase": "inverse",
+            "op": "add",
+            "parents": [
+              0,
+              204
+            ],
+            "tree": [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 3,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": {
+              "left": 0,
+              "operator": "add",
+              "matched": 204
+            }
+          },
+          {
+            "id": 36,
+            "phase": "enumeration",
+            "op": "sub",
+            "parents": [
+              1,
+              0
+            ],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1246,
+          "probes": 820,
+          "probeHits": 18,
+          "duplicates": 584,
+          "uniqueSemantics": 662,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 1229
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 2,
+      "random": {
+        "best": {
+          "id": 93,
+          "phase": "random",
+          "op": "or",
+          "parents": [],
+          "tree": [
+            "or",
+            [
+              "shl1",
+              [
+                "sub",
+                [
+                  "a"
+                ],
+                [
+                  "zero"
+                ]
+              ]
+            ],
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "ops": 4,
+          "failures": 148,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 1,
+            "expected": 4,
+            "actual": 2
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 93,
+            "phase": "random",
+            "op": "or",
+            "parents": [],
+            "tree": [
+              "or",
+              [
+                "shl1",
+                [
+                  "sub",
+                  [
+                    "a"
+                  ],
+                  [
+                    "zero"
+                  ]
+                ]
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 4,
+            "failures": 148,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 4,
+              "actual": 2
+            },
+            "probe": null
+          },
+          {
+            "id": 1056,
+            "phase": "random",
+            "op": "sub",
+            "parents": [],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 5,
+            "phase": "random",
+            "op": "zero",
+            "parents": [],
+            "tree": [
+              "zero"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1611,
+          "uniqueSemantics": 437,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 36,
+          "phase": "enumeration",
+          "op": "sub",
+          "parents": [
+            1,
+            0
+          ],
+          "tree": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "ops": 1,
+          "failures": 192,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 0,
+            "expected": 3,
+            "actual": 15
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 36,
+            "phase": "enumeration",
+            "op": "sub",
+            "parents": [
+              1,
+              0
+            ],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 1228,
+          "phase": "inverse",
+          "op": "add",
+          "parents": [
+            0,
+            204
+          ],
+          "tree": [
+            "add",
+            [
+              "a"
+            ],
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 3,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": {
+            "left": 0,
+            "operator": "add",
+            "matched": 204
+          }
+        },
+        "front": [
+          {
+            "id": 1228,
+            "phase": "inverse",
+            "op": "add",
+            "parents": [
+              0,
+              204
+            ],
+            "tree": [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 3,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": {
+              "left": 0,
+              "operator": "add",
+              "matched": 204
+            }
+          },
+          {
+            "id": 36,
+            "phase": "enumeration",
+            "op": "sub",
+            "parents": [
+              1,
+              0
+            ],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1246,
+          "probes": 820,
+          "probeHits": 18,
+          "duplicates": 584,
+          "uniqueSemantics": 662,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 1229
+        }
+      }
+    },
+    {
+      "task": "affine",
+      "seed": 3,
+      "random": {
+        "best": {
+          "id": 210,
+          "phase": "random",
+          "op": "sub",
+          "parents": [],
+          "tree": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "ops": 1,
+          "failures": 192,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 0,
+            "expected": 3,
+            "actual": 15
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 210,
+            "phase": "random",
+            "op": "sub",
+            "parents": [],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 14,
+            "phase": "random",
+            "op": "zero",
+            "parents": [],
+            "tree": [
+              "zero"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1599,
+          "uniqueSemantics": 449,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 36,
+          "phase": "enumeration",
+          "op": "sub",
+          "parents": [
+            1,
+            0
+          ],
+          "tree": [
+            "sub",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "ops": 1,
+          "failures": 192,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 0,
+            "expected": 3,
+            "actual": 15
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 36,
+            "phase": "enumeration",
+            "op": "sub",
+            "parents": [
+              1,
+              0
+            ],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 1228,
+          "phase": "inverse",
+          "op": "add",
+          "parents": [
+            0,
+            204
+          ],
+          "tree": [
+            "add",
+            [
+              "a"
+            ],
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 3,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": {
+            "left": 0,
+            "operator": "add",
+            "matched": 204
+          }
+        },
+        "front": [
+          {
+            "id": 1228,
+            "phase": "inverse",
+            "op": "add",
+            "parents": [
+              0,
+              204
+            ],
+            "tree": [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 3,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": {
+              "left": 0,
+              "operator": "add",
+              "matched": 204
+            }
+          },
+          {
+            "id": 36,
+            "phase": "enumeration",
+            "op": "sub",
+            "parents": [
+              1,
+              0
+            ],
+            "tree": [
+              "sub",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 192,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 3,
+              "actual": 15
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1246,
+          "probes": 820,
+          "probeHits": 18,
+          "duplicates": 584,
+          "uniqueSemantics": 662,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 1229
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 0,
+      "random": {
+        "best": {
+          "id": 956,
+          "phase": "random",
+          "op": "shr1",
+          "parents": [],
+          "tree": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "ops": 2,
+          "failures": 120,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 15,
+            "expected": 8,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 956,
+            "phase": "random",
+            "op": "shr1",
+            "parents": [],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 141,
+            "phase": "random",
+            "op": "and",
+            "parents": [],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 1,
+            "phase": "random",
+            "op": "b",
+            "parents": [],
+            "tree": [
+              "b"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 0,
+              "actual": 1
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1583,
+          "uniqueSemantics": 465,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 101,
+          "phase": "enumeration",
+          "op": "shr1",
+          "parents": [
+            21
+          ],
+          "tree": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "ops": 2,
+          "failures": 120,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 15,
+            "expected": 8,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 101,
+            "phase": "enumeration",
+            "op": "shr1",
+            "parents": [
+              21
+            ],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 23,
+            "phase": "enumeration",
+            "op": "and",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 1273,
+          "phase": "inverse",
+          "op": "add",
+          "parents": [
+            23,
+            113
+          ],
+          "tree": [
+            "add",
+            [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 4,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": {
+            "left": 23,
+            "operator": "add",
+            "matched": 113
+          }
+        },
+        "front": [
+          {
+            "id": 1273,
+            "phase": "inverse",
+            "op": "add",
+            "parents": [
+              23,
+              113
+            ],
+            "tree": [
+              "add",
+              [
+                "and",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "xor",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 4,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": {
+              "left": 23,
+              "operator": "add",
+              "matched": 113
+            }
+          },
+          {
+            "id": 101,
+            "phase": "enumeration",
+            "op": "shr1",
+            "parents": [
+              21
+            ],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 23,
+            "phase": "enumeration",
+            "op": "and",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1230,
+          "probes": 820,
+          "probeHits": 2,
+          "duplicates": 568,
+          "uniqueSemantics": 662,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 1274
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 1,
+      "random": {
+        "best": {
+          "id": 924,
+          "phase": "random",
+          "op": "shr1",
+          "parents": [],
+          "tree": [
+            "shr1",
+            [
+              "or",
+              [
+                "one"
+              ],
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 3,
+          "failures": 120,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 15,
+            "expected": 8,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 924,
+            "phase": "random",
+            "op": "shr1",
+            "parents": [],
+            "tree": [
+              "shr1",
+              [
+                "or",
+                [
+                  "one"
+                ],
+                [
+                  "add",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 3,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 1399,
+            "phase": "random",
+            "op": "shr1",
+            "parents": [],
+            "tree": [
+              "shr1",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 175,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 24,
+            "phase": "random",
+            "op": "and",
+            "parents": [],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 2,
+            "phase": "random",
+            "op": "b",
+            "parents": [],
+            "tree": [
+              "b"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 0,
+              "actual": 1
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1603,
+          "uniqueSemantics": 445,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 101,
+          "phase": "enumeration",
+          "op": "shr1",
+          "parents": [
+            21
+          ],
+          "tree": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "ops": 2,
+          "failures": 120,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 15,
+            "expected": 8,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 101,
+            "phase": "enumeration",
+            "op": "shr1",
+            "parents": [
+              21
+            ],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 23,
+            "phase": "enumeration",
+            "op": "and",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 1273,
+          "phase": "inverse",
+          "op": "add",
+          "parents": [
+            23,
+            113
+          ],
+          "tree": [
+            "add",
+            [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 4,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": {
+            "left": 23,
+            "operator": "add",
+            "matched": 113
+          }
+        },
+        "front": [
+          {
+            "id": 1273,
+            "phase": "inverse",
+            "op": "add",
+            "parents": [
+              23,
+              113
+            ],
+            "tree": [
+              "add",
+              [
+                "and",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "xor",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 4,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": {
+              "left": 23,
+              "operator": "add",
+              "matched": 113
+            }
+          },
+          {
+            "id": 101,
+            "phase": "enumeration",
+            "op": "shr1",
+            "parents": [
+              21
+            ],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 23,
+            "phase": "enumeration",
+            "op": "and",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1230,
+          "probes": 820,
+          "probeHits": 2,
+          "duplicates": 568,
+          "uniqueSemantics": 662,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 1274
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 2,
+      "random": {
+        "best": {
+          "id": 471,
+          "phase": "random",
+          "op": "shr1",
+          "parents": [],
+          "tree": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "ops": 2,
+          "failures": 120,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 15,
+            "expected": 8,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 471,
+            "phase": "random",
+            "op": "shr1",
+            "parents": [],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 49,
+            "phase": "random",
+            "op": "and",
+            "parents": [],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 6,
+            "phase": "random",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1611,
+          "uniqueSemantics": 437,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 101,
+          "phase": "enumeration",
+          "op": "shr1",
+          "parents": [
+            21
+          ],
+          "tree": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "ops": 2,
+          "failures": 120,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 15,
+            "expected": 8,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 101,
+            "phase": "enumeration",
+            "op": "shr1",
+            "parents": [
+              21
+            ],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 23,
+            "phase": "enumeration",
+            "op": "and",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 1273,
+          "phase": "inverse",
+          "op": "add",
+          "parents": [
+            23,
+            113
+          ],
+          "tree": [
+            "add",
+            [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 4,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": {
+            "left": 23,
+            "operator": "add",
+            "matched": 113
+          }
+        },
+        "front": [
+          {
+            "id": 1273,
+            "phase": "inverse",
+            "op": "add",
+            "parents": [
+              23,
+              113
+            ],
+            "tree": [
+              "add",
+              [
+                "and",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "xor",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 4,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": {
+              "left": 23,
+              "operator": "add",
+              "matched": 113
+            }
+          },
+          {
+            "id": 101,
+            "phase": "enumeration",
+            "op": "shr1",
+            "parents": [
+              21
+            ],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 23,
+            "phase": "enumeration",
+            "op": "and",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1230,
+          "probes": 820,
+          "probeHits": 2,
+          "duplicates": 568,
+          "uniqueSemantics": 662,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 1274
+        }
+      }
+    },
+    {
+      "task": "average",
+      "seed": 3,
+      "random": {
+        "best": {
+          "id": 126,
+          "phase": "random",
+          "op": "shr1",
+          "parents": [],
+          "tree": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "ops": 2,
+          "failures": 120,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 15,
+            "expected": 8,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 126,
+            "phase": "random",
+            "op": "shr1",
+            "parents": [],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 783,
+            "phase": "random",
+            "op": "and",
+            "parents": [],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 18,
+            "phase": "random",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1599,
+          "uniqueSemantics": 449,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 101,
+          "phase": "enumeration",
+          "op": "shr1",
+          "parents": [
+            21
+          ],
+          "tree": [
+            "shr1",
+            [
+              "add",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          ],
+          "ops": 2,
+          "failures": 120,
+          "firstCounterexample": {
+            "a": 1,
+            "b": 15,
+            "expected": 8,
+            "actual": 0
+          },
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 101,
+            "phase": "enumeration",
+            "op": "shr1",
+            "parents": [
+              21
+            ],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 23,
+            "phase": "enumeration",
+            "op": "and",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": null
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 1273,
+          "phase": "inverse",
+          "op": "add",
+          "parents": [
+            23,
+            113
+          ],
+          "tree": [
+            "add",
+            [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            [
+              "shr1",
+              [
+                "xor",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ]
+          ],
+          "ops": 4,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": {
+            "left": 23,
+            "operator": "add",
+            "matched": 113
+          }
+        },
+        "front": [
+          {
+            "id": 1273,
+            "phase": "inverse",
+            "op": "add",
+            "parents": [
+              23,
+              113
+            ],
+            "tree": [
+              "add",
+              [
+                "and",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ],
+              [
+                "shr1",
+                [
+                  "xor",
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ]
+                ]
+              ]
+            ],
+            "ops": 4,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": {
+              "left": 23,
+              "operator": "add",
+              "matched": 113
+            }
+          },
+          {
+            "id": 101,
+            "phase": "enumeration",
+            "op": "shr1",
+            "parents": [
+              21
+            ],
+            "tree": [
+              "shr1",
+              [
+                "add",
+                [
+                  "a"
+                ],
+                [
+                  "b"
+                ]
+              ]
+            ],
+            "ops": 2,
+            "failures": 120,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 15,
+              "expected": 8,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 23,
+            "phase": "enumeration",
+            "op": "and",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "and",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 224,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 225,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 2,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1230,
+          "probes": 820,
+          "probeHits": 2,
+          "duplicates": 568,
+          "uniqueSemantics": 662,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 1274
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 0,
+      "random": {
+        "best": {
+          "id": 181,
+          "phase": "random",
+          "op": "xor",
+          "parents": [],
+          "tree": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 181,
+            "phase": "random",
+            "op": "xor",
+            "parents": [],
+            "tree": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 1,
+            "phase": "random",
+            "op": "b",
+            "parents": [],
+            "tree": [
+              "b"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1583,
+          "uniqueSemantics": 465,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": 157
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 25,
+          "phase": "enumeration",
+          "op": "xor",
+          "parents": [
+            0,
+            1
+          ],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 25,
+            "phase": "enumeration",
+            "op": "xor",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": 26
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 25,
+          "phase": "enumeration",
+          "op": "xor",
+          "parents": [
+            0,
+            1
+          ],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 25,
+            "phase": "enumeration",
+            "op": "xor",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1265,
+          "probes": 820,
+          "probeHits": 37,
+          "duplicates": 604,
+          "uniqueSemantics": 661,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 26
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 1,
+      "random": {
+        "best": {
+          "id": 715,
+          "phase": "random",
+          "op": "xor",
+          "parents": [],
+          "tree": [
+            "xor",
+            [
+              "b"
+            ],
+            [
+              "a"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 715,
+            "phase": "random",
+            "op": "xor",
+            "parents": [],
+            "tree": [
+              "xor",
+              [
+                "b"
+              ],
+              [
+                "a"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 2,
+            "phase": "random",
+            "op": "b",
+            "parents": [],
+            "tree": [
+              "b"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 1,
+              "b": 0,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1603,
+          "uniqueSemantics": 445,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": 23
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 25,
+          "phase": "enumeration",
+          "op": "xor",
+          "parents": [
+            0,
+            1
+          ],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 25,
+            "phase": "enumeration",
+            "op": "xor",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": 26
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 25,
+          "phase": "enumeration",
+          "op": "xor",
+          "parents": [
+            0,
+            1
+          ],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 25,
+            "phase": "enumeration",
+            "op": "xor",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1265,
+          "probes": 820,
+          "probeHits": 37,
+          "duplicates": 604,
+          "uniqueSemantics": 661,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 26
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 2,
+      "random": {
+        "best": {
+          "id": 1256,
+          "phase": "random",
+          "op": "xor",
+          "parents": [],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 1256,
+            "phase": "random",
+            "op": "xor",
+            "parents": [],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 5,
+            "phase": "random",
+            "op": "zero",
+            "parents": [],
+            "tree": [
+              "zero"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1611,
+          "uniqueSemantics": 437,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": 160
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 25,
+          "phase": "enumeration",
+          "op": "xor",
+          "parents": [
+            0,
+            1
+          ],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 25,
+            "phase": "enumeration",
+            "op": "xor",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": 26
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 25,
+          "phase": "enumeration",
+          "op": "xor",
+          "parents": [
+            0,
+            1
+          ],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 25,
+            "phase": "enumeration",
+            "op": "xor",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1265,
+          "probes": 820,
+          "probeHits": 37,
+          "duplicates": 604,
+          "uniqueSemantics": 661,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 26
+        }
+      }
+    },
+    {
+      "task": "xor",
+      "seed": 3,
+      "random": {
+        "best": {
+          "id": 558,
+          "phase": "random",
+          "op": "xor",
+          "parents": [],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 558,
+            "phase": "random",
+            "op": "xor",
+            "parents": [],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 14,
+            "phase": "random",
+            "op": "zero",
+            "parents": [],
+            "tree": [
+              "zero"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 1599,
+          "uniqueSemantics": 449,
+          "enumUnits": 0,
+          "completedEnumeration": false,
+          "firstSolvedAt": 321
+        }
+      },
+      "enumeration": {
+        "best": {
+          "id": 25,
+          "phase": "enumeration",
+          "op": "xor",
+          "parents": [
+            0,
+            1
+          ],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 25,
+            "phase": "enumeration",
+            "op": "xor",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 2048,
+          "probes": 0,
+          "probeHits": 0,
+          "duplicates": 753,
+          "uniqueSemantics": 1295,
+          "enumUnits": 2048,
+          "completedEnumeration": false,
+          "firstSolvedAt": 26
+        }
+      },
+      "hybrid": {
+        "best": {
+          "id": 25,
+          "phase": "enumeration",
+          "op": "xor",
+          "parents": [
+            0,
+            1
+          ],
+          "tree": [
+            "xor",
+            [
+              "a"
+            ],
+            [
+              "b"
+            ]
+          ],
+          "ops": 1,
+          "failures": 0,
+          "firstCounterexample": null,
+          "probe": null
+        },
+        "front": [
+          {
+            "id": 25,
+            "phase": "enumeration",
+            "op": "xor",
+            "parents": [
+              0,
+              1
+            ],
+            "tree": [
+              "xor",
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ],
+            "ops": 1,
+            "failures": 0,
+            "firstCounterexample": null,
+            "probe": null
+          },
+          {
+            "id": 0,
+            "phase": "enumeration",
+            "op": "a",
+            "parents": [],
+            "tree": [
+              "a"
+            ],
+            "ops": 0,
+            "failures": 240,
+            "firstCounterexample": {
+              "a": 0,
+              "b": 1,
+              "expected": 1,
+              "actual": 0
+            },
+            "probe": null
+          }
+        ],
+        "stats": {
+          "workUnits": 2048,
+          "evaluations": 1265,
+          "probes": 820,
+          "probeHits": 37,
+          "duplicates": 604,
+          "uniqueSemantics": 661,
+          "enumUnits": 1228,
+          "completedEnumeration": false,
+          "firstSolvedAt": 26
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "task": "affine",
+      "random": {
+        "solved": 0,
+        "bestFailures": 112,
+        "bestOps": null,
+        "firstSolvedAt": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "meanUnique": 449
+      },
+      "enumeration": {
+        "solved": 0,
+        "bestFailures": 192,
+        "bestOps": null,
+        "firstSolvedAt": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "meanUnique": 1295
+      },
+      "hybrid": {
+        "solved": 4,
+        "bestFailures": 0,
+        "bestOps": 3,
+        "firstSolvedAt": [
+          1229,
+          1229,
+          1229,
+          1229
+        ],
+        "meanUnique": 662
+      }
+    },
+    {
+      "task": "average",
+      "random": {
+        "solved": 0,
+        "bestFailures": 120,
+        "bestOps": null,
+        "firstSolvedAt": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "meanUnique": 449
+      },
+      "enumeration": {
+        "solved": 0,
+        "bestFailures": 120,
+        "bestOps": null,
+        "firstSolvedAt": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "meanUnique": 1295
+      },
+      "hybrid": {
+        "solved": 4,
+        "bestFailures": 0,
+        "bestOps": 4,
+        "firstSolvedAt": [
+          1274,
+          1274,
+          1274,
+          1274
+        ],
+        "meanUnique": 662
+      }
+    },
+    {
+      "task": "xor",
+      "random": {
+        "solved": 4,
+        "bestFailures": 0,
+        "bestOps": 1,
+        "firstSolvedAt": [
+          157,
+          23,
+          160,
+          321
+        ],
+        "meanUnique": 449
+      },
+      "enumeration": {
+        "solved": 4,
+        "bestFailures": 0,
+        "bestOps": 1,
+        "firstSolvedAt": [
+          26,
+          26,
+          26,
+          26
+        ],
+        "meanUnique": 1295
+      },
+      "hybrid": {
+        "solved": 4,
+        "bestFailures": 0,
+        "bestOps": 1,
+        "firstSolvedAt": [
+          26,
+          26,
+          26,
+          26
+        ],
+        "meanUnique": 661
+      }
+    }
+  ]
+}

@@ -80,7 +80,12 @@ function createVocabularyController(root,{otherActive=()=>false,runner=runStage}
      if(c.summary.completed!==n+1)throw Error("stage progress invariant");
     }
     c.phase=c.summary.state==="complete"?"complete":"paused";
-   }catch(e){c.phase="failed";c.error=String(e?.message??e).slice(0,500);}
+   }catch(e){
+    // If the worker published a stage but failed before returning, recover the committed prefix.
+    // A surviving stale lock remains a manual-recovery condition; never remove it here.
+    try{c.summary=runVocabularyCurriculum(c.raw,c.dir,{maxStages:0});}catch{}
+    c.phase=c.summary.state==="complete"?"complete":"failed";c.error=String(e?.message??e).slice(0,500);
+   }
    finally{active=null;c.pause=false;}
   })();
   return snapshot(c);

@@ -2,7 +2,7 @@
 
 ## 2.0.0-rc.2
 - Live vocabulary curriculum laboratory, worker-backed stage control, shared execution lease, restart recovery, candidate inspection, module dependency view, raw library/report downloads and standalone verified module exports.
-- Native API and real Chromium workflow qualification added.
+- Native API and real Chromium workflow qualification added, with exhaustive portable-module replay at all three widths and structured-data export tests.
 
 ## 2.0.0-rc.1
 - Typed finite computational language (123 primitives, eleven types), bounded lexical memory, repeat/map/fold control.

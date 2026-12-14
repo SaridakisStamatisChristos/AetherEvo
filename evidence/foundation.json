@@ -1,0 +1,138 @@
+{
+  "environment": "JavaScript execution environment; same function definitions as generated module",
+  "checks": 45839,
+  "results": [
+    {
+      "seed": 0,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    },
+    {
+      "seed": 1,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    },
+    {
+      "seed": 2,
+      "evolution": {
+        "failures": 0,
+        "comparators": 6
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 5
+      }
+    },
+    {
+      "seed": 3,
+      "evolution": {
+        "failures": 0,
+        "comparators": 6
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    },
+    {
+      "seed": 4,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    },
+    {
+      "seed": 5,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    },
+    {
+      "seed": 6,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    },
+    {
+      "seed": 7,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 7
+      }
+    },
+    {
+      "seed": 8,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 7
+      }
+    },
+    {
+      "seed": 9,
+      "evolution": {
+        "failures": 0,
+        "comparators": 6
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    },
+    {
+      "seed": 10,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    },
+    {
+      "seed": 11,
+      "evolution": {
+        "failures": 0,
+        "comparators": 5
+      },
+      "random": {
+        "failures": 0,
+        "comparators": 6
+      }
+    }
+  ]
+}

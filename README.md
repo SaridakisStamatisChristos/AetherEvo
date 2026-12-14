@@ -1,5 +1,31 @@
 # AetherEvo
 
-Autonomous evolutionary algorithm discovery laboratory. The historical Recursive Amplification Engine motivates a shift from heuristic component scores to executable candidates and measured correctness.
+An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-Research direction: bounded program representations, reproducible evolutionary search, independent verification, fair baselines, and immutable experiment evidence.
+## Foundation v0.1 (research)
+
+The first domain is fixed-width ascending sorting networks (2–10 wires). A genome is a bounded sequence of compare-exchange operations; a candidate executes on finite numeric inputs. The evaluator exhaustively checks every binary input. The zero-one principle for comparator networks makes this an exact sorting correctness criterion, not a sampled fitness proxy. This does not establish optimal network size. The secondary objective is comparator count, not measured wall-clock speed.
+
+The deterministic steady-state search uses tournament selection, insertion/deletion/replacement mutation, one-point recombination and elitism. Selection is lexicographic: fewer failed inputs first, then fewer comparators, then deterministic creation order. The random-search baseline shares initialization, genome bounds, evaluator and evaluation budget. The adjacent-comparator reference is a separate known-correct baseline. All candidates, including duplicates and failures, are retained in the report. Duplicates count against the budget.
+
+## Run
+
+Requires Node.js 22+; no dependencies, accounts or network access after obtaining the source.
+
+```sh
+npm test
+node src/cli.mjs 4 1 512 experiment.json
+```
+
+The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.
+
+## Roadmap
+
+A. Typed executable genomes and exact evaluation.
+B. Generalized evolution, diversity, quality-diversity and adaptive operators.
+C. Additional domains (arithmetic programs, graph algorithms, numerical and control algorithms).
+D. Independent verification, adversarial workloads, statistical comparisons, and performance profiling.
+E. Persistent lineage storage, restartable campaigns, bounded parallel execution.
+F. Scientific UI, SDK, visualization and cross-platform release qualification.
+
+The current foundation is a deliberately narrow experimental system, not a general algorithm inventor. No claim of novel algorithms or state-of-the-art performance is made. See docs/FOUNDATION.md and evidence/foundation.json.

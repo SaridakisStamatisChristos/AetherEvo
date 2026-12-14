@@ -3,11 +3,12 @@ function nativeWordSource(tree,w,language="c",arity=2){
  width(w);inspectWord(tree,arity);
  if(!["c","cpp","rust"].includes(language))throw TypeError("language");
  const rust=language==="rust",mask=((1n<<BigInt(w))-1n).toString(),suffix=rust?"u64":"ULL";
- let n=0;const lines=[];
+ let n=0;const lines=[],memo=new Map();
  function emit(t){
   const [op,a,b]=t;
   if(op==="arg")return "a"+a;
   if(op==="const")return "("+a+suffix+" & MASK)";
+  const key=JSON.stringify(t);if(memo.has(key))return memo.get(key);
   const x=emit(a),y=b?emit(b):null,id="v"+n++;
   const binary={and:"&",or:"|",xor:"^"};
   let e;
@@ -20,7 +21,7 @@ function nativeWordSource(tree,w,language="c",arity=2){
    e=rust?"if "+test+" { "+fallback+" } else { "+v+" }":"("+test+" ? "+fallback+" : "+v+")";
   }else throw TypeError("operator");
   lines.push(rust?"    let "+id+": u64 = ("+e+") & MASK;":"    const uint64_t "+id+" = ("+e+") & MASK;");
-  return id;
+  memo.set(key,id);return id;
  }
  const result=emit(tree);
  const args=Array.from({length:arity},(_,i)=>(rust?"a"+i+": u64":"uint64_t a"+i)).join(", ");

@@ -1,0 +1,9 @@
+{
+  "seed": 17,
+  "rounds": 8,
+  "budget": 4096,
+  "maxSurface": 3,
+  "maxExpanded": 24,
+  "proofBudget": 32,
+  "nodeLimit": 100000
+}

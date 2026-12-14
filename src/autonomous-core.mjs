@@ -90,7 +90,7 @@ function updateKnowledge(library,run,objective,config){
  // Compare exact semantics only when a small signature screen matches. Retain all historical entries in round records.
  const samples=[[0n,0n],[1n,3n],[255n,15n],[123n,77n]];
  const sig=t=>samples.map(a=>String(wordEval(t,8,a))).join(",");
- const equivalent=library.find(m=>sig(m.body)===sig(body)&&proveWidths(body,m.body,config).every(p=>p.status==="proved")&&proveWidths(body,m.body,config).length===4);
+ const equivalent=library.find(m=>{if(sig(m.body)!==sig(body))return false;const p=proveWidths(body,m.body,config);return p.length===4&&p.every(x=>x.status==="proved");});
  if(equivalent&&equivalent.cost<=b.expandedCost)return {library,decision:{action:"equivalent-retained",id:equivalent.id,proofs}};
  const m={id:"m"+objective.index,body,cost:b.expandedCost,source:objective.id,dependencies:b.dependencies,proofs};
  // Keep immutable IDs for lineage, replacement only affects the active vocabulary.

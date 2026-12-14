@@ -1,19 +1,20 @@
 {
   "name": "aetherevo",
-  "version": "3.0.0-rc.1",
+  "version": "4.0.0-rc.1",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "test": "node test/foundation.mjs && node test/register.mjs && node test/expression.mjs && node test/compositional.mjs && node test/knowledge.mjs && node test/campaign.mjs && node test/adaptive.mjs && node test/catalog.mjs && node test/workstation.mjs && node test/lab.mjs && node test/feedback.mjs && node test/release.mjs && node test/vocabulary-core.mjs && node test/vocabulary.mjs && node test/curriculum.mjs && node test/vocabulary-structures.mjs && node test/vocabulary-lab.mjs && node test/wide-word.mjs && node test/invention.mjs && node test/word-dag.mjs",
+    "test": "node test/foundation.mjs && node test/register.mjs && node test/expression.mjs && node test/compositional.mjs && node test/knowledge.mjs && node test/campaign.mjs && node test/adaptive.mjs && node test/catalog.mjs && node test/workstation.mjs && node test/lab.mjs && node test/feedback.mjs && node test/release.mjs && node test/vocabulary-core.mjs && node test/vocabulary.mjs && node test/curriculum.mjs && node test/vocabulary-structures.mjs && node test/vocabulary-lab.mjs && node test/wide-word.mjs && node test/invention.mjs && node test/word-dag.mjs && node test/autonomous.mjs",
     "lab": "node src/lab-cli.mjs",
     "test:browser": "node test/browser.mjs",
     "vocabulary": "node src/vocabulary-cli.mjs",
     "curriculum": "node src/curriculum-cli.mjs",
     "test:native": "node test/native-word.mjs",
-    "invention": "node src/invention-cli.mjs"
+    "invention": "node src/invention-cli.mjs",
+    "autonomous": "node src/autonomous-cli.mjs"
   },
   "description": "Local evolutionary and compositional algorithm discovery laboratory",
   "exports": {

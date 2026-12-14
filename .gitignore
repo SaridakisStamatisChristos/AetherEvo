@@ -29,3 +29,9 @@ vocabulary-output/
 ci-vocabulary/
 curriculum-output/
 ci-curriculum/
+
+cycle-output/
+cycle-native/
+ci-cycle/
+ci-cycle-native/
+ci-cycle-study.json

@@ -2,7 +2,7 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## Foundation v0.3 (research)
+## Foundation v0.4 (research)
 
 The first domain is fixed-width ascending sorting networks (2–10 wires). A genome is a bounded sequence of compare-exchange operations; a candidate executes on finite numeric inputs. The evaluator exhaustively checks every binary input. The zero-one principle for comparator networks makes this an exact sorting correctness criterion, not a sampled fitness proxy. This does not establish optimal network size. The secondary objective is comparator count, not measured wall-clock speed.
 
@@ -11,6 +11,8 @@ The deterministic steady-state search uses tournament selection, insertion/delet
 The generic evolution kernel now serves both sorting networks and a bounded register-machine domain. Register programs synthesize unsigned affine arithmetic, overflow-safe integer averages and XOR, using eight primitive instructions and exhaustive input-pair verification. See [register contract](docs/REGISTER.md) and [experiment evidence](evidence/register.json).
 
 Expression-tree synthesis adds bounded executable ASTs, semantic deduplication, adaptive mutation and immigration, sampled-case tournaments, bit-error guidance, and exact Pareto reporting. Three matched-budget strategies are compared on the same representation. See [expression contract](docs/EXPRESSION.md) and [evidence](evidence/expression.json).
+
+Compositional synthesis adds target-independent cost-layer enumeration, exact semantic fragment reuse, inverse root composition and Pareto-guided breeding. Failed probes count against the declared work-unit budget. See [compositional contract](docs/COMPOSITIONAL.md) and [evidence](evidence/compositional.json).
 
 ## Run
 
@@ -21,6 +23,7 @@ npm test
 node src/cli.mjs 4 1 512 experiment.json
 node src/register-cli.mjs affine 4 1 1024 register-experiment.json
 node src/expression-cli.mjs affine 4 1 1024 expression-experiment.json
+node src/compositional-cli.mjs average 4 1 2048 composition-experiment.json
 ```
 
 The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.

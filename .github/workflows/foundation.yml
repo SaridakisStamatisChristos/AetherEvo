@@ -20,3 +20,4 @@ jobs:
       - run: node src/cli.mjs 4 1 512 ci-experiment.json
       - run: node src/register-cli.mjs affine 4 1 1024 ci-register.json
       - run: node src/expression-cli.mjs average 4 1 1024 ci-expression.json
+      - run: node src/compositional-cli.mjs average 4 1 2048 ci-composition.json

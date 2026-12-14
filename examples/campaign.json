@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "foundation-campaign",
+  "limits": {
+    "workUnits": 4096,
+    "caseSlots": 1000000
+  },
+  "jobs": [
+    {
+      "id": "sort-4",
+      "domain": "sorting",
+      "config": {
+        "width": 4,
+        "budget": 512,
+        "seed": 1
+      }
+    },
+    {
+      "id": "register-xor",
+      "domain": "register",
+      "config": {
+        "task": "xor",
+        "budget": 256
+      }
+    },
+    {
+      "id": "expression-affine",
+      "domain": "expression",
+      "config": {
+        "task": "affine",
+        "budget": 1024,
+        "seed": 1
+      }
+    },
+    {
+      "id": "compose-average",
+      "domain": "composition",
+      "config": {
+        "task": "average",
+        "budget": 2048
+      }
+    },
+    {
+      "id": "graph-reach",
+      "domain": "graph",
+      "config": {
+        "budget": 256,
+        "maxOps": 2
+      }
+    }
+  ]
+}

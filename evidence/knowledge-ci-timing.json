@@ -1,0 +1,25 @@
+{
+  "commit": "e2d573514b14a1ab0d3ac1210205dbf85474967d",
+  "run": 49400503347,
+  "units": "milliseconds",
+  "repeats": 3,
+  "ubuntu": {
+    "job": 152048702191,
+    "buildMs": 10.11447,
+    "loadMs": 2.891448,
+    "coldMs": 174.262718,
+    "warmMs": 157.293874,
+    "warmWithLoadMs": 160.102461,
+    "warmAllInMs": 169.843249
+  },
+  "windows": {
+    "job": 152048702863,
+    "buildMs": 8.6203,
+    "loadMs": 2.5249,
+    "coldMs": 166.1341,
+    "warmMs": 159.3464,
+    "warmWithLoadMs": 163.3824,
+    "warmAllInMs": 172.8129
+  },
+  "interpretation": "small smoke timing; no universal speedup; medians of aggregate trials, not necessarily sums of component medians"
+}

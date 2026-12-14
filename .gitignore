@@ -15,3 +15,5 @@ ci-transfer.json
 ci-graph.json
 knowledge-benchmark.json
 ci-knowledge-benchmark.json
+campaign-output/
+ci-campaign/

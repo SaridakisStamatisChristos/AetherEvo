@@ -1,0 +1,100 @@
+{
+  "environment": "JavaScript execution environment",
+  "pureAssertions": 18,
+  "examplePlan": {
+    "schema": 1,
+    "engine": "aetherevo-campaign-v1",
+    "name": "foundation-campaign",
+    "limits": {
+      "workUnits": 4096,
+      "caseSlots": 1000000
+    },
+    "reserved": {
+      "workUnits": 4096,
+      "caseSlots": 991232
+    },
+    "jobs": [
+      {
+        "id": "sort-4",
+        "domain": "sorting",
+        "config": {
+          "width": 4,
+          "seed": 1,
+          "budget": 512,
+          "population": 16,
+          "maxLength": 12,
+          "strategy": "evolution"
+        },
+        "reservation": {
+          "workUnits": 512,
+          "caseSlots": 8192
+        }
+      },
+      {
+        "id": "register-xor",
+        "domain": "register",
+        "config": {
+          "task": "xor",
+          "bits": 4,
+          "seed": 1,
+          "budget": 256,
+          "population": 32,
+          "maxLength": 8,
+          "strategy": "evolution"
+        },
+        "reservation": {
+          "workUnits": 256,
+          "caseSlots": 65536
+        }
+      },
+      {
+        "id": "expression-affine",
+        "domain": "expression",
+        "config": {
+          "task": "affine",
+          "bits": 4,
+          "seed": 1,
+          "budget": 1024,
+          "population": 32,
+          "maxDepth": 4,
+          "maxNodes": 31,
+          "strategy": "elitist"
+        },
+        "reservation": {
+          "workUnits": 1024,
+          "caseSlots": 262144
+        }
+      },
+      {
+        "id": "compose-average",
+        "domain": "composition",
+        "config": {
+          "task": "average",
+          "bits": 4,
+          "seed": 1,
+          "budget": 2048,
+          "maxOps": 4,
+          "strategy": "hybrid"
+        },
+        "reservation": {
+          "workUnits": 2048,
+          "caseSlots": 524288
+        }
+      },
+      {
+        "id": "graph-reach",
+        "domain": "graph",
+        "config": {
+          "n": 3,
+          "budget": 256,
+          "maxOps": 2
+        },
+        "reservation": {
+          "workUnits": 256,
+          "caseSlots": 131072
+        }
+      }
+    ]
+  },
+  "nativeQualification": "see cross-platform CI; worker and filesystem execution not performed in this environment"
+}

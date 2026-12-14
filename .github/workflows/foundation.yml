@@ -25,3 +25,5 @@ jobs:
       - run: node src/knowledge-cli.mjs transfer ci-library.json average 5 2048 ci-transfer.json
       - run: node src/graph-cli.mjs ci-graph.json
       - run: node src/benchmark-knowledge.mjs ci-knowledge-benchmark.json 3
+      - run: node src/campaign-cli.mjs examples/campaign.json ci-campaign 2 2
+      - run: node src/campaign-cli.mjs examples/campaign.json ci-campaign 3

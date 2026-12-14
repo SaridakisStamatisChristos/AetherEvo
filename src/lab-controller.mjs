@@ -7,7 +7,7 @@ import {runCampaign} from "./campaign.mjs";
 import {controlOptions,publicPlan,checkServicePlan,controlState} from "./lab-model.mjs";
 const MAX_CAMPAIGNS=64;
 function labError(status,message){const error=Error(message);error.status=status;return error;}
-function createController(root,{runner=runCampaign}={}){
+function createController(root,{runner=runCampaign,otherActive=()=>false}={}){
   mkdirSync(root,{recursive:true});root=realpathSync(resolve(root));
   const unlock=acquireCoordinator(root),campaigns=new Map(),unreadable=[];
   let active=null,closing=false;
@@ -54,7 +54,7 @@ function createController(root,{runner=runCampaign}={}){
     if(closing)throw labError(503,"service closing");
     const c=get(id);let options;try{options=controlOptions(raw);}catch(e){throw labError(400,e.message);}
     if(c.phase==="complete")return snapshot(c);
-    if(active)throw labError(409,"another campaign is active");
+    if(active||otherActive())throw labError(409,"another campaign is active");
     c.options=options;c.phase="running";c.error=null;c.pauseRequested=false;active=id;
     const started=performance.now();
     c.promise=(async()=>{

@@ -1,0 +1,4489 @@
+{
+  "schema": 1,
+  "config": {
+    "bitsList": [
+      2,
+      3,
+      4
+    ],
+    "budget": 12000,
+    "maxWork": 100000000
+  },
+  "rows": [
+    {
+      "bits": 2,
+      "task": "gray",
+      "fixed": {
+        "stats": {
+          "workUnits": 210,
+          "evaluations": 210,
+          "caseEvaluations": 840,
+          "expandedWork": 2212,
+          "duplicates": 163,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 209,
+          "context": "root",
+          "tree": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            34
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 2,
+          "surface": 2,
+          "dependencies": [],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 210,
+          "evaluations": 210,
+          "caseEvaluations": 840,
+          "expandedWork": 2212,
+          "duplicates": 163,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 209,
+          "context": "root",
+          "tree": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            34
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 2,
+          "surface": 2,
+          "dependencies": [],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m0"
+    },
+    {
+      "bits": 2,
+      "task": "gray-next",
+      "fixed": {
+        "stats": {
+          "workUnits": 3258,
+          "evaluations": 3258,
+          "caseEvaluations": 13032,
+          "expandedWork": 49616,
+          "duplicates": 2693,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 3257,
+          "context": "root",
+          "tree": [
+            "add",
+            [
+              "arg",
+              0
+            ],
+            [
+              "add",
+              [
+                "arg",
+                0
+              ],
+              [
+                "add",
+                [
+                  "const",
+                  "u",
+                  1
+                ],
+                [
+                  "shr1",
+                  [
+                    "arg",
+                    0
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            560
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 4,
+          "surface": 4,
+          "dependencies": [],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 597,
+          "evaluations": 597,
+          "caseEvaluations": 2388,
+          "expandedWork": 7196,
+          "duplicates": 449,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 596,
+          "context": "root",
+          "tree": [
+            "call",
+            "m0",
+            [
+              "add",
+              [
+                "arg",
+                0
+              ],
+              [
+                "const",
+                "u",
+                1
+              ]
+            ]
+          ],
+          "parents": [
+            9
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 4,
+          "surface": 2,
+          "dependencies": [
+            "m0"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m1"
+    },
+    {
+      "bits": 2,
+      "task": "gray-vector",
+      "fixed": {
+        "stats": {
+          "workUnits": 12000,
+          "evaluations": 12000,
+          "caseEvaluations": 85008,
+          "expandedWork": 398156,
+          "duplicates": 11157,
+          "rejected": 0,
+          "stop": "candidate-budget",
+          "solved": false
+        },
+        "best": {
+          "id": 630,
+          "context": "root",
+          "tree": [
+            "map",
+            [
+              "arg",
+              0
+            ],
+            [
+              "add",
+              [
+                "arg",
+                1
+              ],
+              [
+                "const",
+                "u",
+                1
+              ]
+            ]
+          ],
+          "parents": [
+            7,
+            16
+          ],
+          "status": "evaluated",
+          "type": "vec",
+          "cost": 5,
+          "surface": 2,
+          "dependencies": [],
+          "failures": 12,
+          "firstCounterexample": {
+            "input": [
+              [
+                1,
+                0
+              ]
+            ],
+            "expected": [
+              3,
+              1
+            ],
+            "actual": [
+              2,
+              1
+            ]
+          }
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 115,
+          "evaluations": 115,
+          "caseEvaluations": 1036,
+          "expandedWork": 2516,
+          "duplicates": 77,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 114,
+          "context": "root",
+          "tree": [
+            "map-call",
+            "m1",
+            [
+              "arg",
+              0
+            ]
+          ],
+          "parents": [
+            7
+          ],
+          "status": "evaluated",
+          "type": "vec",
+          "cost": 13,
+          "surface": 1,
+          "dependencies": [
+            "m1"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m2"
+    },
+    {
+      "bits": 2,
+      "task": "gray-vector-sum",
+      "fixed": {
+        "stats": {
+          "workUnits": 12000,
+          "evaluations": 12000,
+          "caseEvaluations": 85008,
+          "expandedWork": 398156,
+          "duplicates": 11157,
+          "rejected": 0,
+          "stop": "candidate-budget",
+          "solved": false
+        },
+        "best": {
+          "id": 2710,
+          "context": "root",
+          "tree": [
+            "sub",
+            [
+              "shl1",
+              [
+                "sum",
+                [
+                  "arg",
+                  0
+                ]
+              ]
+            ],
+            [
+              "const",
+              "u",
+              1
+            ]
+          ],
+          "parents": [
+            538,
+            9
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 3,
+          "surface": 3,
+          "dependencies": [],
+          "failures": 8,
+          "firstCounterexample": {
+            "input": [
+              [
+                0,
+                0
+              ]
+            ],
+            "expected": 2,
+            "actual": 3
+          }
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 728,
+          "evaluations": 728,
+          "caseEvaluations": 5384,
+          "expandedWork": 18216,
+          "duplicates": 574,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 727,
+          "context": "root",
+          "tree": [
+            "sum",
+            [
+              "call",
+              "m2",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            113
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 15,
+          "surface": 2,
+          "dependencies": [
+            "m2"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m3"
+    },
+    {
+      "bits": 3,
+      "task": "gray",
+      "fixed": {
+        "stats": {
+          "workUnits": 235,
+          "evaluations": 235,
+          "caseEvaluations": 1880,
+          "expandedWork": 5024,
+          "duplicates": 164,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 234,
+          "context": "root",
+          "tree": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            34
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 2,
+          "surface": 2,
+          "dependencies": [],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 235,
+          "evaluations": 235,
+          "caseEvaluations": 1880,
+          "expandedWork": 5024,
+          "duplicates": 164,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 234,
+          "context": "root",
+          "tree": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            34
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 2,
+          "surface": 2,
+          "dependencies": [],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m0"
+    },
+    {
+      "bits": 3,
+      "task": "gray-next",
+      "fixed": {
+        "stats": {
+          "workUnits": 12000,
+          "evaluations": 12000,
+          "caseEvaluations": 96000,
+          "expandedWork": 428416,
+          "duplicates": 9599,
+          "rejected": 0,
+          "stop": "candidate-budget",
+          "solved": false
+        },
+        "best": {
+          "id": 6084,
+          "context": "root",
+          "tree": [
+            "add",
+            [
+              "arg",
+              0
+            ],
+            [
+              "xor",
+              [
+                "const",
+                "u",
+                1
+              ],
+              [
+                "shr1",
+                [
+                  "sub",
+                  [
+                    "const",
+                    "u",
+                    0
+                  ],
+                  [
+                    "arg",
+                    0
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            2279
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 4,
+          "surface": 4,
+          "dependencies": [],
+          "failures": 2,
+          "firstCounterexample": {
+            "input": [
+              2
+            ],
+            "expected": 2,
+            "actual": 4
+          }
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 675,
+          "evaluations": 675,
+          "caseEvaluations": 5400,
+          "expandedWork": 16264,
+          "duplicates": 455,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 674,
+          "context": "root",
+          "tree": [
+            "call",
+            "m0",
+            [
+              "add",
+              [
+                "arg",
+                0
+              ],
+              [
+                "const",
+                "u",
+                1
+              ]
+            ]
+          ],
+          "parents": [
+            9
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 4,
+          "surface": 2,
+          "dependencies": [
+            "m0"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m1"
+    },
+    {
+      "bits": 3,
+      "task": "gray-vector",
+      "fixed": {
+        "stats": {
+          "workUnits": 12000,
+          "evaluations": 12000,
+          "caseEvaluations": 204640,
+          "expandedWork": 911944,
+          "duplicates": 9929,
+          "rejected": 0,
+          "stop": "candidate-budget",
+          "solved": false
+        },
+        "best": {
+          "id": 5876,
+          "context": "root",
+          "tree": [
+            "map",
+            [
+              "arg",
+              0
+            ],
+            [
+              "add",
+              [
+                "const",
+                "u",
+                1
+              ],
+              [
+                "shr1",
+                [
+                  "arg",
+                  1
+                ]
+              ]
+            ]
+          ],
+          "parents": [
+            7,
+            140
+          ],
+          "status": "evaluated",
+          "type": "vec",
+          "cost": 7,
+          "surface": 3,
+          "dependencies": [],
+          "failures": 55,
+          "firstCounterexample": {
+            "input": [
+              [
+                1,
+                0
+              ]
+            ],
+            "expected": [
+              3,
+              1
+            ],
+            "actual": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 115,
+          "evaluations": 115,
+          "caseEvaluations": 3608,
+          "expandedWork": 8904,
+          "duplicates": 72,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 114,
+          "context": "root",
+          "tree": [
+            "map-call",
+            "m1",
+            [
+              "arg",
+              0
+            ]
+          ],
+          "parents": [
+            7
+          ],
+          "status": "evaluated",
+          "type": "vec",
+          "cost": 13,
+          "surface": 1,
+          "dependencies": [
+            "m1"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m2"
+    },
+    {
+      "bits": 3,
+      "task": "gray-vector-sum",
+      "fixed": {
+        "stats": {
+          "workUnits": 12000,
+          "evaluations": 12000,
+          "caseEvaluations": 204640,
+          "expandedWork": 911944,
+          "duplicates": 9929,
+          "rejected": 0,
+          "stop": "candidate-budget",
+          "solved": false
+        },
+        "best": {
+          "id": 4637,
+          "context": "root",
+          "tree": [
+            "sub",
+            [
+              "const",
+              "u",
+              0
+            ],
+            [
+              "and",
+              [
+                "const",
+                "u",
+                1
+              ],
+              [
+                "sum",
+                [
+                  "arg",
+                  0
+                ]
+              ]
+            ]
+          ],
+          "parents": [
+            8,
+            630
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 3,
+          "surface": 3,
+          "dependencies": [],
+          "failures": 50,
+          "firstCounterexample": {
+            "input": [
+              [
+                0,
+                0
+              ]
+            ],
+            "expected": 2,
+            "actual": 0
+          }
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 887,
+          "evaluations": 887,
+          "caseEvaluations": 21656,
+          "expandedWork": 79544,
+          "duplicates": 633,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 886,
+          "context": "root",
+          "tree": [
+            "sum",
+            [
+              "call",
+              "m2",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            113
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 15,
+          "surface": 2,
+          "dependencies": [
+            "m2"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m3"
+    },
+    {
+      "bits": 4,
+      "task": "gray",
+      "fixed": {
+        "stats": {
+          "workUnits": 235,
+          "evaluations": 235,
+          "caseEvaluations": 3760,
+          "expandedWork": 10048,
+          "duplicates": 163,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 234,
+          "context": "root",
+          "tree": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            34
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 2,
+          "surface": 2,
+          "dependencies": [],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 235,
+          "evaluations": 235,
+          "caseEvaluations": 3760,
+          "expandedWork": 10048,
+          "duplicates": 163,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 234,
+          "context": "root",
+          "tree": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            34
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 2,
+          "surface": 2,
+          "dependencies": [],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m0"
+    },
+    {
+      "bits": 4,
+      "task": "gray-next",
+      "fixed": {
+        "stats": {
+          "workUnits": 12000,
+          "evaluations": 12000,
+          "caseEvaluations": 192000,
+          "expandedWork": 854336,
+          "duplicates": 9097,
+          "rejected": 0,
+          "stop": "candidate-budget",
+          "solved": false
+        },
+        "best": {
+          "id": 2144,
+          "context": "root",
+          "tree": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "xor",
+              [
+                "const",
+                "u",
+                1
+              ],
+              [
+                "shr1",
+                [
+                  "arg",
+                  0
+                ]
+              ]
+            ]
+          ],
+          "parents": [
+            0,
+            260
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 3,
+          "surface": 3,
+          "dependencies": [],
+          "failures": 8,
+          "firstCounterexample": {
+            "input": [
+              1
+            ],
+            "expected": 3,
+            "actual": 0
+          }
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 675,
+          "evaluations": 675,
+          "caseEvaluations": 10800,
+          "expandedWork": 32528,
+          "duplicates": 451,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 674,
+          "context": "root",
+          "tree": [
+            "call",
+            "m0",
+            [
+              "add",
+              [
+                "arg",
+                0
+              ],
+              [
+                "const",
+                "u",
+                1
+              ]
+            ]
+          ],
+          "parents": [
+            9
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 4,
+          "surface": 2,
+          "dependencies": [
+            "m0"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m1"
+    },
+    {
+      "bits": 4,
+      "task": "gray-vector",
+      "fixed": {
+        "stats": {
+          "workUnits": 12000,
+          "evaluations": 12000,
+          "caseEvaluations": 672000,
+          "expandedWork": 2977296,
+          "duplicates": 9446,
+          "rejected": 0,
+          "stop": "candidate-budget",
+          "solved": false
+        },
+        "best": {
+          "id": 6064,
+          "context": "root",
+          "tree": [
+            "map",
+            [
+              "arg",
+              0
+            ],
+            [
+              "add",
+              [
+                "const",
+                "u",
+                1
+              ],
+              [
+                "shr1",
+                [
+                  "arg",
+                  1
+                ]
+              ]
+            ]
+          ],
+          "parents": [
+            7,
+            140
+          ],
+          "status": "evaluated",
+          "type": "vec",
+          "cost": 7,
+          "surface": 3,
+          "dependencies": [],
+          "failures": 240,
+          "firstCounterexample": {
+            "input": [
+              [
+                1,
+                0
+              ]
+            ],
+            "expected": [
+              3,
+              1
+            ],
+            "actual": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 115,
+          "evaluations": 115,
+          "caseEvaluations": 13360,
+          "expandedWork": 33296,
+          "duplicates": 72,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 114,
+          "context": "root",
+          "tree": [
+            "map-call",
+            "m1",
+            [
+              "arg",
+              0
+            ]
+          ],
+          "parents": [
+            7
+          ],
+          "status": "evaluated",
+          "type": "vec",
+          "cost": 13,
+          "surface": 1,
+          "dependencies": [
+            "m1"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m2"
+    },
+    {
+      "bits": 4,
+      "task": "gray-vector-sum",
+      "fixed": {
+        "stats": {
+          "workUnits": 12000,
+          "evaluations": 12000,
+          "caseEvaluations": 672000,
+          "expandedWork": 2977296,
+          "duplicates": 9446,
+          "rejected": 0,
+          "stop": "candidate-budget",
+          "solved": false
+        },
+        "best": {
+          "id": 5136,
+          "context": "root",
+          "tree": [
+            "shr1",
+            [
+              "sub",
+              [
+                "const",
+                "u",
+                1
+              ],
+              [
+                "sum",
+                [
+                  "arg",
+                  0
+                ]
+              ]
+            ]
+          ],
+          "parents": [
+            570
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 3,
+          "surface": 3,
+          "dependencies": [],
+          "failures": 216,
+          "firstCounterexample": {
+            "input": [
+              [
+                0,
+                0
+              ]
+            ],
+            "expected": 2,
+            "actual": 0
+          }
+        }
+      },
+      "growing": {
+        "stats": {
+          "workUnits": 887,
+          "evaluations": 887,
+          "caseEvaluations": 76592,
+          "expandedWork": 281840,
+          "duplicates": 621,
+          "rejected": 0,
+          "stop": "exact-solution",
+          "solved": true
+        },
+        "best": {
+          "id": 886,
+          "context": "root",
+          "tree": [
+            "sum",
+            [
+              "call",
+              "m2",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "parents": [
+            113
+          ],
+          "status": "evaluated",
+          "type": "u",
+          "cost": 15,
+          "surface": 2,
+          "dependencies": [
+            "m2"
+          ],
+          "failures": 0,
+          "firstCounterexample": null
+        }
+      },
+      "promoted": true,
+      "moduleId": "m3"
+    }
+  ],
+  "libraries": [
+    {
+      "schema": 1,
+      "grammar": "typed-vocabulary-v2",
+      "bits": 2,
+      "modules": [
+        {
+          "id": "m0",
+          "task": {
+            "name": "gray",
+            "bits": 2,
+            "inputs": [
+              "u"
+            ],
+            "output": "u",
+            "table": [
+              0,
+              1,
+              3,
+              2
+            ]
+          },
+          "body": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "cost": 2,
+          "surface": 2,
+          "depth": 1,
+          "dependencies": [],
+          "source": {
+            "kind": "discovery",
+            "task": "gray",
+            "candidateId": 209,
+            "workUnits": 210
+          }
+        },
+        {
+          "id": "m1",
+          "task": {
+            "name": "gray-next",
+            "bits": 2,
+            "inputs": [
+              "u"
+            ],
+            "output": "u",
+            "table": [
+              1,
+              3,
+              2,
+              0
+            ]
+          },
+          "body": [
+            "call",
+            "m0",
+            [
+              "add",
+              [
+                "arg",
+                0
+              ],
+              [
+                "const",
+                "u",
+                1
+              ]
+            ]
+          ],
+          "cost": 4,
+          "surface": 2,
+          "depth": 2,
+          "dependencies": [
+            "m0"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-next",
+            "candidateId": 596,
+            "workUnits": 597
+          }
+        },
+        {
+          "id": "m2",
+          "task": {
+            "name": "gray-vector",
+            "bits": 2,
+            "inputs": [
+              "vec"
+            ],
+            "output": "vec",
+            "table": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "body": [
+            "map-call",
+            "m1",
+            [
+              "arg",
+              0
+            ]
+          ],
+          "cost": 13,
+          "surface": 1,
+          "depth": 3,
+          "dependencies": [
+            "m1"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-vector",
+            "candidateId": 114,
+            "workUnits": 115
+          }
+        },
+        {
+          "id": "m3",
+          "task": {
+            "name": "gray-vector-sum",
+            "bits": 2,
+            "inputs": [
+              "vec"
+            ],
+            "output": "u",
+            "table": [
+              2,
+              0,
+              3,
+              1,
+              0,
+              2,
+              1,
+              3,
+              3,
+              1,
+              0,
+              2,
+              1,
+              3,
+              2,
+              0
+            ]
+          },
+          "body": [
+            "sum",
+            [
+              "call",
+              "m2",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "cost": 15,
+          "surface": 2,
+          "depth": 4,
+          "dependencies": [
+            "m2"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-vector-sum",
+            "candidateId": 727,
+            "workUnits": 728
+          }
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "grammar": "typed-vocabulary-v2",
+      "bits": 3,
+      "modules": [
+        {
+          "id": "m0",
+          "task": {
+            "name": "gray",
+            "bits": 3,
+            "inputs": [
+              "u"
+            ],
+            "output": "u",
+            "table": [
+              0,
+              1,
+              3,
+              2,
+              6,
+              7,
+              5,
+              4
+            ]
+          },
+          "body": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "cost": 2,
+          "surface": 2,
+          "depth": 1,
+          "dependencies": [],
+          "source": {
+            "kind": "discovery",
+            "task": "gray",
+            "candidateId": 234,
+            "workUnits": 235
+          }
+        },
+        {
+          "id": "m1",
+          "task": {
+            "name": "gray-next",
+            "bits": 3,
+            "inputs": [
+              "u"
+            ],
+            "output": "u",
+            "table": [
+              1,
+              3,
+              2,
+              6,
+              7,
+              5,
+              4,
+              0
+            ]
+          },
+          "body": [
+            "call",
+            "m0",
+            [
+              "add",
+              [
+                "arg",
+                0
+              ],
+              [
+                "const",
+                "u",
+                1
+              ]
+            ]
+          ],
+          "cost": 4,
+          "surface": 2,
+          "depth": 2,
+          "dependencies": [
+            "m0"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-next",
+            "candidateId": 674,
+            "workUnits": 675
+          }
+        },
+        {
+          "id": "m2",
+          "task": {
+            "name": "gray-vector",
+            "bits": 3,
+            "inputs": [
+              "vec"
+            ],
+            "output": "vec",
+            "table": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "body": [
+            "map-call",
+            "m1",
+            [
+              "arg",
+              0
+            ]
+          ],
+          "cost": 13,
+          "surface": 1,
+          "depth": 3,
+          "dependencies": [
+            "m1"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-vector",
+            "candidateId": 114,
+            "workUnits": 115
+          }
+        },
+        {
+          "id": "m3",
+          "task": {
+            "name": "gray-vector-sum",
+            "bits": 3,
+            "inputs": [
+              "vec"
+            ],
+            "output": "u",
+            "table": [
+              2,
+              4,
+              3,
+              7,
+              0,
+              6,
+              5,
+              1,
+              4,
+              6,
+              5,
+              1,
+              2,
+              0,
+              7,
+              3,
+              3,
+              5,
+              4,
+              0,
+              1,
+              7,
+              6,
+              2,
+              7,
+              1,
+              0,
+              4,
+              5,
+              3,
+              2,
+              6,
+              0,
+              2,
+              1,
+              5,
+              6,
+              4,
+              3,
+              7,
+              6,
+              0,
+              7,
+              3,
+              4,
+              2,
+              1,
+              5,
+              5,
+              7,
+              6,
+              2,
+              3,
+              1,
+              0,
+              4,
+              1,
+              3,
+              2,
+              6,
+              7,
+              5,
+              4,
+              0
+            ]
+          },
+          "body": [
+            "sum",
+            [
+              "call",
+              "m2",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "cost": 15,
+          "surface": 2,
+          "depth": 4,
+          "dependencies": [
+            "m2"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-vector-sum",
+            "candidateId": 886,
+            "workUnits": 887
+          }
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "grammar": "typed-vocabulary-v2",
+      "bits": 4,
+      "modules": [
+        {
+          "id": "m0",
+          "task": {
+            "name": "gray",
+            "bits": 4,
+            "inputs": [
+              "u"
+            ],
+            "output": "u",
+            "table": [
+              0,
+              1,
+              3,
+              2,
+              6,
+              7,
+              5,
+              4,
+              12,
+              13,
+              15,
+              14,
+              10,
+              11,
+              9,
+              8
+            ]
+          },
+          "body": [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "shr1",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "cost": 2,
+          "surface": 2,
+          "depth": 1,
+          "dependencies": [],
+          "source": {
+            "kind": "discovery",
+            "task": "gray",
+            "candidateId": 234,
+            "workUnits": 235
+          }
+        },
+        {
+          "id": "m1",
+          "task": {
+            "name": "gray-next",
+            "bits": 4,
+            "inputs": [
+              "u"
+            ],
+            "output": "u",
+            "table": [
+              1,
+              3,
+              2,
+              6,
+              7,
+              5,
+              4,
+              12,
+              13,
+              15,
+              14,
+              10,
+              11,
+              9,
+              8,
+              0
+            ]
+          },
+          "body": [
+            "call",
+            "m0",
+            [
+              "add",
+              [
+                "arg",
+                0
+              ],
+              [
+                "const",
+                "u",
+                1
+              ]
+            ]
+          ],
+          "cost": 4,
+          "surface": 2,
+          "depth": 2,
+          "dependencies": [
+            "m0"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-next",
+            "candidateId": 674,
+            "workUnits": 675
+          }
+        },
+        {
+          "id": "m2",
+          "task": {
+            "name": "gray-vector",
+            "bits": 4,
+            "inputs": [
+              "vec"
+            ],
+            "output": "vec",
+            "table": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                14,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                13,
+                3
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                14,
+                3
+              ],
+              [
+                10,
+                3
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                14,
+                2
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                12,
+                6
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                12,
+                7
+              ],
+              [
+                13,
+                7
+              ],
+              [
+                15,
+                7
+              ],
+              [
+                14,
+                7
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                13,
+                5
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                14,
+                5
+              ],
+              [
+                10,
+                5
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                12,
+                4
+              ],
+              [
+                13,
+                4
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                14,
+                4
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                9,
+                4
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                12
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                7,
+                12
+              ],
+              [
+                5,
+                12
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                12,
+                12
+              ],
+              [
+                13,
+                12
+              ],
+              [
+                15,
+                12
+              ],
+              [
+                14,
+                12
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                12
+              ],
+              [
+                9,
+                12
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                0,
+                12
+              ],
+              [
+                1,
+                13
+              ],
+              [
+                3,
+                13
+              ],
+              [
+                2,
+                13
+              ],
+              [
+                6,
+                13
+              ],
+              [
+                7,
+                13
+              ],
+              [
+                5,
+                13
+              ],
+              [
+                4,
+                13
+              ],
+              [
+                12,
+                13
+              ],
+              [
+                13,
+                13
+              ],
+              [
+                15,
+                13
+              ],
+              [
+                14,
+                13
+              ],
+              [
+                10,
+                13
+              ],
+              [
+                11,
+                13
+              ],
+              [
+                9,
+                13
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                0,
+                13
+              ],
+              [
+                1,
+                15
+              ],
+              [
+                3,
+                15
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                6,
+                15
+              ],
+              [
+                7,
+                15
+              ],
+              [
+                5,
+                15
+              ],
+              [
+                4,
+                15
+              ],
+              [
+                12,
+                15
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                15,
+                15
+              ],
+              [
+                14,
+                15
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                9,
+                15
+              ],
+              [
+                8,
+                15
+              ],
+              [
+                0,
+                15
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                2,
+                14
+              ],
+              [
+                6,
+                14
+              ],
+              [
+                7,
+                14
+              ],
+              [
+                5,
+                14
+              ],
+              [
+                4,
+                14
+              ],
+              [
+                12,
+                14
+              ],
+              [
+                13,
+                14
+              ],
+              [
+                15,
+                14
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                10,
+                14
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                9,
+                14
+              ],
+              [
+                8,
+                14
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                13,
+                10
+              ],
+              [
+                15,
+                10
+              ],
+              [
+                14,
+                10
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                10
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                0,
+                10
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                14,
+                11
+              ],
+              [
+                10,
+                11
+              ],
+              [
+                11,
+                11
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                0,
+                11
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                12,
+                9
+              ],
+              [
+                13,
+                9
+              ],
+              [
+                15,
+                9
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                12,
+                8
+              ],
+              [
+                13,
+                8
+              ],
+              [
+                15,
+                8
+              ],
+              [
+                14,
+                8
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                9,
+                8
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                12,
+                0
+              ],
+              [
+                13,
+                0
+              ],
+              [
+                15,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                10,
+                0
+              ],
+              [
+                11,
+                0
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "body": [
+            "map-call",
+            "m1",
+            [
+              "arg",
+              0
+            ]
+          ],
+          "cost": 13,
+          "surface": 1,
+          "depth": 3,
+          "dependencies": [
+            "m1"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-vector",
+            "candidateId": 114,
+            "workUnits": 115
+          }
+        },
+        {
+          "id": "m3",
+          "task": {
+            "name": "gray-vector-sum",
+            "bits": 4,
+            "inputs": [
+              "vec"
+            ],
+            "output": "u",
+            "table": [
+              2,
+              4,
+              3,
+              7,
+              8,
+              6,
+              5,
+              13,
+              14,
+              0,
+              15,
+              11,
+              12,
+              10,
+              9,
+              1,
+              4,
+              6,
+              5,
+              9,
+              10,
+              8,
+              7,
+              15,
+              0,
+              2,
+              1,
+              13,
+              14,
+              12,
+              11,
+              3,
+              3,
+              5,
+              4,
+              8,
+              9,
+              7,
+              6,
+              14,
+              15,
+              1,
+              0,
+              12,
+              13,
+              11,
+              10,
+              2,
+              7,
+              9,
+              8,
+              12,
+              13,
+              11,
+              10,
+              2,
+              3,
+              5,
+              4,
+              0,
+              1,
+              15,
+              14,
+              6,
+              8,
+              10,
+              9,
+              13,
+              14,
+              12,
+              11,
+              3,
+              4,
+              6,
+              5,
+              1,
+              2,
+              0,
+              15,
+              7,
+              6,
+              8,
+              7,
+              11,
+              12,
+              10,
+              9,
+              1,
+              2,
+              4,
+              3,
+              15,
+              0,
+              14,
+              13,
+              5,
+              5,
+              7,
+              6,
+              10,
+              11,
+              9,
+              8,
+              0,
+              1,
+              3,
+              2,
+              14,
+              15,
+              13,
+              12,
+              4,
+              13,
+              15,
+              14,
+              2,
+              3,
+              1,
+              0,
+              8,
+              9,
+              11,
+              10,
+              6,
+              7,
+              5,
+              4,
+              12,
+              14,
+              0,
+              15,
+              3,
+              4,
+              2,
+              1,
+              9,
+              10,
+              12,
+              11,
+              7,
+              8,
+              6,
+              5,
+              13,
+              0,
+              2,
+              1,
+              5,
+              6,
+              4,
+              3,
+              11,
+              12,
+              14,
+              13,
+              9,
+              10,
+              8,
+              7,
+              15,
+              15,
+              1,
+              0,
+              4,
+              5,
+              3,
+              2,
+              10,
+              11,
+              13,
+              12,
+              8,
+              9,
+              7,
+              6,
+              14,
+              11,
+              13,
+              12,
+              0,
+              1,
+              15,
+              14,
+              6,
+              7,
+              9,
+              8,
+              4,
+              5,
+              3,
+              2,
+              10,
+              12,
+              14,
+              13,
+              1,
+              2,
+              0,
+              15,
+              7,
+              8,
+              10,
+              9,
+              5,
+              6,
+              4,
+              3,
+              11,
+              10,
+              12,
+              11,
+              15,
+              0,
+              14,
+              13,
+              5,
+              6,
+              8,
+              7,
+              3,
+              4,
+              2,
+              1,
+              9,
+              9,
+              11,
+              10,
+              14,
+              15,
+              13,
+              12,
+              4,
+              5,
+              7,
+              6,
+              2,
+              3,
+              1,
+              0,
+              8,
+              1,
+              3,
+              2,
+              6,
+              7,
+              5,
+              4,
+              12,
+              13,
+              15,
+              14,
+              10,
+              11,
+              9,
+              8,
+              0
+            ]
+          },
+          "body": [
+            "sum",
+            [
+              "call",
+              "m2",
+              [
+                "arg",
+                0
+              ]
+            ]
+          ],
+          "cost": 15,
+          "surface": 2,
+          "depth": 4,
+          "dependencies": [
+            "m2"
+          ],
+          "source": {
+            "kind": "discovery",
+            "task": "gray-vector-sum",
+            "candidateId": 886,
+            "workUnits": 887
+          }
+        }
+      ]
+    }
+  ],
+  "transfer": [
+    {
+      "from": 2,
+      "to": 3,
+      "decisions": [
+        {
+          "source": "m0",
+          "destination": "m0",
+          "accepted": true,
+          "cases": 8
+        },
+        {
+          "source": "m1",
+          "destination": "m1",
+          "accepted": true,
+          "cases": 8
+        },
+        {
+          "source": "m2",
+          "destination": "m2",
+          "accepted": true,
+          "cases": 64
+        },
+        {
+          "source": "m3",
+          "destination": "m3",
+          "accepted": true,
+          "cases": 64
+        }
+      ],
+      "modules": 4
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "decisions": [
+        {
+          "source": "m0",
+          "destination": "m0",
+          "accepted": true,
+          "cases": 16
+        },
+        {
+          "source": "m1",
+          "destination": "m1",
+          "accepted": true,
+          "cases": 16
+        },
+        {
+          "source": "m2",
+          "destination": "m2",
+          "accepted": true,
+          "cases": 256
+        },
+        {
+          "source": "m3",
+          "destination": "m3",
+          "accepted": true,
+          "cases": 256
+        }
+      ],
+      "modules": 4
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "decisions": [
+        {
+          "source": "m0",
+          "destination": "m0",
+          "accepted": true,
+          "cases": 4
+        },
+        {
+          "source": "m1",
+          "destination": "m1",
+          "accepted": true,
+          "cases": 4
+        },
+        {
+          "source": "m2",
+          "destination": "m2",
+          "accepted": true,
+          "cases": 16
+        },
+        {
+          "source": "m3",
+          "destination": "m3",
+          "accepted": true,
+          "cases": 16
+        }
+      ],
+      "modules": 4
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "decisions": [
+        {
+          "source": "m0",
+          "destination": "m0",
+          "accepted": true,
+          "cases": 16
+        },
+        {
+          "source": "m1",
+          "destination": "m1",
+          "accepted": true,
+          "cases": 16
+        },
+        {
+          "source": "m2",
+          "destination": "m2",
+          "accepted": true,
+          "cases": 256
+        },
+        {
+          "source": "m3",
+          "destination": "m3",
+          "accepted": true,
+          "cases": 256
+        }
+      ],
+      "modules": 4
+    },
+    {
+      "from": 4,
+      "to": 2,
+      "decisions": [
+        {
+          "source": "m0",
+          "destination": "m0",
+          "accepted": true,
+          "cases": 4
+        },
+        {
+          "source": "m1",
+          "destination": "m1",
+          "accepted": true,
+          "cases": 4
+        },
+        {
+          "source": "m2",
+          "destination": "m2",
+          "accepted": true,
+          "cases": 16
+        },
+        {
+          "source": "m3",
+          "destination": "m3",
+          "accepted": true,
+          "cases": 16
+        }
+      ],
+      "modules": 4
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "decisions": [
+        {
+          "source": "m0",
+          "destination": "m0",
+          "accepted": true,
+          "cases": 8
+        },
+        {
+          "source": "m1",
+          "destination": "m1",
+          "accepted": true,
+          "cases": 8
+        },
+        {
+          "source": "m2",
+          "destination": "m2",
+          "accepted": true,
+          "cases": 64
+        },
+        {
+          "source": "m3",
+          "destination": "m3",
+          "accepted": true,
+          "cases": 64
+        }
+      ],
+      "modules": 4
+    }
+  ],
+  "controls": [
+    {
+      "bits": 2,
+      "task": "repeat-inc3",
+      "best": {
+        "id": 133,
+        "context": "root",
+        "tree": [
+          "repeat",
+          3,
+          [
+            "arg",
+            0
+          ],
+          [
+            "add",
+            [
+              "arg",
+              1
+            ],
+            [
+              "arg",
+              2
+            ]
+          ]
+        ],
+        "parents": [
+          8,
+          16
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 7,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 134,
+        "evaluations": 134,
+        "caseEvaluations": 1400,
+        "expandedWork": 3804,
+        "duplicates": 95,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 2,
+      "task": "fold-sum",
+      "best": {
+        "id": 100,
+        "context": "root",
+        "tree": [
+          "fold",
+          [
+            "arg",
+            0
+          ],
+          [
+            "const",
+            "u",
+            0
+          ],
+          [
+            "add",
+            [
+              "arg",
+              1
+            ],
+            [
+              "arg",
+              2
+            ]
+          ]
+        ],
+        "parents": [
+          8,
+          9,
+          16
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 5,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 101,
+        "evaluations": 101,
+        "caseEvaluations": 1616,
+        "expandedWork": 4400,
+        "duplicates": 65,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 2,
+      "task": "text-palindrome",
+      "best": {
+        "id": 14,
+        "context": "root",
+        "tree": [
+          "text-eq",
+          [
+            "arg",
+            0
+          ],
+          [
+            "text-reverse",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          0,
+          7
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 15,
+        "evaluations": 15,
+        "caseEvaluations": 105,
+        "expandedWork": 175,
+        "duplicates": 5,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 2,
+      "task": "set-overlap",
+      "best": {
+        "id": 58,
+        "context": "root",
+        "tree": [
+          "bool-not",
+          [
+            "eq",
+            [
+              "const",
+              "u",
+              0
+            ],
+            [
+              "set-size",
+              [
+                "intersection",
+                [
+                  "arg",
+                  0
+                ],
+                [
+                  "arg",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        "parents": [
+          42
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 4,
+        "surface": 4,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 59,
+        "evaluations": 59,
+        "caseEvaluations": 944,
+        "expandedWork": 2656,
+        "duplicates": 33,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 2,
+      "task": "carry",
+      "best": {
+        "id": 116,
+        "context": "root",
+        "tree": [
+          "lt",
+          [
+            "add",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ],
+          [
+            "arg",
+            0
+          ]
+        ],
+        "parents": [
+          9,
+          0
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 117,
+        "evaluations": 117,
+        "caseEvaluations": 1872,
+        "expandedWork": 4848,
+        "duplicates": 64,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 2,
+      "task": "graph-edge-present",
+      "best": {
+        "id": 10,
+        "context": "root",
+        "tree": [
+          "graph-edge",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ],
+          [
+            "arg",
+            2
+          ]
+        ],
+        "parents": [
+          0,
+          1,
+          2
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 1,
+        "surface": 1,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 11,
+        "evaluations": 11,
+        "caseEvaluations": 2816,
+        "expandedWork": 3328,
+        "duplicates": 0,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 3,
+      "task": "repeat-inc3",
+      "best": {
+        "id": 133,
+        "context": "root",
+        "tree": [
+          "repeat",
+          3,
+          [
+            "arg",
+            0
+          ],
+          [
+            "add",
+            [
+              "arg",
+              1
+            ],
+            [
+              "arg",
+              2
+            ]
+          ]
+        ],
+        "parents": [
+          8,
+          16
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 7,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 134,
+        "evaluations": 134,
+        "caseEvaluations": 5104,
+        "expandedWork": 13496,
+        "duplicates": 94,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 3,
+      "task": "fold-sum",
+      "best": {
+        "id": 100,
+        "context": "root",
+        "tree": [
+          "fold",
+          [
+            "arg",
+            0
+          ],
+          [
+            "const",
+            "u",
+            0
+          ],
+          [
+            "add",
+            [
+              "arg",
+              1
+            ],
+            [
+              "arg",
+              2
+            ]
+          ]
+        ],
+        "parents": [
+          8,
+          9,
+          16
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 5,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 101,
+        "evaluations": 101,
+        "caseEvaluations": 6464,
+        "expandedWork": 17600,
+        "duplicates": 65,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 3,
+      "task": "text-palindrome",
+      "best": {
+        "id": 14,
+        "context": "root",
+        "tree": [
+          "text-eq",
+          [
+            "arg",
+            0
+          ],
+          [
+            "text-reverse",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          0,
+          7
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 15,
+        "evaluations": 15,
+        "caseEvaluations": 105,
+        "expandedWork": 175,
+        "duplicates": 5,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 3,
+      "task": "set-overlap",
+      "best": {
+        "id": 58,
+        "context": "root",
+        "tree": [
+          "bool-not",
+          [
+            "eq",
+            [
+              "const",
+              "u",
+              0
+            ],
+            [
+              "set-size",
+              [
+                "intersection",
+                [
+                  "arg",
+                  0
+                ],
+                [
+                  "arg",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        "parents": [
+          42
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 4,
+        "surface": 4,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 59,
+        "evaluations": 59,
+        "caseEvaluations": 3776,
+        "expandedWork": 10624,
+        "duplicates": 33,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 3,
+      "task": "carry",
+      "best": {
+        "id": 116,
+        "context": "root",
+        "tree": [
+          "lt",
+          [
+            "add",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ],
+          [
+            "arg",
+            0
+          ]
+        ],
+        "parents": [
+          9,
+          0
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 117,
+        "evaluations": 117,
+        "caseEvaluations": 7488,
+        "expandedWork": 19392,
+        "duplicates": 63,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 3,
+      "task": "graph-edge-present",
+      "best": {
+        "id": 10,
+        "context": "root",
+        "tree": [
+          "graph-edge",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ],
+          [
+            "arg",
+            2
+          ]
+        ],
+        "parents": [
+          0,
+          1,
+          2
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 1,
+        "surface": 1,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 11,
+        "evaluations": 11,
+        "caseEvaluations": 11264,
+        "expandedWork": 13312,
+        "duplicates": 0,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 4,
+      "task": "repeat-inc3",
+      "best": {
+        "id": 133,
+        "context": "root",
+        "tree": [
+          "repeat",
+          3,
+          [
+            "arg",
+            0
+          ],
+          [
+            "add",
+            [
+              "arg",
+              1
+            ],
+            [
+              "arg",
+              2
+            ]
+          ]
+        ],
+        "parents": [
+          8,
+          16
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 7,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 134,
+        "evaluations": 134,
+        "caseEvaluations": 19424,
+        "expandedWork": 50544,
+        "duplicates": 93,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 4,
+      "task": "fold-sum",
+      "best": {
+        "id": 100,
+        "context": "root",
+        "tree": [
+          "fold",
+          [
+            "arg",
+            0
+          ],
+          [
+            "const",
+            "u",
+            0
+          ],
+          [
+            "add",
+            [
+              "arg",
+              1
+            ],
+            [
+              "arg",
+              2
+            ]
+          ]
+        ],
+        "parents": [
+          8,
+          9,
+          16
+        ],
+        "status": "evaluated",
+        "type": "u",
+        "cost": 5,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 101,
+        "evaluations": 101,
+        "caseEvaluations": 25856,
+        "expandedWork": 70400,
+        "duplicates": 65,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 4,
+      "task": "text-palindrome",
+      "best": {
+        "id": 14,
+        "context": "root",
+        "tree": [
+          "text-eq",
+          [
+            "arg",
+            0
+          ],
+          [
+            "text-reverse",
+            [
+              "arg",
+              0
+            ]
+          ]
+        ],
+        "parents": [
+          0,
+          7
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 15,
+        "evaluations": 15,
+        "caseEvaluations": 105,
+        "expandedWork": 175,
+        "duplicates": 5,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 4,
+      "task": "set-overlap",
+      "best": {
+        "id": 58,
+        "context": "root",
+        "tree": [
+          "bool-not",
+          [
+            "eq",
+            [
+              "const",
+              "u",
+              0
+            ],
+            [
+              "set-size",
+              [
+                "intersection",
+                [
+                  "arg",
+                  0
+                ],
+                [
+                  "arg",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        "parents": [
+          42
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 4,
+        "surface": 4,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 59,
+        "evaluations": 59,
+        "caseEvaluations": 15104,
+        "expandedWork": 42496,
+        "duplicates": 33,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 4,
+      "task": "carry",
+      "best": {
+        "id": 116,
+        "context": "root",
+        "tree": [
+          "lt",
+          [
+            "add",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ],
+          [
+            "arg",
+            0
+          ]
+        ],
+        "parents": [
+          9,
+          0
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 2,
+        "surface": 2,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 117,
+        "evaluations": 117,
+        "caseEvaluations": 29952,
+        "expandedWork": 77568,
+        "duplicates": 63,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    },
+    {
+      "bits": 4,
+      "task": "graph-edge-present",
+      "best": {
+        "id": 10,
+        "context": "root",
+        "tree": [
+          "graph-edge",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ],
+          [
+            "arg",
+            2
+          ]
+        ],
+        "parents": [
+          0,
+          1,
+          2
+        ],
+        "status": "evaluated",
+        "type": "bool",
+        "cost": 1,
+        "surface": 1,
+        "dependencies": [],
+        "failures": 0,
+        "firstCounterexample": null
+      },
+      "stats": {
+        "workUnits": 11,
+        "evaluations": 11,
+        "caseEvaluations": 45056,
+        "expandedWork": 53248,
+        "duplicates": 0,
+        "rejected": 0,
+        "stop": "exact-solution",
+        "solved": true
+      }
+    }
+  ],
+  "totals": {
+    "fixed": {
+      "solved": 4,
+      "workUnits": 99938,
+      "caseEvaluations": 2230808,
+      "expandedWork": 9924444
+    },
+    "growing": {
+      "solved": 12,
+      "workUnits": 5474,
+      "caseEvaluations": 146704,
+      "expandedWork": 497588
+    }
+  }
+}

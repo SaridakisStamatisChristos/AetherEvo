@@ -1,3 +1,6 @@
+import {join} from "node:path";
+import {createVocabularyController,vocabularyRoute} from "./vocabulary-lab.mjs";
+import {renderVocabularyPanel} from "./vocabulary-ui.mjs";
 import {createServer} from "node:http";
 import {randomBytes,timingSafeEqual} from "node:crypto";
 import {createController,labError} from "./lab-controller.mjs";
@@ -25,7 +28,9 @@ function validToken(value,token){
 }
 async function startLab({root,port=0,controllerOptions}={}){
   if(!Number.isSafeInteger(port)||port<0||port>65535)throw RangeError("port");
-  const controller=createController(root,controllerOptions),token=randomBytes(32).toString("hex");
+  let vocabulary;
+  const controller=createController(root,{...controllerOptions,otherActive:()=>Boolean(vocabulary?.active())}),token=randomBytes(32).toString("hex");
+  try{vocabulary=createVocabularyController(join(root,"vocabulary"),{otherActive:()=>Boolean(controller.status().activeCampaign)});}catch(e){await controller.close();throw e;}
   let host="",origin="";
   const server=createServer({requestTimeout:15000,headersTimeout:10000,maxHeaderSize:8192},async(req,res)=>{
     try{
@@ -33,12 +38,25 @@ async function startLab({root,port=0,controllerOptions}={}){
       if(req.headers.host!==host||req.socket.remoteAddress!=="127.0.0.1")throw labError(403,"loopback host required");
       if(req.headers.origin&&req.headers.origin!==origin)throw labError(403,"foreign origin");
       if(req.headers["sec-fetch-site"]==="cross-site")throw labError(403,"cross-site request");
-      const route=routeRequest(req.method,req.url);
+      const route=routeRequest(req.method,req.url)??vocabularyRoute(req.method,req.url);
       if(!route)throw labError(404,"route not found");
       if(route.action==="home")return send(res,200,renderControlPanel(token),"text/html; charset=utf-8");
+      if(route.action==="vocabulary-home")return send(res,200,renderVocabularyPanel(token),"text/html; charset=utf-8");
       if(!validToken(req.headers["x-aetherevo-token"],token))throw labError(403,"session token required");
       switch(route.action){
-        case "status":return send(res,200,controller.status());
+        case "status":return send(res,200,{...controller.status(),activeCurriculum:vocabulary.active(),curricula:vocabulary.list().length});
+        case "vocabulary-list":return send(res,200,{curricula:vocabulary.list(),unreadable:vocabulary.unreadable()});
+        case "vocabulary-create":{const r=vocabulary.create(await bodyJson(req));return send(res,r.created?201:200,r);}
+        case "vocabulary-detail":return send(res,200,vocabulary.detail(route.id));
+        case "vocabulary-start":case "vocabulary-pause":{
+          const data=await bodyJson(req);
+          if(!data||Array.isArray(data)||typeof data!=="object"||Object.keys(data).length)throw labError(400,"empty object required");
+          return send(res,202,route.action==="vocabulary-start"?vocabulary.start(route.id):vocabulary.pause(route.id));
+        }
+        case "vocabulary-library":return send(res,200,vocabulary.library(route.id));
+        case "vocabulary-report":return send(res,200,vocabulary.report(route.id),"text/plain; charset=utf-8");
+        case "vocabulary-module":return send(res,200,vocabulary.module(route.id,route.module),"text/plain; charset=utf-8");
+        case "vocabulary-candidate":return send(res,200,vocabulary.candidate(route.id,route.index,route.arm,route.candidate));
         case "list":return send(res,200,{campaigns:controller.list()});
         case "create":{const result=controller.create(await bodyJson(req));return send(res,result.created?201:200,result);}
         case "detail":return send(res,200,controller.detail(route.id));
@@ -55,13 +73,13 @@ async function startLab({root,port=0,controllerOptions}={}){
   server.maxConnections=32;
   server.setTimeout(15000,socket=>socket.destroy());
   try{await new Promise((ok,fail)=>{server.once("error",fail);server.listen(port,"127.0.0.1",()=>{server.removeListener("error",fail);ok();});});}
-  catch(e){await controller.close();throw e;}
+  catch(e){await vocabulary.close();await controller.close();throw e;}
   host="127.0.0.1:"+server.address().port;origin="http://"+host;
   let closed=null;
   function close(){
-    if(!closed)closed=(async()=>{await new Promise(resolve=>server.close(resolve));await controller.close();})();
+    if(!closed)closed=(async()=>{await new Promise(resolve=>server.close(resolve));await vocabulary.close();await controller.close();})();
     return closed;
   }
-  return {origin,token,close,controller};
+  return {origin,token,close,controller,vocabulary};
 }
 export {startLab};

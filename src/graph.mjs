@@ -40,6 +40,7 @@ function* graphCases(n){
 }
 
 function graphOracle(n,rows,set,closure=false){
+  graphValidate(n,rows,set);
   const visited=Array.from({length:n},(_,i)=>Boolean(set&(1<<i)));
   const queue=[];for(let i=0;i<n;i++)if(visited[i])queue.push(i);
   const initial=queue.length;
@@ -62,6 +63,7 @@ function graphClosure(tree,n,rows,source){
 }
 
 function graphVerify(tree,n){
+  assertInt(n,1,4,"exhaustive vertex bound");
   if(graphTreeCost(tree)>6)throw new RangeError("operator cap");
   let cases=0,transitionFailures=0,closureFailures=0,firstCounterexample=null;
   const mask=(1<<n)-1;

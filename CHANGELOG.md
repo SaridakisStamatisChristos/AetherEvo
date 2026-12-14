@@ -1,0 +1,26 @@
+# Changelog
+
+## 1.0.0-rc.1
+- Supported dependency-free Node SDK, release campaign, real-browser qualification.
+- Export revalidates serialized algorithm contracts and programs; catalog verifies winner provenance.
+- Corrected convergence plot orientation and feedback cost display; snapshots no longer expose mutable controller summaries.
+- Seven bounded discovery domains, persistent semantic knowledge, deterministic campaign recovery, adaptive planning, offline reports and loopback live lab.
+
+## 0.9.0
+Local live research API and feedback control synthesis.
+## 0.8.0
+Offline graphical workstation, multi-campaign catalog and executable exports.
+## 0.7.0
+Adaptive experimental planning and rational stencil discovery.
+## 0.6.0
+Parallel workers and immutable job-level checkpoints.
+## 0.5.0
+Persistent semantic knowledge and graph transition synthesis.
+## 0.4.0
+Compositional enumeration, inverse synthesis and Pareto selection.
+## 0.3.0
+Expression-tree search and semantic diversity.
+## 0.2.0
+Generic evolution kernel and register programs.
+## 0.1.0
+Executable sorting network evolution.

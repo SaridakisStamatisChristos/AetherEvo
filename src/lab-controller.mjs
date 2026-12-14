@@ -34,7 +34,7 @@ function createController(root,{runner=runCampaign}={}){
   }catch(e){unlock();throw e;}
   function get(id){const c=campaigns.get(id);if(!c)throw labError(404,"campaign not found");return c;}
   function snapshot(c){
-    return {id:c.id,name:c.plan.name,phase:c.phase,summary:c.summary,activeJobs:c.activeJobs.slice(),options:c.options,elapsedMs:Math.round(c.elapsedMs),error:c.error};
+    return {id:c.id,name:c.plan.name,phase:c.phase,summary:structuredClone(c.summary),activeJobs:c.activeJobs.slice(),options:c.options?{...c.options}:null,elapsedMs:Math.round(c.elapsedMs),error:c.error};
   }
   function create(raw){
     if(closing)throw labError(503,"service closing");

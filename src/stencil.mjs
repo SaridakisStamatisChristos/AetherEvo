@@ -7,6 +7,7 @@ function stencilContract(task){
 }
 
 function stencilCheck(task,c,degree){
+  stencilValidate(c);
   const {degrees,targets}=stencilContract(task),i=degrees.indexOf(degree);
   if(i<0)throw new RangeError("degree");
   const actual=6*c.weights.reduce((s,w,j)=>s+w*([-1,0,1][j]**degree),0),expected=c.denominator*targets[i];

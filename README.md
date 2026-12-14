@@ -2,7 +2,7 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## Foundation v0.9 (research)
+## v1.0 release candidate
 
 The first domain is fixed-width ascending sorting networks (2–10 wires). A genome is a bounded sequence of compare-exchange operations; a candidate executes on finite numeric inputs. The evaluator exhaustively checks every binary input. The zero-one principle for comparator networks makes this an exact sorting correctness criterion, not a sampled fitness proxy. This does not establish optimal network size. The secondary objective is comparator count, not measured wall-clock speed.
 
@@ -26,12 +26,15 @@ The live research laboratory adds a loopback-only local HTTP API, campaign creat
 
 Bounded discrete feedback synthesis adds exact shortest-time regulation on a saturated unit-step plant, with independent verification and standalone export. See [feedback contract](docs/FEEDBACK.md).
 
+The supported [SDK](docs/SDK.md) exposes the discovery engines, persistence, campaign runner and catalog. See [release qualification](docs/RELEASE.md) and [changelog](CHANGELOG.md). The runtime is dependency-free; optional browser qualification uses Playwright.
+
 ## Run
 
 Requires Node.js 22+; no dependencies, accounts or network access after obtaining the source.
 
 ```sh
 npm test
+npm run lab
 node src/cli.mjs 4 1 512 experiment.json
 node src/register-cli.mjs affine 4 1 1024 register-experiment.json
 node src/expression-cli.mjs affine 4 1 1024 expression-experiment.json
@@ -49,7 +52,7 @@ node src/workstation-cli.mjs campaign-output workstation-output
 
 For a unified collection, pass multiple campaign directories followed by a new output directory. Open `workstation-output/index.html` in your browser. The output path must not exist: the CLI refuses to overwrite an experiment. The JSON includes full candidate genomes, scores, parent IDs, seeds and both matched-budget runs.
 
-## Roadmap
+## Research architecture
 
 A. Typed executable genomes and exact evaluation.
 B. Generalized evolution, diversity, quality-diversity and adaptive operators.

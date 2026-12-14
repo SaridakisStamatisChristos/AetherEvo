@@ -53,6 +53,7 @@ async function startLab({root,port=0,controllerOptions}={}){
     }catch(e){if(!res.headersSent&&!res.destroyed)send(res,e.status??500,{error:e.status?e.message:"internal error"});else if(!res.writableEnded)res.end();}
   });
   server.maxConnections=32;
+  server.setTimeout(15000,socket=>socket.destroy());
   try{await new Promise((ok,fail)=>{server.once("error",fail);server.listen(port,"127.0.0.1",()=>{server.removeListener("error",fail);ok();});});}
   catch(e){await controller.close();throw e;}
   host="127.0.0.1:"+server.address().port;origin="http://"+host;

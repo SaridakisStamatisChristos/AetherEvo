@@ -39,7 +39,7 @@ function browser(){
     const points=run.nodes.filter(n=>Number.isFinite(n.failures));
     if(!points.length)return;
     const ns="http://www.w3.org/2000/svg",line=document.createElementNS(ns,"polyline"),max=Math.max(1,...points.map(n=>n.failures)),last=Math.max(1,run.nodes.length-1);
-    let best=Infinity;line.setAttribute("points",points.map(n=>{best=Math.min(best,n.failures);return (8+624*n.id/last)+","+(8+144*best/max);}).join(" "));
+    let best=Infinity;line.setAttribute("points",points.map(n=>{best=Math.min(best,n.failures);return (8+624*n.id/last)+","+(152-144*best/max);}).join(" "));
     line.setAttribute("fill","none");line.setAttribute("stroke","#65d5bb");line.setAttribute("stroke-width","2");svg.append(line);
   }
   function selectRun(){

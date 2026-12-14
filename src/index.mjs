@@ -27,3 +27,7 @@ export {wordEval,inspectWord,symbolicCheck} from "./wide-word.mjs";
 export {wideSequence,extractAbstractions,pruneAbstractions,inventObjectives,discoverEquivalent,inventionStudy} from "./invention.mjs";
 export {nativeWordSource,nativeFixtures} from "./native-word.mjs";
 export {buildWordDag,expandWordDag,executeWordDag,qualifyWordDag,multiWidthStudy} from "./word-dag.mjs";
+// v4 autonomous research cycle.
+export {cycleConfig,objectiveAt,macroSearch,autonomousStudy} from "./autonomous-core.mjs";
+export {campaignStudy} from "./autonomous-study.mjs";
+export {runAutonomousCycle} from "./autonomous-store.mjs";

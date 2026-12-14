@@ -1,0 +1,3 @@
+# AetherEvo v4.0.0
+
+Complete local proof-guided research laboratory, including all v1–v3 engines, recursive vocabulary UI, symbolic wide-word synthesis, native generation and persistent autonomous research cycles. In the three-seed compositional study, growing vocabulary solved 16/24 objectives versus 10/24 fixed; 13 retained modules passed 851,968 independent exhaustive eight-bit comparisons. C/C++/Rust compiler qualification includes 6,336 differential cases. Synthetic tasks and bounded proof fragment; no general novelty or runtime speedup claimed. MIT license. Source candidate: `d8f31be18c6bec04cee6bb9ee75e3d9eba774f47`. Full default research histories and multi-seed summaries are attached.

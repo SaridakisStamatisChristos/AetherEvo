@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.0.0
+- Promote qualified autonomous-cycle RC1 to stable; retain all prior engines and evidence. Publish only after post-merge CI.
+
+## 4.0.0-rc.1
+- Autonomous seeded objective curriculum with progressive reference composition, paired fixed/growing proof-guided macro search, exact four-width promotion and equivalence pruning.
+- Immutable chained round checkpoints, recovery, native export, multi-seed evidence and negative-result preservation.
+
 ## 3.0.0
 - Promote qualified symbolic invention RC1 to stable; retain all prior engines and evidence. Publish only after post-merge CI.
 

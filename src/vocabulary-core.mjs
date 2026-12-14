@@ -1015,3 +1015,7 @@ function compileTerm(tree,inputTypes,bits,registry=new Map(),limits={}){
 function vocabularyInfo(){return {types:TYPES.slice(),primitives:Object.entries(SIGNATURES).map(([name,[inputs,output]])=>({name,inputs:inputs.slice(),output})),control:["let","repeat","map","fold","call","map-call"]};}
 
 export {boundedInt,checkType,checkValue,typeSize,finiteValues,inputCases,compileTerm,vocabularyInfo};
+
+// Fixed interpreter source for standalone, dependency-free exports. No user-supplied JavaScript.
+function standaloneRuntimeSource(){return "const TYPES="+JSON.stringify(TYPES)+";\nconst SIGNATURES="+JSON.stringify(SIGNATURES)+";\n"+[boundedInt,checkType,checkValue,popcount,primitive,compileTerm].map(fn=>fn.toString()).join("\n\n")+"\n";}
+export {standaloneRuntimeSource};

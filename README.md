@@ -4,6 +4,8 @@ An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by
 
 ## v2.0 recursive vocabulary — release candidate
 
+Run `npm run lab` and choose **Recursive vocabulary laboratory** to create and resume curricula, inspect candidate history and module dependencies, and download independently executable learned modules.
+
 The new typed language supports 123 base primitives, eleven finite types, lexical bindings and bounded control flow. Verified discoveries become new callable modules with explicit dependency graphs and expanded costs, enabling recursive computational vocabulary growth and revalidated width transfer. The v1 research laboratory remains available unchanged. See [vocabulary contracts](docs/VOCABULARY.md) and [executed study](evidence/vocabulary-study.json).
 
 ```sh

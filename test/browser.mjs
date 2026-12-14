@@ -32,6 +32,15 @@ try{
  const mod=await import(pathToFileURL(moduleFile).href);assert.equal(mod.execute(4,[2,4,8,0],1),15);
  const reportDownload=page.waitForEvent("download");await page.locator("#report").click();
  const report=join(dir,"report.md");await (await reportDownload).saveAs(report);assert.match(readFileSync(report,"utf8"),/Qualified distinct algorithms: 2/);
+ await page.goto(lab.origin+"/vocabulary");
+ await page.locator("#create").click();await page.locator("#start").click();
+ await page.waitForFunction(()=>document.querySelector("#status").textContent.includes("complete · 4/4"),null,{timeout:30000});
+ await page.locator("#module").selectOption("m3");assert.match(await page.locator("#module-detail").innerText(),/gray-vector-sum/);
+ await page.locator("#stage").selectOption("0");await page.locator("#inspect").click();await page.waitForFunction(()=>document.querySelector("#candidate-detail").textContent.includes('"id": 0'));
+ const learnedDownload=page.waitForEvent("download");await page.locator("#export").click();
+ const learned=join(dir,"learned.mjs");await (await learnedDownload).saveAs(learned);
+ const learnedMod=await import(pathToFileURL(learned).href);assert.equal(learnedMod.execute([0,1]),4);
+ const libraryDownload=page.waitForEvent("download");await page.locator("#library").click();const libraryFile=join(dir,"library.json");await (await libraryDownload).saveAs(libraryFile);assert.equal(JSON.parse(readFileSync(libraryFile,"utf8")).modules.length,4);
  assert.deepEqual(errors,[]);
  console.log("Browser qualification passed: create, execute, poll, offline download, filter, lineage, module execution, report download.");
 }finally{if(browser)await browser.close();if(lab)await lab.close();rmSync(dir,{recursive:true,force:true});}

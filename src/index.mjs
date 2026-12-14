@@ -21,3 +21,4 @@ export {taskSpec,normalizeTask,emptyVocabulary,executeVocabulary,analyzeVocabula
 export {runVocabularyStudy} from "./vocabulary-study.mjs";
 export {saveVocabulary,loadVocabulary} from "./vocabulary-io.mjs";
 export {normalizeCurriculum,runVocabularyCurriculum} from "./vocabulary-curriculum.mjs";
+export {vocabularyModuleSource,vocabularyReport} from "./vocabulary-export.mjs";

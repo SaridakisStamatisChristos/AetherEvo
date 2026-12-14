@@ -3,6 +3,7 @@ import {evaluate} from "./core.mjs";
 import {evaluateProgram} from "./register.mjs";
 import {evaluateTree} from "./expression.mjs";
 import {graphVerify,graphTreeCost} from "./graph.mjs";
+import {feedbackEvaluate,verifyFeedback} from "./feedback.mjs";
 import {stencilValidate,stencilContract,stencilCheck,verifyPolynomials} from "./stencil.mjs";
 
 function winnerSpec(record){
@@ -23,6 +24,10 @@ function winnerSpec(record){
     program=domain==="expression"?b.genome:b.tree;contract={bits:config.bits,task:config.task};
     const s=evaluateTree(config.task,config.bits,program);failures=s.failures;cost=s.ops;
     verification={kind:"exhaustive-input-pairs",cases:s.cases,failures};
+  }else if(domain==="feedback"){
+    program=b.policy;contract={trainingStates:config.n,maxVerifiedStates:16};
+    const s=feedbackEvaluate(program,config.n);failures=s.failures;cost=s.cost;
+    verification={...verifyFeedback(program),trainingFailures:failures};
   }else if(domain==="graph"){
     program=b.tree;contract={trainingVertices:config.n,maxVerifiedVertices:4};
     const training=graphVerify(program,config.n);failures=training.transitionFailures;cost=graphTreeCost(program);
@@ -49,7 +54,7 @@ function lineage(record){
     if(!Array.isArray(parents)||parents.some(p=>!Number.isSafeInteger(p)||p<0||p>=i))throw Error("invalid lineage");
     const failures=c.score?.failures??c.failures??(c.solved===true?0:null);
     if(failures!==null&&(!Number.isSafeInteger(failures)||failures<0))throw Error("invalid score");
-    rows.push({id:i,parents:parents.slice(),operation:c.operation??c.phase??(record.job.domain==="stencil"?"moment-check":"enumeration"),failures,cost:c.score?.comparators??c.score?.instructions??c.score?.ops??c.ops??c.cost??null,program:c.network??c.genome??c.tree??(c.weights?{weights:c.weights,denominator:c.denominator}:null)});
+    rows.push({id:i,parents:parents.slice(),operation:c.operation??c.phase??(record.job.domain==="stencil"?"moment-check":"enumeration"),failures,cost:c.score?.comparators??c.score?.instructions??c.score?.ops??c.ops??c.cost??null,program:c.network??c.genome??c.tree??c.policy??(c.weights?{weights:c.weights,denominator:c.denominator}:null)});
   }
   return rows;
 }
@@ -96,6 +101,12 @@ function exportRuntime(spec,...args){
       const x=run(l,set);if(op==="neighbors"){let out=0;for(let i=0;i<n;i++)if(x&(1<<i))out|=rows[i];return out;}
       const y=run(r,set);switch(op){case "union":return x|y;case "intersection":return x&y;case "difference":return x&~y;case "xor":return x^y;default:throw new TypeError("opcode");}}
     let set=source;for(let i=0;i<=n;i++){const next=run(program,set);if((next&set)!==set)throw Error("non-extensive");if(next===set)return set;set=next;}throw Error("iteration bound");
+  }
+  if(domain==="feedback"){
+    const [n,start,target]=args;int(n,2,contract.maxVerifiedStates);int(start,0,n-1);int(target,0,n-1);
+    let state=start;const states=[state],actions=[];
+    for(let i=0;i<n;i++){const e=target-state,u=program.actions[e<program.thresholds[0]?0:e<program.thresholds[1]?1:2];actions.push(u);state=Math.max(0,Math.min(n-1,state+u));states.push(state);}
+    return {states,actions};
   }
   if(domain==="stencil"){const samples=args[0];finiteVector(samples,3);return program.weights.reduce((s,w,i)=>s+w*samples[i],0)/program.denominator;}
   throw new TypeError("domain");

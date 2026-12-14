@@ -7,7 +7,7 @@ const BODY=`<header><h1>AetherEvo / Research laboratory</h1><p>Local CPU executi
 function browser(token){
  "use strict";
  const $=id=>document.getElementById(id);
- const example={schema:1,name:"local-research",limits:{workUnits:8192,caseSlots:2000000},jobs:[{id:"sort",domain:"sorting",config:{budget:512}},{id:"arithmetic",domain:"composition",config:{task:"average",budget:2048}},{id:"graph",domain:"graph",config:{budget:128}},{id:"quadrature",domain:"stencil",config:{task:"quadrature",budget:4096}}]};
+ const example={schema:1,name:"local-research",limits:{workUnits:8192,caseSlots:2000000},jobs:[{id:"sort",domain:"sorting",config:{budget:512}},{id:"arithmetic",domain:"composition",config:{task:"average",budget:2048}},{id:"graph",domain:"graph",config:{budget:128}},{id:"quadrature",domain:"stencil",config:{task:"quadrature",budget:4096}},{id:"feedback",domain:"feedback",config:{budget:1024}}]};
  $("plan").value=JSON.stringify(example,null,2);
  let selected="",busy=false,polling=false;
  const api=async(path,body,html=false)=>{

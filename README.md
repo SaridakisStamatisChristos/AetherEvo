@@ -16,13 +16,15 @@ Compositional synthesis adds target-independent cost-layer enumeration, exact se
 
 Persistent knowledge libraries add checksummed export/import, source and destination semantic revalidation, cross-width transfer, and a graph-reachability transition synthesis domain. See [knowledge contract](docs/KNOWLEDGE.md) and [evidence](evidence/knowledge.json).
 
-Resumable research campaigns schedule all six discovery domains across bounded local CPU workers, persist immutable per-job checkpoints and enforce declared work reservations. See [campaign contract](docs/CAMPAIGNS.md).
+Resumable research campaigns schedule all seven discovery domains across bounded local CPU workers, persist immutable per-job checkpoints and enforce declared work reservations. See [campaign contract](docs/CAMPAIGNS.md).
 
 Evidence-driven adaptive campaigns select strategies using recorded exact-solution outcomes. Rational stencil discovery adds counterexample-guided numerical synthesis and exact polynomial verification. See [adaptive contract](docs/ADAPTIVE.md).
 
 The offline scientific workstation consolidates campaign winners, revalidates their declared contracts, explores candidate genealogy, and exports standalone executable modules and Markdown reports. See [workstation contract](docs/WORKSTATION.md).
 
 The live research laboratory adds a loopback-only local HTTP API, campaign creation, start/resume, cooperative pause, restart recovery and process telemetry. Run `npm run lab`, then open the printed address. See [local lab contract](docs/LAB.md).
+
+Bounded discrete feedback synthesis adds exact shortest-time regulation on a saturated unit-step plant, with independent verification and standalone export. See [feedback contract](docs/FEEDBACK.md).
 
 ## Run
 

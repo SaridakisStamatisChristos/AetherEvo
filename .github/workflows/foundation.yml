@@ -58,9 +58,25 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
+  native-invention:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: gcc --version && g++ --version && rustc --version
+      - run: npm run test:native
+      - run: npm run invention -- ci-invention
+      - uses: actions/upload-artifact@v4
+        with:
+          name: symbolic-invention-evidence
+          path: ci-invention/
+          if-no-files-found: error
   publish-release:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main' && startsWith(github.event.head_commit.message, 'Release AetherEvo v')
-    needs: [test, vocabulary-evidence, browser]
+    needs: [test, vocabulary-evidence, browser, native-invention]
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -76,7 +92,7 @@ jobs:
         run: |
           set -euo pipefail
           version=$(node -p "require('./package.json').version")
-          test "$version" = "2.0.0"
+          test "$version" = "3.0.0"
           publish() {
             local tag="$1" target="$2"
             shift 2
@@ -95,5 +111,5 @@ jobs:
             name=$(basename "$directory")
             (cd "$directory" && zip -qr "../../release-assets/$name.zip" .)
           done
-          publish v1.0.0 7c521056e70f767334c3d9ba3a55a6abf9caf7fc --latest=false --notes "Original MIT-licensed stable research laboratory; qualified Ubuntu, Windows and Chromium."
-          publish "v$version" "$GITHUB_SHA" --latest=false --notes-file docs/RELEASE-NOTES-v2.md release-assets/*.zip
+
+          publish "v$version" "$GITHUB_SHA" --latest=false --notes-file docs/RELEASE-NOTES-v3.md release-assets/*.zip

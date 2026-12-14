@@ -1,0 +1,803 @@
+{
+  "rows": [
+    {
+      "id": "carry-decomposition",
+      "target": [
+        "add",
+        [
+          "xor",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ]
+        ],
+        [
+          "shl1",
+          [
+            "and",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 17,
+        "tree": [
+          "add",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ]
+        ],
+        "cost": 1,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 356,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 18,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-0",
+      "target": [
+        "and",
+        [
+          "shl1",
+          [
+            "const",
+            "1"
+          ]
+        ],
+        [
+          "and",
+          [
+            "sub",
+            [
+              "arg",
+              0
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ],
+          [
+            "shr1",
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 2,
+        "tree": [
+          "const",
+          "0"
+        ],
+        "cost": 0,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 102,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 3,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-1",
+      "target": [
+        "or",
+        [
+          "xor",
+          [
+            "const",
+            "1"
+          ],
+          [
+            "xor",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ],
+        [
+          "and",
+          [
+            "not",
+            [
+              "const",
+              "1"
+            ]
+          ],
+          [
+            "add",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 2,
+        "tree": [
+          "const",
+          "0"
+        ],
+        "cost": 0,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 3,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-2",
+      "target": [
+        "xor",
+        [
+          "add",
+          [
+            "add",
+            [
+              "arg",
+              0
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ],
+          [
+            "shl1",
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ],
+        [
+          "xor",
+          [
+            "and",
+            [
+              "arg",
+              0
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ],
+          [
+            "add",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ]
+      ],
+      "best": null,
+      "work": 4096,
+      "proofAttempts": 0
+    },
+    {
+      "id": "generated-3",
+      "target": [
+        "shr1",
+        [
+          "sub",
+          [
+            "and",
+            [
+              "arg",
+              0
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ],
+          [
+            "shl1",
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 282,
+        "tree": [
+          "shr1",
+          [
+            "not",
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ],
+        "cost": 2,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 11,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 283,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-4",
+      "target": [
+        "not",
+        [
+          "and",
+          [
+            "const",
+            "1"
+          ],
+          [
+            "not",
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 6,
+        "tree": [
+          "not",
+          [
+            "const",
+            "0"
+          ]
+        ],
+        "cost": 1,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 7,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-5",
+      "target": [
+        "add",
+        [
+          "or",
+          [
+            "const",
+            "1"
+          ],
+          [
+            "and",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ],
+        [
+          "not",
+          [
+            "shr1",
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 2,
+        "tree": [
+          "const",
+          "0"
+        ],
+        "cost": 0,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 3,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-6",
+      "target": [
+        "or",
+        [
+          "shl1",
+          [
+            "const",
+            "1"
+          ]
+        ],
+        [
+          "xor",
+          [
+            "shr1",
+            [
+              "arg",
+              0
+            ]
+          ],
+          [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ]
+      ],
+      "best": null,
+      "work": 4096,
+      "proofAttempts": 0
+    },
+    {
+      "id": "generated-7",
+      "target": [
+        "xor",
+        [
+          "xor",
+          [
+            "const",
+            "1"
+          ],
+          [
+            "add",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ],
+        [
+          "shr1",
+          [
+            "and",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 2,
+        "tree": [
+          "const",
+          "0"
+        ],
+        "cost": 0,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 3,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-8",
+      "target": [
+        "xor",
+        [
+          "xor",
+          [
+            "xor",
+            [
+              "arg",
+              0
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ],
+          [
+            "sub",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "or",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ],
+          [
+            "xor",
+            [
+              "const",
+              "0"
+            ],
+            [
+              "arg",
+              1
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 1885,
+        "tree": [
+          "xor",
+          [
+            "arg",
+            0
+          ],
+          [
+            "sub",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "arg",
+              1
+            ]
+          ]
+        ],
+        "cost": 2,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 104,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 1886,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-9",
+      "target": [
+        "not",
+        [
+          "and",
+          [
+            "const",
+            "1"
+          ],
+          [
+            "and",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 6,
+        "tree": [
+          "not",
+          [
+            "const",
+            "0"
+          ]
+        ],
+        "cost": 1,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 7,
+      "proofAttempts": 1
+    },
+    {
+      "id": "generated-10",
+      "target": [
+        "add",
+        [
+          "or",
+          [
+            "sub",
+            [
+              "arg",
+              0
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ],
+          [
+            "not",
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ],
+        [
+          "xor",
+          [
+            "or",
+            [
+              "arg",
+              0
+            ],
+            [
+              "const",
+              "1"
+            ]
+          ],
+          [
+            "shl1",
+            [
+              "const",
+              "1"
+            ]
+          ]
+        ]
+      ],
+      "best": null,
+      "work": 4096,
+      "proofAttempts": 0
+    },
+    {
+      "id": "generated-11",
+      "target": [
+        "shl1",
+        [
+          "sub",
+          [
+            "const",
+            "1"
+          ],
+          [
+            "sub",
+            [
+              "const",
+              "1"
+            ],
+            [
+              "const",
+              "0"
+            ]
+          ]
+        ]
+      ],
+      "best": {
+        "id": 2,
+        "tree": [
+          "const",
+          "0"
+        ],
+        "cost": 0,
+        "sampleMatch": true,
+        "proof": {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      },
+      "work": 3,
+      "proofAttempts": 1
+    }
+  ],
+  "abstracts": [
+    {
+      "body": [
+        "add",
+        [
+          "xor",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ]
+        ],
+        [
+          "shl1",
+          [
+            "and",
+            [
+              "arg",
+              0
+            ],
+            [
+              "arg",
+              1
+            ]
+          ]
+        ]
+      ],
+      "parameters": [
+        0,
+        1
+      ],
+      "occurrences": 3,
+      "expandedCost": 4,
+      "estimatedSavedNodes": 5
+    },
+    {
+      "body": [
+        "shl1",
+        [
+          "and",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ]
+        ]
+      ],
+      "parameters": [
+        0,
+        1
+      ],
+      "occurrences": 3,
+      "expandedCost": 2,
+      "estimatedSavedNodes": 1
+    }
+  ],
+  "pruned": {
+    "retained": [
+      {
+        "id": "b",
+        "body": [
+          "add",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "c",
+        "body": [
+          "xor",
+          [
+            "arg",
+            0
+          ],
+          [
+            "arg",
+            1
+          ]
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "id": "a",
+        "action": "retain"
+      },
+      {
+        "id": "b",
+        "action": "replace",
+        "replaced": "a"
+      },
+      {
+        "id": "c",
+        "action": "retain"
+      }
+    ]
+  },
+  "sequenceChecks": 20
+}

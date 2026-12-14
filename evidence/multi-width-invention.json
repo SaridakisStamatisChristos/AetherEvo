@@ -1,0 +1,429 @@
+{
+  "rows": [
+    {
+      "id": "carry-decomposition",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 356,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 1476,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 6020,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 24324,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-0",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 102,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 394,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 1554,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 6178,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-1",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-2",
+      "status": "unsolved",
+      "proofs": []
+    },
+    {
+      "id": "generated-3",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 11,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 19,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 35,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 67,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-4",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-5",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-6",
+      "status": "unsolved",
+      "proofs": []
+    },
+    {
+      "id": "generated-7",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-8",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 104,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 396,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 1556,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 6180,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-9",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    },
+    {
+      "id": "generated-10",
+      "status": "unsolved",
+      "proofs": []
+    },
+    {
+      "id": "generated-11",
+      "status": "all-widths",
+      "proofs": [
+        {
+          "status": "proved",
+          "width": 8,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 16,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 32,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        },
+        {
+          "status": "proved",
+          "width": 64,
+          "arity": 2,
+          "nodes": 2,
+          "method": "robdd-bitblast-v1"
+        }
+      ]
+    }
+  ],
+  "allWidths": 10,
+  "proofs": 40,
+  "dag": {
+    "dag": {
+      "schema": 1,
+      "arity": 2,
+      "nodes": [
+        {
+          "op": "arg",
+          "value": 0
+        },
+        {
+          "op": "arg",
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "inputs": [
+            0,
+            1
+          ]
+        },
+        {
+          "op": "and",
+          "inputs": [
+            0,
+            1
+          ]
+        },
+        {
+          "op": "shl1",
+          "inputs": [
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "inputs": [
+            2,
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "inputs": [
+            5,
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "inputs": [
+            6,
+            5
+          ]
+        }
+      ],
+      "root": 7,
+      "treeCost": 14,
+      "sharedCost": 6
+    },
+    "proof": {
+      "status": "unknown",
+      "width": 64,
+      "arity": 2,
+      "reason": "BDD_LIMIT",
+      "nodes": 100000
+    }
+  },
+  "checks": 256
+}

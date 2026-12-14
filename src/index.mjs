@@ -22,3 +22,8 @@ export {runVocabularyStudy} from "./vocabulary-study.mjs";
 export {saveVocabulary,loadVocabulary} from "./vocabulary-io.mjs";
 export {normalizeCurriculum,runVocabularyCurriculum} from "./vocabulary-curriculum.mjs";
 export {vocabularyModuleSource,vocabularyReport} from "./vocabulary-export.mjs";
+// v3 symbolic invention SDK.
+export {wordEval,inspectWord,symbolicCheck} from "./wide-word.mjs";
+export {wideSequence,extractAbstractions,pruneAbstractions,inventObjectives,discoverEquivalent,inventionStudy} from "./invention.mjs";
+export {nativeWordSource,nativeFixtures} from "./native-word.mjs";
+export {buildWordDag,expandWordDag,executeWordDag,qualifyWordDag,multiWidthStudy} from "./word-dag.mjs";

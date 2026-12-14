@@ -2,11 +2,11 @@
 
 An offline, CPU-capable evolutionary algorithm discovery laboratory. Inspired by the historical Recursive Amplification Engine; unlike that prototype, candidate fitness is derived from executable semantics rather than names or randomized rewards.
 
-## v3.0 symbolic invention — release candidate
+## v3.0.0 symbolic invention
 
 Wide unsigned words (8–64 bits), exact ROBDD equivalence for a bounded bitwise/additive fragment, structural sequence recursion, repeated-subprogram extraction, proof-gated vocabulary pruning, generated objectives and C/C++/Rust export. Run `npm run invention -- invention-output`. See [symbolic contracts](docs/SYMBOLIC.md).
 
-## v2.0 recursive vocabulary — release candidate
+## v2.0.0 recursive vocabulary
 
 Run `npm run lab` and choose **Recursive vocabulary laboratory** to create and resume curricula, inspect candidate history and module dependencies, and download independently executable learned modules.
 

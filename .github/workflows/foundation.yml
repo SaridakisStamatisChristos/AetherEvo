@@ -74,3 +74,42 @@ jobs:
           name: symbolic-invention-evidence
           path: ci-invention/
           if-no-files-found: error
+  publish-release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && startsWith(github.event.head_commit.message, 'Release AetherEvo v')
+    needs: [test, vocabulary-evidence, browser, native-invention]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: release-evidence
+      - name: Publish qualified releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=$(node -p "require('./package.json').version")
+          test "$version" = "3.0.0"
+          publish() {
+            local tag="$1" target="$2"
+            shift 2
+            if gh release view "$tag" >/dev/null 2>&1; then
+              test "$(gh api "repos/$GITHUB_REPOSITORY/commits/$tag" --jq .sha)" = "$target"
+            else
+              if gh api "repos/$GITHUB_REPOSITORY/commits/$tag" --jq .sha > existing-sha 2>/dev/null; then
+                test "$(cat existing-sha)" = "$target"
+              fi
+              gh release create "$tag" --target "$target" --title "AetherEvo $tag" "$@"
+              test "$(gh api "repos/$GITHUB_REPOSITORY/commits/$tag" --jq .sha)" = "$target"
+            fi
+          }
+          mkdir -p release-assets
+          for directory in release-evidence/*; do
+            name=$(basename "$directory")
+            (cd "$directory" && zip -qr "../../release-assets/$name.zip" .)
+          done
+
+          publish "v$version" "$GITHUB_SHA" --latest=false --notes-file docs/RELEASE-NOTES-v3.md release-assets/*.zip
